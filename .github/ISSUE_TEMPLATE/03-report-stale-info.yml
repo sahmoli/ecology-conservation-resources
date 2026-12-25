@@ -1,0 +1,40 @@
+name: Report Stale Deadline, Broken Link, or Data Error
+description: Flag an outdated cutoff, changed policy, broken official URL, or factual typo.
+title: "[Fix] "
+labels: ["data-fix", "triage"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: Affected File / Directory
+      options:
+        - data/grants.csv / grants.json
+        - data/journals.csv / journals.json
+        - data/journal-cfps.csv
+        - data/conferences.csv / conferences.json
+        - data/seminars.json
+        - calendars/*.ics
+        - data/glossary/*
+    validations:
+      required: true
+  - type: input
+    id: entry_id
+    attributes:
+      label: Entry Name or ID (#anchor)
+      placeholder: "e.g., mbz-fund or community.keystone_species"
+    validations:
+      required: true
+  - type: textarea
+    id: issue_details
+    attributes:
+      label: What Changed or Needs Fixing?
+      placeholder: "Describe the outdated date, broken URL, or factual correction..."
+    validations:
+      required: true
+  - type: input
+    id: proof_url
+    attributes:
+      label: Official Source URL Confirming the Update
+      placeholder: "https://..."
+    validations:
+      required: true

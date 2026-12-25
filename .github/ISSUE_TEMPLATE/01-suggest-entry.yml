@@ -1,0 +1,48 @@
+name: Suggest a New Entry (Grant, Journal, CFP, Conference, or Seminar)
+description: Propose a new ecology & conservation resource with an official primary-source URL.
+title: "[Suggest] "
+labels: ["suggestion", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep **Ecology & Conservation Open Resources** useful for the community!
+        No Git or coding experience is needed — just share the official URL below.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Resource Category
+      options:
+        - Grant / Fellowship
+        - Core Journal
+        - Open Special-Issue CFP
+        - Conference / Symposium
+        - Open Seminar Series / Talk
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Official Name (EN and/or ZH)
+      placeholder: "e.g., Rufford Small Grants / 国家自然科学基金..."
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: Official Primary-Source URL
+      description: Must link directly to the sponsor, publisher, society, or organizer page (no reposts or private links).
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Upcoming Deadline / Dates (if applicable)
+      placeholder: "YYYY-MM-DD (include timezone if known)"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Key Factual Notes (optional)
+      description: Eligibility wording from sponsor, travel grant availability, double-blind review, or $0 OA path.
+      placeholder: "Briefly paste or summarize primary-source details..."

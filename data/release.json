@@ -1,0 +1,48 @@
+{
+  "schema_version": "eco-resources-release/v1.0",
+  "source_mode": "live_d1",
+  "source_generation_id": "res-20261225T024350Z-0cc24033",
+  "repository": "https://github.com/sahmoli/ecology-conservation-resources",
+  "website": "https://juanli.me/resources/funding/",
+  "generated_at_utc": "2026-12-25T13:18:38Z",
+  "checked_date_bjt": "2026-12-25",
+  "termbase_source_commit": "dcedce3",
+  "agrovoc_retrieved_at": "2026-12-25",
+  "license_data": "CC-BY-4.0",
+  "license_code": "MIT",
+  "allowlist_policy": {
+    "proprietary_metrics_excluded": [
+      "jif_val",
+      "jif_year",
+      "jcr_q",
+      "nature_index",
+      "cas_2025",
+      "cas_rank",
+      "esc_tier"
+    ],
+    "llm_summaries_excluded": true,
+    "traffic_lights_and_fx_excluded": [
+      "china_status",
+      "rmb_wan_val",
+      "rmb_main_zh",
+      "rmb_sub_zh"
+    ],
+    "official_lookup_urls_retained": true
+  },
+  "counts": {
+    "grants": 66,
+    "grants_evergreen": 53,
+    "grants_live_calls": 13,
+    "journals": 55,
+    "journal_cfps": 15,
+    "conferences": 28,
+    "seminars_series": 20,
+    "seminars_upcoming": 4,
+    "deadlines_all_ics_events": 43,
+    "deadlines_grants_ics_events": 18,
+    "seminars_ics_events": 4,
+    "glossary_core": 185,
+    "glossary_taxa_cache": 21,
+    "glossary_reference_agrovoc": 1129
+  }
+}

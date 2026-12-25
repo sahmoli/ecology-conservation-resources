@@ -1,0 +1,20 @@
+# Third-Party Attribution & Academic Independence Notice
+
+## 1. FAO AGROVOC & Terminology Reference Sources
+
+The external reference lexicon layer (`data/glossary/lexicon/reference-lexicon.jsonl` and `data/glossary/reference-lexicon.csv`, 1,129 rows; upstream retrieval timestamp: **2026-12-25**) and crosswalks (`data/glossary/mappings/crosswalks.sssom.tsv`) include adapted terminology labels from:
+
+- **FAO AGROVOC Multilingual Thesaurus** — Food and Agriculture Organization of the United Nations. Note on dual FAO licensing documentation: the FAO AGROVOC maintenance page (<https://www.fao.org/agrovoc/index.php/maintenance>) declares **CC BY 4.0**, while the FAO AIMS AGROVOC FAQ (<https://aims.fao.org/standards/agrovoc/faq>) references **CC-BY IGO 3.0**. Both attributions and original `http://aims.fao.org/aos/agrovoc/...` concept URIs are preserved in full.
+- **TDWG Darwin Core** — Biodiversity Information Standards (TDWG), licensed under **CC BY 4.0**.
+- **GEMET** — General Multilingual Environmental Thesaurus, European Environment Agency (EEA), licensed under **CC BY**.
+- **Wikidata** — CC0 1.0 Universal.
+
+**Simplified Chinese Normalization Notice:** Upstream Traditional Chinese and mixed-script labels from FAO AGROVOC and other reference vocabularies have been normalized to Simplified Chinese (`zh-Hans`) and combined with original ecological curation. Every reference row retains its upstream `source`, `uri`, `license`, `retrieved_at` (`2026-12-25`), and `script_converted` provenance metadata.
+
+## 2. Proprietary Metrics Exclusion Policy
+
+This public open-data repository intentionally excludes proprietary journal impact metrics (including Clarivate Journal Impact Factors / JCR quartiles, Springer Nature Index counts, and CAS journal rankings), single-dimension `china_status` traffic lights, guessed FX conversions, and LLM-generated editorial summaries. Journal records provide factual metadata and direct links to official journal homepages, submission guidelines, and authoritative public lookup portals.
+
+## 3. Academic Independence & Non-Endorsement
+
+This repository is curated independently by Juan Li's research group (Xi'an Jiaotong-Liverpool University; https://juanli.me). It is an independent open-science academic resource and is not an official institutional platform or endorsement of Xi'an Jiaotong-Liverpool University (XJTLU), the National Natural Science Foundation of China (NSFC), or any funding body, publisher, or society listed herein.

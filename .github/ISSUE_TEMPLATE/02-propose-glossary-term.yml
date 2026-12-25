@@ -1,0 +1,59 @@
+name: Propose or Refine a Bilingual Glossary Term (EN↔ZH)
+description: Suggest a new ecology/conservation term, a red-flag mistranslation (forbidden_zh), or an authority correction.
+title: "[Glossary] "
+labels: ["glossary", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help improve our deterministic EN↔ZH Ecology & Conservation Termbase.
+        Layer 1 focuses on core ecological concepts (not comprehensive species checklists).
+  - type: input
+    id: en_term
+    attributes:
+      label: English Term (US / UK variants if distinct)
+      placeholder: "e.g., realized niche (UK: realised niche)"
+    validations:
+      required: true
+  - type: input
+    id: zh_pref
+    attributes:
+      label: Preferred Simplified Chinese Term (zh_pref)
+      placeholder: "e.g., 现实生态位"
+    validations:
+      required: true
+  - type: input
+    id: forbidden_zh
+    attributes:
+      label: Common Red-Flag Mistranslations to Flag (forbidden_zh, optional)
+      placeholder: "e.g., 实现生态位; 已实现生态位"
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Ecological Domain
+      options:
+        - conservation
+        - community
+        - niche
+        - statistics
+        - ecosystem
+        - spatial
+        - population
+        - biogeography
+        - methods
+        - policy
+        - culturomics
+        - landscape
+        - macroecology
+        - evolution
+        - taxa-cache (error-prone teaching/plateau species only)
+    validations:
+      required: true
+  - type: textarea
+    id: authority_context
+    attributes:
+      label: Authoritative Source & Usage Context
+      description: Cite China National Committee for Terms in Sciences and Technologies (术语在线/cnterm), Biodiversity Science (《生物多样性》), classic textbooks, or DOI.
+      placeholder: "Authority + 1-2 sentences explaining usage distinctions..."
+    validations:
+      required: true

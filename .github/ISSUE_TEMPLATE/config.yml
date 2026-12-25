@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse Interactive Web Directory (juanli.me)
+    url: https://juanli.me/resources/funding/
+    about: Search and filter grants, journals, conferences, glossary, and seminars online without downloading anything.
+  - name: Research Methodology Skills (sahmoli/lj-skills)
+    url: https://github.com/sahmoli/lj-skills
+    about: Looking for structured research workflow skills rather than open ecology datasets? Visit sahmoli/lj-skills.

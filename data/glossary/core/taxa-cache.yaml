@@ -1,0 +1,201 @@
+schema_version: taxa-cache/v1.0
+updated: '2026-12-20'
+note: Independent binomial-keyed species vernacular registry. Never mix species common
+  names into ecology-glossary.yaml.
+taxa:
+- binomial: Toxostoma redivivum
+  zh_pref: 加州弯嘴嘲鸫
+  en_common: California Thrasher
+  forbidden_zh:
+  - 加州嘲鸫
+  - 加州画眉
+  authority: IOC World Bird List / 郑光美《世界鸟类分类与分布名录》
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Toxostoma%20redivivum
+- binomial: Panthera uncia
+  zh_pref: 雪豹
+  en_common: Snow Leopard
+  forbidden_zh: []
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Panthera%20uncia
+- binomial: Pseudois nayaur
+  zh_pref: 岩羊
+  en_common: Bharal / Blue Sheep
+  forbidden_zh:
+  - 蓝羊
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Pseudois%20nayaur
+- binomial: Ochotona curzoniae
+  zh_pref: 高原鼠兔
+  en_common: Plateau Pika
+  forbidden_zh:
+  - 青藏鼠兔
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Ochotona%20curzoniae
+- binomial: Vulpes ferrilata
+  zh_pref: 藏狐
+  en_common: Tibetan Sand Fox
+  forbidden_zh:
+  - 西藏沙狐
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Vulpes%20ferrilata
+- binomial: Pisaster ochraceus
+  zh_pref: 赭色海星
+  en_common: Ochre Sea Star
+  forbidden_zh:
+  - 紫色海星
+  authority: 中国动物志 / Seeing Ecology
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Pisaster%20ochraceus
+- binomial: Enhydra lutris
+  zh_pref: 海獭
+  en_common: Sea Otter
+  forbidden_zh: []
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Enhydra%20lutris
+- binomial: Canis lupus
+  zh_pref: 灰狼
+  en_common: Gray Wolf
+  forbidden_zh: []
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Canis%20lupus
+- binomial: Ailuropoda melanoleuca
+  zh_pref: 大熊猫
+  en_common: Giant Panda
+  forbidden_zh: []
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Ailuropoda%20melanoleuca
+- binomial: Parus major
+  zh_pref: 大山雀
+  en_common: Great Tit
+  forbidden_zh: []
+  authority: 郑光美 / sp2000.org.cn
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Parus%20major
+- binomial: Chthamalus stellatus
+  zh_pref: 星藤壶
+  en_common: Star Barnacle
+  forbidden_zh: []
+  authority: 生态学经典案例（Connell 1961）
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Chthamalus%20stellatus
+- binomial: Semibalanus balanoides
+  zh_pref: 北藤壶
+  en_common: Acorn Barnacle
+  forbidden_zh: []
+  authority: 生态学经典案例（Connell 1961，旧名 Balanus balanoides）
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Semibalanus%20balanoides
+- binomial: Paramecium caudatum
+  zh_pref: 尾草履虫
+  en_common: Paramecium
+  forbidden_zh: []
+  authority: 生态学经典案例（Gause 1934）
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Paramecium%20caudatum
+- binomial: Paramecium aurelia
+  zh_pref: 双小核草履虫
+  en_common: Paramecium aurelia
+  forbidden_zh: []
+  authority: 生态学经典案例（Gause 1934）
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Paramecium%20aurelia
+- binomial: Asterionella formosa
+  zh_pref: 美丽星杆藻
+  en_common: Asterionella formosa
+  forbidden_zh: []
+  authority: 生态学经典案例（Tilman 1977）
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Asterionella%20formosa
+- binomial: Synedra ulna
+  zh_pref: 肘状针杆藻
+  en_common: Synedra ulna
+  forbidden_zh: []
+  authority: 生态学经典案例（Tilman 1977）
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Synedra%20ulna
+- binomial: Lynx canadensis
+  zh_pref: 加拿大猞猁
+  en_common: Canada Lynx
+  forbidden_zh: []
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Lynx%20canadensis
+- binomial: Procapra przewalskii
+  zh_pref: 普氏原羚
+  en_common: Przewalski's Gazelle
+  forbidden_zh:
+  - 青海原羚
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-21'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Procapra%20przewalskii
+- binomial: Procapra picticaudata
+  zh_pref: 藏原羚
+  en_common: Tibetan Gazelle
+  forbidden_zh: []
+  authority: sp2000.org.cn / IUCN
+  decision_date: '2026-12-21'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Procapra%20picticaudata
+- binomial: Procapra gutturosa
+  zh_pref: 蒙原羚
+  en_common: Mongolian Gazelle
+  forbidden_zh: []
+  authority: IUCN / 郑光美哺乳动物参考
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Procapra%20gutturosa
+- binomial: Lepus americanus
+  zh_pref: 美洲雪兔
+  en_common: Snowshoe Hare
+  forbidden_zh: []
+  authority: IUCN
+  decision_date: '2026-12-20'
+  status: active
+  provenance: source
+  uri: https://w3id.org/ecology-bilingual-termbase/taxa/Lepus%20americanus
