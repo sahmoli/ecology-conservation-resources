@@ -1,0 +1,7 @@
+data_type,recommended_repo_global,recommended_repo_china_compliant,metadata_format,notes
+Code & replication snapshot,Zenodo (GitHub Release -> Concept DOI),ScienceDB / Zenodo (non-restricted code only),CITATION.cff + README.md,Never push raw sensitive coordinates before enabling Zenodo auto-archiving
+General processed ecological tables,Dryad / Figshare / Zenodo,ScienceDB (scidb.cn) / NESDC / TPDC,README.md + data_dictionary.csv,Dryad integrates directly with BES/MEE/Conserv. Biol.
+Long-term monitoring datasets,EDI / KNB (DataONE),NESDC / TPDC,EML 2.2.0,Include units and missing-value codes
+Species occurrences & inventories,GBIF / OBIS,NSII / ScienceDB (check sensitive lists),Darwin Core + Humboldt Extension,Generalize sensitive taxa before publishing
+Camera traps & animal tracking,Wildlife Insights / Agouti / Movebank,Institutional archive or domestic platform if restricted,Camtrap DP / Movebank Attribute Dictionary,Strip image EXIF GPS and camera site names
+Raw DNA / eDNA sequencing reads,NCBI SRA / ENA / DDBJ,CNGBdb (GSA),FAIRe / MIxS / GEOME,Link raw FASTQ accessions with derived ASV/OTU tables

@@ -1,72 +1,42 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Juan Li//Ecology & Conservation Seminars//EN
+PRODID:-//juanli.me//Ecology Seminars//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Ecology & Conservation Seminars (juanli.me)
-X-WR-TIMEZONE:Asia/Shanghai
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sem-efi-25f081ccac891a44@juanli.me
-DTSTAMP:20261225T024350Z
-LAST-MODIFIED:20261225T024350Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270201T170000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:[EFI × ESA Statistical Methods Seminar Series] Strategies for en
- suring identifiability in hierarchical Bayesian models
-DESCRIPTION:Speaker: Kiona Ogle (Northern Arizona University)\nSeries: EF
- I × ESA Statistical Methods Seminar Series (EFI × ESA 生态统计与
- 预测方法系列讲座)\nBeijing Time: 2027-02-02 01:00 BJT\nOfficial 
- Page (check here for live access / registration): https://ecoforecast.or
- g/workshops/statistical-methods-seminar-series/
+DTEND:20270201T180000Z
+SUMMARY:Strategies for ensuring identifiability in hierarchical Bayesian models
+DESCRIPTION:Kiona Ogle (Northern Arizona University)
 URL:https://ecoforecast.org/workshops/statistical-methods-seminar-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:sem-efi-5a955ef4025ae761@juanli.me
-DTSTAMP:20261225T024350Z
-LAST-MODIFIED:20261225T024350Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270301T170000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:[EFI × ESA Statistical Methods Seminar Series] Integrated popula
- tion models (IPM)
-DESCRIPTION:Speaker: Sarah Saunders (National Audubon Society)\nSeries: E
- FI × ESA Statistical Methods Seminar Series (EFI × ESA 生态统计与
- 预测方法系列讲座)\nBeijing Time: 2027-03-02 01:00 BJT\nOfficial 
- Page (check here for live access / registration): https://ecoforecast.or
- g/workshops/statistical-methods-seminar-series/
+DTEND:20270301T180000Z
+SUMMARY:Integrated population models (IPM)
+DESCRIPTION:Sarah Saunders (National Audubon Society)
 URL:https://ecoforecast.org/workshops/statistical-methods-seminar-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:sem-efi-c6fcbf1e328995ec@juanli.me
-DTSTAMP:20261225T024350Z
-LAST-MODIFIED:20261225T024350Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270405T160000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:[EFI × ESA Statistical Methods Seminar Series] The {ecodist} R p
- ackage for dissimilarity-based analysis of ecological data
-DESCRIPTION:Speaker: Sarah Goslee (USDA)\nSeries: EFI × ESA Statistical 
- Methods Seminar Series (EFI × ESA 生态统计与预测方法系列讲
- 座)\nBeijing Time: 2027-04-06 00:00 BJT\nOfficial Page (check here for 
- live access / registration): https://ecoforecast.org/workshops/statistic
- al-methods-seminar-series/
+DTEND:20270405T170000Z
+SUMMARY:The {ecodist} R package for dissimilarity-based analysis of ecological data
+DESCRIPTION:Sarah Goslee (USDA)
 URL:https://ecoforecast.org/workshops/statistical-methods-seminar-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:sem-efi-88fdd78f8cdef4e0@juanli.me
-DTSTAMP:20261225T024350Z
-LAST-MODIFIED:20261225T024350Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270503T160000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:[EFI × ESA Statistical Methods Seminar Series] Integrated commun
- ity models
-DESCRIPTION:Speaker: Elise Zipkin\, Kayla Davis\, and Wendy Leuenberger (
- Michigan State University)\nSeries: EFI × ESA Statistical Methods Semin
- ar Series (EFI × ESA 生态统计与预测方法系列讲座)\nBeijing 
- Time: 2027-05-04 00:00 BJT\nOfficial Page (check here for live access / 
- registration): https://ecoforecast.org/workshops/statistical-methods-sem
- inar-series/
+DTEND:20270503T170000Z
+SUMMARY:Integrated community models
+DESCRIPTION:Elise Zipkin\, Kayla Davis\, and Wendy Leuenberger (Michigan State University)
 URL:https://ecoforecast.org/workshops/statistical-methods-seminar-series/
 END:VEVENT
 END:VCALENDAR

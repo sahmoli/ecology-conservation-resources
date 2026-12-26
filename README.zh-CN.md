@@ -16,9 +16,10 @@
 | 你今天想解决的问题 | 这里整理了什么 | 最省事的打开方式 |
 | :--- | :--- | :--- |
 | **找生态与保护科研经费** | **66** 项国内外基金与奖学金（**13** 项正在开放申报 + **53** 项常年/年度周期项目） | [中文在线筛选表](https://juanli.me/zh/resources/funding/) · [⬇️ 一键下载 Excel CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/grants.csv)（[预览](data/grants.csv)） |
-| **选投稿期刊 & 看在征专刊** | **55** 本生态与保护核心期刊 + **15** 个正在征稿的专刊（Special Issues） | [中文期刊与专刊目录](https://juanli.me/zh/resources/journals/) · [⬇️ 期刊 CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/journals.csv) 与 [⬇️ 专刊 CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/journal-cfps.csv)（[预览](data/journals.csv)） |
-| **避开论文与 AI 翻译的专业术语错译** | **185** 个核心概念词义 + **21** 个高频易错物种 + **1,129** 条参考术语 | [⬇️ 沉浸式翻译 / DeepL TSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/glossary-translate.tsv) · [⬇️ Excel 词表 CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/glossary.csv)（[预览](data/glossary/glossary.csv) · [用法指南](#4-避开论文与-ai-翻译里的尴尬错译)） |
-| **查国内外学术会议与差旅资助** | **28** 个重要生态与保护学术会议 + 国内外常态化线上生态讲座 | [会议目录](https://juanli.me/zh/resources/conferences/) 与 [公开讲座](https://juanli.me/zh/resources/seminars/) · [⬇️ 会议 CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/conferences.csv)（[预览](data/conferences.csv)） |
+| **选投稿期刊 & 看在征专刊** | **70** 本生态与保护国内外期刊 + **15** 个正在征稿的专刊（Special Issues） | [中文期刊与专刊目录](https://juanli.me/zh/resources/journals/) · [⬇️ 期刊 CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/journals.csv) 与 [⬇️ 专刊 CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/journal-cfps.csv)（[预览](data/journals.csv)） |
+| **查研究报告规范与数据仓储** | **55** 项生态与保护报告规范 + **6** 类国内外科学数据仓储分流矩阵 | [中文规范与仓储目录](https://juanli.me/zh/resources/standards/) · [规范 CSV](data/standards/standards.csv) 与 [仓储分流 CSV](data/standards/repositories.csv) |
+| **避开论文与 AI 翻译的专业术语错译** | **185** 个核心概念词义 + **21** 个高频易错物种 + **1,129** 条参考术语 | [中文在线词库](https://juanli.me/zh/resources/glossary/) · [⬇️ 沉浸式翻译 / DeepL TSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/glossary-translate.tsv) · [⬇️ Excel 词表 CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/glossary.csv)（[预览](data/glossary/glossary.csv)） |
+| **查国内外学术会议与差旅资助** | **28** 个重要生态与保护学术会议 + **20** 个国内外常态化线上生态讲座 | [会议目录](https://juanli.me/zh/resources/conferences/) 与 [公开讲座](https://juanli.me/zh/resources/seminars/) · [⬇️ 会议 CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/conferences.csv)（[预览](data/conferences.csv)） |
 | **不再错过任何申报与投稿截止日** | **43** 个近期核验截止节点（涵盖基金、会议摘要与专刊征稿） | [按下方 2 步教程](#3-花-1-分钟把截止日期同步到手机或电脑日历)加进苹果日历、Outlook 或 Google 日历 |
 
 > **第一次用 GitHub 的小提示：** 点击上方任意 **⬇️ 一键下载** 即可直接把干净文件保存到电脑（也可以一次性下载 [`v2027.1.0` 全套打包 ZIP](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/ecology-conservation-resources-v2027.1.0.zip)），或点 `预览` 先在浏览器中查看表格。
@@ -38,8 +39,9 @@
 
 ## 2. 选核心期刊、追在征专刊与规划学术会议
 
-### 生态与保护核心期刊 + 正在征稿的专刊
-- **文件入口：** [`data/journals.csv`](data/journals.csv)（**55** 本核心期刊） · [`data/journal-cfps.csv`](data/journal-cfps.csv)（**15** 个当前开放的专刊征稿 CFP） · [中文在线互动网页版](https://juanli.me/zh/resources/journals/)（[English Page](https://juanli.me/resources/journals/)）
+### 生态与保护国内外期刊 + 正在征稿的专刊
+- **文件入口：** [`data/journals.csv`](data/journals.csv)（**70** 本期刊） · [`data/journal-cfps.csv`](data/journal-cfps.csv)（**15** 个当前开放的专刊征稿 CFP） · [中文在线互动网页版](https://juanli.me/zh/resources/journals/)（[English Page](https://juanli.me/resources/journals/)）
+- **报告规范与数据仓储：** [`data/standards/standards.csv`](data/standards/standards.csv)（**55** 项报告规范与数据标准） · [`data/standards/repositories.csv`](data/standards/repositories.csv)（**6** 类国内外仓储分流） · [中文在线互动网页版](https://juanli.me/zh/resources/standards/)（[English Page](https://juanli.me/resources/standards/)）
 - **投稿前最实用的核对项：**
   - 期刊收稿方向与学科定位（保护生物学、宏生态学、动物运动与空间生态学、保护管理实践等）；
   - **双盲审稿提醒**（提前检查稿件首页、致谢与补充材料是否需要隐去作者信息，避免初审被退回修改）；
@@ -85,7 +87,7 @@
 
 ## 4. 避开论文与 AI 翻译里的尴尬错译
 
-通用大模型和机器翻译经常按字面意思“硬译”生态学术语——不仅读文献时让人一头雾水，一旦写进学位论文、中文综述、基金报告或课堂 PPT 里更是非常扎眼。欢迎在 [`data/glossary/`](data/glossary/) 中一键下载可直接装进日常工具的词表文件（*`juanli.me/zh/resources/glossary/` 在线互动词库即将随网站新年整波更新上线*）。
+通用大模型和机器翻译经常按字面意思“硬译”生态学术语——不仅读文献时让人一头雾水，一旦写进学位论文、中文综述、基金报告或课堂 PPT 里更是非常扎眼。欢迎在 [`data/glossary/`](data/glossary/) 中一键下载词表文件，或直接使用已上线的 [`juanli.me/zh/resources/glossary/`](https://juanli.me/zh/resources/glossary/) 在线互动词库（[English Glossary](https://juanli.me/resources/glossary/)）。
 
 ### 一眼看懂：词库帮你拦住的高频“错译雷区”
 

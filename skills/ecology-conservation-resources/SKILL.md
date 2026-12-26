@@ -6,11 +6,12 @@ description: Read-only domain skill for querying Juan Li's verified Ecology & Co
 # Ecology & Conservation Open Resources (Read-Only Domain Skill)
 
 Use this skill when a user asks to find, filter, verify, or check:
-1. **Ecology & conservation research grants / fellowships** (deadlines, sponsor wording, eligibility, official URLs)
-2. **Core ecology & conservation journals & open special-issue CFPs** (double-blind review, `$0` / OA routes, official guidelines & lookup portals)
-3. **Ecology & conservation conferences** (abstract windows, meeting dates, student travel grants)
-4. **Open ecology seminar series & upcoming talks** (recurring channels, Beijing Time habits, replay availability, `.ics` calendars)
-5. **EN↔ZH ecology & conservation bilingual terminology** (185 canonical concept senses, `forbidden_zh` red-flag mistranslations, 21 error-prone teaching/Tibetan Plateau species, 1,129 FAO-AGROVOC reference rows, and CAT/manuscript term checking)
+1. **Ecology & conservation research grants / fellowships** (66 programs: deadlines, sponsor wording, eligibility, official URLs)
+2. **Ecology & conservation journals & open special-issue CFPs** (70 titles + 15 open CFPs: OpenAlex CC0 2yr citedness, double-blind review, `$0` / OA routes, AI/data policy evidence)
+3. **Reporting standards & repository routing** (55 ecology & conservation standards + 6 repository routing categories)
+4. **Ecology & conservation conferences** (28 meetings: abstract windows, meeting dates, student travel grants)
+5. **Open ecology seminar series & upcoming talks** (20 recurring channels, Beijing Time habits, replay availability, `.ics` calendars)
+6. **EN↔ZH ecology & conservation bilingual terminology** (185 canonical concept senses, `forbidden_zh` red-flag mistranslations, 21 error-prone teaching/Tibetan Plateau species, 1,129 FAO-AGROVOC reference rows, and CAT/manuscript term checking)
 
 ## Hard Scope & Research-Integrity Boundaries
 
@@ -27,7 +28,8 @@ Use this skill when a user asks to find, filter, verify, or check:
 ### Local Repository Files (when installed from `sahmoli/ecology-conservation-resources`)
 - `data/release.json` — counts, freshness date, allowlist policy, termbase commit
 - `data/grants.json` / `data/grants.csv` — ecology & conservation grants
-- `data/journals.json` / `data/journals.csv` & `data/journal-cfps.csv` — core journals & open special issues
+- `data/journals.json` / `data/journals.csv` & `data/journal-cfps.csv` — 70 journals & 15 open special issues
+- `data/standards/standards.json` / `standards.csv` & `repositories.csv` — 55 reporting standards & 6 repository routing categories
 - `data/conferences.json` / `data/conferences.csv` — conferences & travel grants
 - `data/seminars.json` — recurring seminar series & upcoming verified talks
 - `calendars/deadlines-all.ics`, `calendars/deadlines-grants.ics`, `calendars/seminars.ics`
@@ -44,6 +46,7 @@ Use this skill when a user asks to find, filter, verify, or check:
 - Interactive web directories:
   - Grants: `https://juanli.me/resources/funding/` (ZH: `/zh/resources/funding/`)
   - Journals & CFPs: `https://juanli.me/resources/journals/` (ZH: `/zh/resources/journals/`)
+  - Standards & Archiving: `https://juanli.me/resources/standards/` (ZH: `/zh/resources/standards/`)
   - Conferences: `https://juanli.me/resources/conferences/` (ZH: `/zh/resources/conferences/`)
   - Glossary: `https://juanli.me/resources/glossary/` (ZH: `/zh/resources/glossary/`)
   - Seminars: `https://juanli.me/resources/seminars/` (ZH: `/zh/resources/seminars/`)

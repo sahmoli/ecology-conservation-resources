@@ -15,9 +15,10 @@ Research life already involves too much scattered bookmarking: hunting down gran
 | What you want to do | What is inside | Fastest way to use it right now |
 | :--- | :--- | :--- |
 | **Find research grants & fellowships** | **66** ecology & conservation funding programs (**13** live open calls + **53** annual/evergreen cycles) | [Browse online](https://juanli.me/resources/funding/) · [⬇️ Download Excel CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/grants.csv) ([preview](data/grants.csv)) |
-| **Compare journals & open special issues** | **55** core ecology & conservation journals + **15** currently open special-issue calls | [Browse online](https://juanli.me/resources/journals/) · [⬇️ Journals CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/journals.csv) & [⬇️ Open CFPs CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/journal-cfps.csv) ([preview](data/journals.csv)) |
-| **Avoid EN↔ZH translation pitfalls** | **185** core ecology concept senses + **21** error-prone species + **1,129** reference terms | [⬇️ Immersive Translate / DeepL TSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/glossary-translate.tsv) · [⬇️ Excel CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/glossary.csv) ([preview](data/glossary/glossary.csv) · [usage guide](#4-avoid-embarrassing-english-chinese-translation-mistakes)) |
-| **Plan conferences & student travel grants** | **28** international & regional conferences + recurring ecology seminar series | [Browse conferences](https://juanli.me/resources/conferences/) & [seminars](https://juanli.me/resources/seminars/) · [⬇️ Conferences CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/conferences.csv) ([preview](data/conferences.csv)) |
+| **Compare journals & open special issues** | **70** ecology & conservation journals + **15** currently open special-issue calls | [Browse online](https://juanli.me/resources/journals/) · [⬇️ Journals CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/journals.csv) & [⬇️ Open CFPs CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/journal-cfps.csv) ([preview](data/journals.csv)) |
+| **Check reporting standards & repositories** | **55** ecology & conservation reporting standards + **6** repository routing categories | [Browse online](https://juanli.me/resources/standards/) · [Standards CSV](data/standards/standards.csv) & [Repositories CSV](data/standards/repositories.csv) |
+| **Avoid EN↔ZH translation pitfalls** | **185** core ecology concept senses + **21** error-prone species + **1,129** reference terms | [Browse online](https://juanli.me/resources/glossary/) · [⬇️ Immersive Translate / DeepL TSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/glossary-translate.tsv) · [⬇️ Excel CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/glossary.csv) ([preview](data/glossary/glossary.csv)) |
+| **Plan conferences & student travel grants** | **28** international & regional conferences + **20** recurring ecology seminar series | [Browse conferences](https://juanli.me/resources/conferences/) & [seminars](https://juanli.me/resources/seminars/) · [⬇️ Conferences CSV](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/conferences.csv) ([preview](data/conferences.csv)) |
 | **Never miss an upcoming cutoff** | **43** verified upcoming deadlines across grants, conference abstracts & special issues | [Add the 1-click calendar feed](#3-sync-deadlines-to-your-phone-or-computer-calendar-in-1-minute) to Apple, Google, or Outlook Calendar |
 
 > **Tip for first-time GitHub visitors:** Click any **⬇️ Download** link above to save the clean file directly to your computer (or download the [complete `v2027.1.0` ZIP bundle](https://github.com/sahmoli/ecology-conservation-resources/releases/latest/download/ecology-conservation-resources-v2027.1.0.zip)), or click `preview` to inspect the table in your browser first.
@@ -37,8 +38,9 @@ Research life already involves too much scattered bookmarking: hunting down gran
 
 ## 2. Compare Core Journals, Open Special Issues & Conferences
 
-### Core Ecology & Conservation Journals + Open Special Issues
-- **Files:** [`data/journals.csv`](data/journals.csv) (**55** core journals) · [`data/journal-cfps.csv`](data/journal-cfps.csv) (**15** currently open special-issue calls for papers) · [Interactive Web Table](https://juanli.me/resources/journals/) ([中文页面](https://juanli.me/zh/resources/journals/))
+### Ecology & Conservation Journals + Open Special Issues
+- **Files:** [`data/journals.csv`](data/journals.csv) (**70** journals) · [`data/journal-cfps.csv`](data/journal-cfps.csv) (**15** currently open special-issue calls for papers) · [Interactive Web Table](https://juanli.me/resources/journals/) ([中文页面](https://juanli.me/zh/resources/journals/))
+- **Reporting Standards & Data Archiving:** [`data/standards/standards.csv`](data/standards/standards.csv) (**55** verified standards) · [`data/standards/repositories.csv`](data/standards/repositories.csv) (**6** repository routes) · [Interactive Web Directory](https://juanli.me/resources/standards/) ([中文页面](https://juanli.me/zh/resources/standards/))
 - **What it helps you check before submitting:**
   - Journal scope and disciplinary fit across conservation biology, macroecology, movement/spatial ecology, and applied management.
   - **Double-blind review alerts** (so you remember to anonymize author metadata and acknowledgments before upload).
@@ -84,7 +86,7 @@ Bookmarking websites rarely prevents a missed deadline—having cutoffs appear q
 
 ## 4. Avoid Embarrassing English-Chinese Translation Mistakes
 
-General-purpose AI translators and dictionaries routinely mistranslate foundational ecology terms by translating English words literally instead of using established Chinese scientific terminology. Browse [`data/glossary/`](data/glossary/) for a field-tested bilingual glossary ready to drop into your daily reading and writing tools *(interactive web search on `juanli.me/resources/glossary/` launching in our upcoming site update)*.
+General-purpose AI translators and dictionaries routinely mistranslate foundational ecology terms by translating English words literally instead of using established Chinese scientific terminology. Browse [`data/glossary/`](data/glossary/) or search interactively online at [`juanli.me/resources/glossary/`](https://juanli.me/resources/glossary/) ([中文词库](https://juanli.me/zh/resources/glossary/)).
 
 ### Why this matters: Common "Red-Flag" Mistranslations Caught Here
 

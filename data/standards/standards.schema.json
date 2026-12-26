@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sahmoli/ecology-conservation-resources/schemas/standards.schema.json",
+  "title": "Ecology and Conservation Reporting Standards, Data Schemas & Reproducibility Registry",
+  "description": "Factual-only public allowlist schema. Strictly excludes third-party proprietary metrics (JIF/Nature Index) and unreviewed LLM-generated summaries under personal authorship.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "acronym",
+      "title_en",
+      "title_zh",
+      "category",
+      "kind",
+      "status",
+      "display_tier",
+      "year",
+      "official_url",
+      "source_license",
+      "access",
+      "last_verified",
+      "next_review",
+      "provenance",
+      "privacy"
+    ],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "acronym": { "type": "string", "minLength": 1 },
+      "title_en": { "type": "string", "minLength": 1 },
+      "title_zh": { "type": "string", "minLength": 1 },
+      "category": {
+        "type": "string",
+        "enum": [
+          "spatial-planning",
+          "evidence-synthesis",
+          "modeling",
+          "data-standards",
+          "behavior-welfare",
+          "social-ethics",
+          "open-science-qc",
+          "sensitive-data"
+        ]
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "reporting_guideline",
+          "data_standard",
+          "appraisal_tool",
+          "guidance",
+          "principles",
+          "framework"
+        ]
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "formal_standard",
+          "peer_reviewed_guideline",
+          "community_spec"
+        ]
+      },
+      "display_tier": {
+        "type": "string",
+        "enum": ["core", "collapsed", "reference"]
+      },
+      "year": { "type": "integer", "minimum": 1990, "maximum": 2035 },
+      "ratified_year": { "type": ["integer", "null"], "minimum": 1990, "maximum": 2035 },
+      "official_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+      "tool_url": { "type": "string" },
+      "doi": { "type": "string" },
+      "source_license": {
+        "type": "string",
+        "enum": [
+          "CC_BY_4_0",
+          "CC_BY_SA",
+          "CC_BY_NC",
+          "CC0_OR_CC_BY",
+          "MIT_OR_APACHE_2",
+          "OPEN_COMMUNITY_TERMS",
+          "PUBLISHER_TERMS_LINK_ONLY",
+          "PROPRIETARY_STANDARD_LINK_ONLY"
+        ]
+      },
+      "access": {
+        "type": "string",
+        "enum": [
+          "open_web_app",
+          "open_access",
+          "open_standard",
+          "open_spec",
+          "journal_article",
+          "paid_standard"
+        ]
+      },
+      "last_verified": { "type": "string", "format": "date" },
+      "next_review": { "type": "string", "format": "date" },
+      "provenance": {
+        "type": "string",
+        "enum": ["primary_verified", "pi_reviewed", "ai_draft_do_not_export"]
+      },
+      "privacy": { "type": "string", "enum": ["public"] },
+      "notes_factual": { "type": "string" }
+    }
+  }
+}
