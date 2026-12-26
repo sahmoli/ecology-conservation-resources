@@ -3,7 +3,7 @@
   "source_mode": "local_git",
   "source_generation_id": "",
   "repository": "https://github.com/sahmoli/ecology-conservation-resources",
-  "website": "https://juanli.me/resources/funding/",
+  "website": "https://juanli.me/resources/",
   "generated_at_utc": "2026-12-26T07:02:03Z",
   "checked_date_bjt": "2026-12-26",
   "termbase_source_commit": "dcedce3",
@@ -35,6 +35,8 @@
     "grants_live_calls": 13,
     "journals": 70,
     "journal_cfps": 15,
+    "standards": 55,
+    "repositories": 6,
     "conferences": 28,
     "seminars_series": 20,
     "seminars_upcoming": 4,
@@ -42,7 +44,6 @@
     "deadlines_grants_ics_events": 3,
     "seminars_ics_events": 4,
     "glossary_core": 185,
-    "glossary_taxa_cache": 21,
     "glossary_reference_agrovoc": 1129
   }
 }
