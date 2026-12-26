@@ -15,6 +15,6 @@ The external reference lexicon layer (`data/glossary/lexicon/reference-lexicon.j
 
 This public open-data repository intentionally excludes proprietary journal impact metrics (including Clarivate Journal Impact Factors / JCR quartiles, Springer Nature Index counts, and CAS journal rankings), single-dimension `china_status` traffic lights, guessed FX conversions, and LLM-generated editorial summaries. Journal records provide factual metadata and direct links to official journal homepages, submission guidelines, and authoritative public lookup portals.
 
-## 3. Academic Independence & Non-Endorsement
+## 3. Curation & Usage Note
 
-This repository is curated independently by Juan Li's research group (Xi'an Jiaotong-Liverpool University; https://juanli.me). It is an independent open-science academic resource and is not an official institutional platform or endorsement of Xi'an Jiaotong-Liverpool University (XJTLU), the National Natural Science Foundation of China (NSFC), or any funding body, publisher, or society listed herein.
+Maintained by Prof. Juan Li's research group at Xi'an Jiaotong-Liverpool University (https://juanli.me). Entries are compiled and structured via automated scripts and AI-assisted extraction from official funder/publisher pages and open scholarly registries (OpenAlex, DOAJ, FAO AGROVOC), without manual human review. Always verify final details against the linked primary source before submitting or relying on an entry.

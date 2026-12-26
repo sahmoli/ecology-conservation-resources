@@ -29,6 +29,14 @@
     ],
     "official_lookup_urls_retained": true
   },
+  "steady_state_magnitudes": {
+    "grants": "60+",
+    "journals": "70",
+    "glossary_core": "185",
+    "standards": "55",
+    "conferences": "25+",
+    "seminars_series": "20"
+  },
   "counts": {
     "grants": 66,
     "grants_evergreen": 53,

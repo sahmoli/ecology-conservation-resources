@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Ecology &amp; Conservation Open Resources</title>
-  <desc id="hero-desc">Bilingual primary-source open research repository curated by Juan Li Lab at XJTLU: 66 grants, 70 journals and 15 CFPs, 185 bilingual glossary terms, 55 reporting standards, 28 conferences, and 20 seminar series.</desc>
+  <desc id="hero-desc">Bilingual primary-source open research repository curated by Juan Li Lab at XJTLU: 60+ grants, 70 core journals and CFPs, 185 bilingual glossary terms, 55 reporting standards, 25+ conferences, and 20 seminar series.</desc>
   <defs>
     <linearGradient id="ridge-grad" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="1028" y2="0">
       <stop offset="0%" stop-color="#94501F" stop-opacity="0.90"/>
@@ -33,43 +33,43 @@
   <g>
     <rect x="53" y="202" width="144" height="2.4" rx="1.2" fill="#94501F"/>
     <text x="197" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A8078" letter-spacing="0.6">01</text>
-    <text x="53" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">66</text>
-    <text x="53" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#201D1B">Grants &amp; Calls</text>
-    <text x="53" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.8" font-weight="400" fill="#5C524B">国内外科研基金</text>
+    <text x="53" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">60+</text>
+    <text x="53" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="600" fill="#201D1B">Grants &amp; Calls</text>
+    <text x="53" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="400" fill="#5C524B">国内外科研基金</text>
   </g>
   <g>
     <rect x="219" y="202" width="144" height="2.4" rx="1.2" fill="#1B4D52"/>
     <text x="363" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A8078" letter-spacing="0.6">02</text>
     <text x="219" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">70</text>
-    <text x="219" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#201D1B">Journals &amp; 15 CFPs</text>
-    <text x="219" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.8" font-weight="400" fill="#5C524B">核心期刊与专刊</text>
+    <text x="219" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="600" fill="#201D1B">Core Journals &amp; CFPs</text>
+    <text x="219" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="400" fill="#5C524B">核心期刊与专刊</text>
   </g>
   <g>
     <rect x="385" y="202" width="144" height="2.4" rx="1.2" fill="#275D46"/>
     <text x="529" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A8078" letter-spacing="0.6">03</text>
     <text x="385" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">185</text>
-    <text x="385" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#201D1B">Bilingual Glossary</text>
-    <text x="385" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.8" font-weight="400" fill="#5C524B">规范术语与禁译词库</text>
+    <text x="385" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="600" fill="#201D1B">Bilingual Glossary</text>
+    <text x="385" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="400" fill="#5C524B">规范术语与禁译词库</text>
   </g>
   <g>
     <rect x="551" y="202" width="144" height="2.4" rx="1.2" fill="#B06A18"/>
     <text x="695" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A8078" letter-spacing="0.6">04</text>
     <text x="551" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">55</text>
-    <text x="551" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#201D1B">Reporting Standards</text>
-    <text x="551" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.8" font-weight="400" fill="#5C524B">报告规范与数据仓储</text>
+    <text x="551" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="600" fill="#201D1B">Reporting Standards</text>
+    <text x="551" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="400" fill="#5C524B">报告规范与数据仓储</text>
   </g>
   <g>
     <rect x="717" y="202" width="144" height="2.4" rx="1.2" fill="#1F5A92"/>
     <text x="861" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A8078" letter-spacing="0.6">05</text>
-    <text x="717" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">28</text>
-    <text x="717" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#201D1B">Conferences</text>
-    <text x="717" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.8" font-weight="400" fill="#5C524B">学术会议与差旅奖</text>
+    <text x="717" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">25+</text>
+    <text x="717" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="600" fill="#201D1B">Conferences</text>
+    <text x="717" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="400" fill="#5C524B">学术会议与差旅奖</text>
   </g>
   <g>
     <rect x="883" y="202" width="144" height="2.4" rx="1.2" fill="#685F58"/>
     <text x="1027" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A8078" letter-spacing="0.6">06</text>
     <text x="883" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">20</text>
-    <text x="883" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#201D1B">Seminar Series</text>
-    <text x="883" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.8" font-weight="400" fill="#5C524B">常设公开学术讲坛</text>
+    <text x="883" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="600" fill="#201D1B">Seminar Series</text>
+    <text x="883" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="400" fill="#5C524B">常设公开学术讲坛</text>
   </g>
 </svg>

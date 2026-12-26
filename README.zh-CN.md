@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-v7.svg" alt="生态学与保护生物学开放科研资源库 — 一手核验开放数据" width="100%">
+  <img src="assets/hero-v7.svg" alt="生态学与保护生物学开放科研资源库 — 官方源开放数据" width="100%">
 </p>
 
 <p align="center">
@@ -10,19 +10,19 @@
   <a href="LICENSE-DATA">数据: CC BY 4.0</a> · <a href="LICENSE-CODE">代码: MIT</a>
 </p>
 
-面向保护生物学家、野外生态学者、研究生与课题组 PI 的一手核验开放科研资源库，涵盖结构化数据表、RFC 5545 实时截止日历与中英双语规范术语库。所有条目均直链官方原始公告并执行 90 天时效复核——严守零商业专有指标（不含 JIF/JCR/中科院分区/Nature Index）、零默认汇率换算与零大模型代写摘要的公开边界。
+面向保护生物学家、野外生态学者、研究生与课题组 PI 的官方源开放科研资源库，涵盖结构化数据表、RFC 5545 实时截止日历与中英双语规范术语库。所有条目均直链官方原始公告并附 90 天时效标记——严守零商业专有指标（不含 JIF/JCR/中科院分区/Nature Index）、零默认汇率换算与零大模型代写摘要的公开边界。
 
 ---
 
 ## 六大核心模块速查与下载
 
-| 模块 | 收录规模与核验标准 | 在线互动目录 | 数据文件与订阅日历 |
+| 模块 | 收录规模与数据口径 | 在线互动目录 | 数据文件与订阅日历 |
 | :--- | :--- | :--- | :--- |
-| **科研基金** | **66** 项资助（**13** 项开放中 + **53** 项常年/年度周期）；资助方一手原文、90 天时效复核 | [juanli.me/zh/resources/funding/](https://juanli.me/zh/resources/funding/) | [`grants.csv`](data/grants.csv) · [`grants.json`](data/grants.json) · [`deadlines-grants.ics`](calendars/deadlines-grants.ics) |
-| **期刊专刊** | **70** 本国内外核心期刊 + **15** 个在征专刊；`P→S→J` 政策矩阵、双盲审稿与 `$0` 路线 | [juanli.me/zh/resources/journals/](https://juanli.me/zh/resources/journals/) | [`journals.csv`](data/journals.csv) · [`journal-cfps.csv`](data/journal-cfps.csv) · [`journals.json`](data/journals.json) |
+| **科研基金** | **60+** 项国内外基金（覆盖实时开放与常年/年度周期项目）；直链官方原文与 90 天时效标记 | [juanli.me/zh/resources/funding/](https://juanli.me/zh/resources/funding/) | [`grants.csv`](data/grants.csv) · [`grants.json`](data/grants.json) · [`deadlines-grants.ics`](calendars/deadlines-grants.ics) |
+| **期刊专刊** | **70** 本国内外核心期刊 + 实时滚动在征专刊；`P→S→J` 政策矩阵、双盲审稿与 `$0` 路线 | [juanli.me/zh/resources/journals/](https://juanli.me/zh/resources/journals/) | [`journals.csv`](data/journals.csv) · [`journal-cfps.csv`](data/journal-cfps.csv) · [`journals.json`](data/journals.json) |
 | **双语词库** | **185** 个核心概念词义（`zh_pref` + `forbidden_zh` 红线错译）+ **1,129** 条 FAO AGROVOC 参考词 | [juanli.me/zh/resources/glossary/](https://juanli.me/zh/resources/glossary/) | [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) · [`babeldoc.csv`](data/glossary/ecology-core.babeldoc.csv) · [`reference-lexicon.csv`](data/glossary/reference-lexicon.csv) |
-| **报告规范** | **55** 项生态与保护研究报告规范与生物多样性数据标准 + **6** 类国内外合规仓储分流 | [juanli.me/zh/resources/standards/](https://juanli.me/zh/resources/standards/) | [`standards.csv`](data/standards/standards.csv) · [`repositories.csv`](data/standards/repositories.csv) · [`standards.json`](data/standards/standards.json) |
-| **学术会议** | **28** 个重要生态与保护学术会议；摘要截止日期与学生/青年差旅资助标注 | [juanli.me/zh/resources/conferences/](https://juanli.me/zh/resources/conferences/) | [`conferences.csv`](data/conferences.csv) · [`conferences.json`](data/conferences.json) · [`deadlines-all.ics`](calendars/deadlines-all.ics) |
+| **报告规范** | **55** 项研究报告规范与生物多样性数据标准 + **6** 类国内外合规仓储分流 | [juanli.me/zh/resources/standards/](https://juanli.me/zh/resources/standards/) | [`standards.csv`](data/standards/standards.csv) · [`repositories.csv`](data/standards/repositories.csv) · [`standards.json`](data/standards/standards.json) |
+| **学术会议** | **25+** 个国内外重要生态与保护学术会议；摘要截止日期与学生/青年差旅资助标注 | [juanli.me/zh/resources/conferences/](https://juanli.me/zh/resources/conferences/) | [`conferences.csv`](data/conferences.csv) · [`conferences.json`](data/conferences.json) · [`deadlines-all.ics`](calendars/deadlines-all.ics) |
 | **学术讲坛** | **20** 个国内外常态化线上/混合生态学讲坛系列 + 近期报告预告 | [juanli.me/zh/resources/seminars/](https://juanli.me/zh/resources/seminars/) | [`seminars.json`](data/seminars.json) · [`seminars.ics`](calendars/seminars.ics) |
 
 > 面向表格软件的 CSV 统一采用带 BOM 的 UTF-8（`utf-8-sig`），Excel / WPS 双击打开零乱码；面向程序与翻译工具的文件（`.tsv`、`.json`、`.yaml`、`ecology-core.babeldoc.csv`）保持无 BOM 纯 UTF-8。发现截止日期变动或遗漏条目，可直接在 [GitHub Issues](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) 填表反馈，无需懂 Git。
@@ -32,13 +32,13 @@
 ## 架构图解与三端接入
 
 <p align="center">
-  <img src="assets/architecture-v7.svg" alt="一手官方源分层核验到标准化开放资产与三端零门槛即用架构图" width="100%">
+  <img src="assets/architecture-v7.svg" alt="自动提取官方源到标准化开放资产与三端零门槛即用架构图" width="100%">
 </p>
 
 ### 1. 日历订阅与翻译词表导入（零代码）
 
 - **1 分钟订阅 `.ics` 实时截止日历**（苹果日历：*文件 → 新建日历订阅*；Google 日历：*其他日历 → + → 通过网址*；Outlook：*添加日历 → 从 Web 订阅*）：
-  - **全部 43 个近期核验截止日**（基金申报 + 会议摘要 + 专刊截稿合一）：
+  - **全部近期滚动截止日**（基金申报 + 会议摘要 + 专刊截稿合一）：
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-all.ics`
   - **仅看科研基金截止日**：
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-grants.ics`
@@ -86,7 +86,9 @@ npx skills add sahmoli/ecology-conservation-resources
 
 ---
 
-## 引用方式、开源协议与学术独立声明
+## 整理说明、引用方式与开源协议
+
+> **整理方法与使用说明：** 本目录通过自动化脚本与 AI 辅助，从各资助机构、出版商/学会官网及公开学术数据库（OpenAlex、DOAJ、FAO AGROVOC 等）提取并结构化整理，未经人工逐条审核。自动解析可能存在偏差，且官方政策与截止日期随时可能调整，正式申报、投稿或采用前请务必点击条目直链核对官方最新原文；如发现错漏，欢迎通过 [GitHub Issues](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) 指正。
 
 如本开放数据集、截止日历或双语术语库对您的教学、翻译或研究有所帮助，欢迎通过 [`CITATION.cff`](CITATION.cff) 或下方 BibTeX 引用：
 
@@ -104,4 +106,4 @@ npx skills add sahmoli/ecology-conservation-resources
 ```
 
 - **双协议开源与来源署名：** 精选数据集与日历（`data/`、`calendars/`）采用 **[CC BY 4.0](LICENSE-DATA)** 协议开放共享；脚本、校验规范与技能代码采用 **[MIT](LICENSE-CODE)** 协议。1,129 条参考术语层（`reference-lexicon.csv` / `.jsonl`）整理自 **FAO AGROVOC**（CC BY 4.0，已规范为简体中文并保留 `aims.fao.org` 原始 URI，详见 [`NOTICE`](NOTICE)）。
-- **学术独立声明：** 本项目由西交利物浦大学李娟课题组（[juanli.me](https://juanli.me)）独立策划与维护，属公益性开放科学学术资源，不代表西交利物浦大学（XJTLU）、国家自然科学基金委或表中所列任何资助及出版机构的官方立场或背书。
+- **维护团队：** 由西交利物浦大学李娟课题组（[juanli.me](https://juanli.me)）整理维护。
