@@ -1,9 +1,7 @@
 cff-version: 1.2.0
-message: "If you use these open ecology & conservation datasets, calendars, or bilingual glossary in teaching, translation, or research, please cite this repository."
+message: "Cite the working data using a pinned commit and the source_generation_id in data/release.json. Cite historical release assets by tag."
 type: dataset
 title: "Ecology & Conservation Open Resources"
-version: 2027.1.0
-date-released: 2026-12-25
 authors:
   - family-names: Li
     given-names: Juan
@@ -25,4 +23,4 @@ keywords:
   - bilingual terminology
   - open science
   - ics calendar
-abstract: "Open, allowlist-filtered datasets (60+ grants, 70 core journals & rolling CFPs, 55 reporting standards & 6 repository routes, 25+ conferences, 20 seminar series), RFC 5545 deadline calendars, and a deterministic EN-ZH bilingual terminology standard (185 canonical concept senses with red-flag mistranslations and 1,129 attributed FAO AGROVOC reference terms) for ecology and conservation biology researchers."
+abstract: "Open, allowlist-filtered datasets (66 grants, 70 core journals & rolling CFPs, 55 reporting standards & 6 repository routes, 28 conferences, 20 seminar series), RFC 5545 deadline calendars, and a deterministic EN-ZH bilingual terminology standard (185 canonical concept senses with red-flag mistranslations and 1,129 attributed FAO AGROVOC reference terms) for ecology and conservation biology researchers."

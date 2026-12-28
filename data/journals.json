@@ -1,6 +1,6 @@
 {
   "schema_version": "eco-journals-public/v1.0",
-  "checked_at": "2026-12-26",
+  "checked_at": "2026-12-28",
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -21,13 +21,254 @@
       "zero_fee_path": false,
       "review_model": "double",
       "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_source": "https://nso-journals.org/ecography",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0906-7590",
       "scirev_url": "https://scirev.org/reviews/ecography/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://nordicsocietyoikos.org/publishing-policy#Artificial-Intelligence",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "restricted",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 3,500 / GBP 2,740 / EUR 2,990",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 3,500 / GBP 2,740 / EUR 2,990",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://nordicsocietyoikos.org/publishing-policy#Artificial-Intelligence",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 3,500 / GBP 2,740 / EUR 2,990",
+          "en": "Standard research article OA processing charge, list price USD 3,500 / GBP 2,740 / EUR 2,990"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 205",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://nordicsocietyoikos.org/publishing-policy#Artificial-Intelligence",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "society"
+        },
+        "ai_images": {
+          "zh": "学会一般禁止生成式 AI 制作图像。获许可图像、讨论 AI 或基于可核实数据的工具可有有限例外，须标注。非生成式修改在图注披露。",
+          "en": "The society generally prohibits generative AI images. Limited exceptions for licensed imagery, work about AI or tools using verifiable data must be labelled. Disclose non-generative edits in captions."
+        },
+        "ai_rule": "restricted"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0906-7590"
+    },
+    {
+      "id": "remote-sensing-of-environment",
+      "name_en": "Remote Sensing of Environment",
+      "name_zh": "Remote Sensing of Environment（环境遥感）",
+      "issn": "0034-4257",
+      "track": "adjacent",
+      "homepage": "https://www.sciencedirect.com/journal/remote-sensing-of-environment",
+      "guidelines_url": "https://www.sciencedirect.com/journal/remote-sensing-of-environment/publish/guide-for-authors",
+      "publisher_en": "Elsevier",
+      "publisher_zh": "Elsevier",
+      "society_en": "",
+      "society_zh": "",
+      "is_society": false,
+      "is_dafnee": false,
+      "oa_mode": "hybrid",
+      "zero_fee_path": null,
+      "review_model": "not_stated",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.sciencedirect.com/journal/remote-sensing-of-environment/publish/guide-for-authors",
+      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0034-4257",
+      "scirev_url": "",
+      "dafnee_url": "",
+      "ai_policy_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 4,310",
+      "fees_scope_zh": "可选即时 OA 标价 USD 4,310",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+        "ai_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,310",
+          "en": "Optional immediate OA list price USD 4,310"
+        },
+        "fee_sources": [
+          {
+            "url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "APC price list 2026-12-02, row 2669",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+          "checked_on": "2026-12-28",
+          "section": "The use of AI tools in figures, images and artwork (December 2026 update)",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Elsevier 通则（2026 年 12 月）允许用 AI 辅助部分正文解释图，如概念图或流程图。图注须写明工具、版本和用途，文中 AI 声明也须披露。研究数据图须如实由底层数据生成，并在方法中报告可复现流程和所用工具。原始观察或实验图不得用 AI 伪造或改动。图形摘要应避免使用通用生成式图像工具。",
+          "en": "Elsevier's December 2026 policy permits AI assistance for certain explanatory figures, such as schematics and flow charts. Disclose the tool, version and use in the caption and disclose AI use in the article statement. Data visualisations must faithfully derive from the underlying data, with reproducible methods and tool details reported in Methods. Do not fabricate or alter primary observation or experimental images with AI. Avoid general-purpose generative image tools for graphical abstracts."
+        },
+        "ai_rule": "conditional"
+      },
+      "crossref_api_url": "https://api.crossref.org/journals/0034-4257"
+    },
+    {
+      "id": "landscape-and-urban-planning",
+      "name_en": "Landscape and Urban Planning",
+      "name_zh": "Landscape and Urban Planning（景观与城市规划）",
+      "issn": "0169-2046",
+      "track": "adjacent",
+      "homepage": "https://www.sciencedirect.com/journal/landscape-and-urban-planning",
+      "guidelines_url": "https://www.sciencedirect.com/journal/landscape-and-urban-planning/publish/guide-for-authors",
+      "publisher_en": "Elsevier",
+      "publisher_zh": "Elsevier",
+      "society_en": "",
+      "society_zh": "",
+      "is_society": false,
+      "is_dafnee": false,
+      "oa_mode": "hybrid",
+      "zero_fee_path": null,
+      "review_model": "not_stated",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.sciencedirect.com/journal/landscape-and-urban-planning/publish/guide-for-authors",
+      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0169-2046",
+      "scirev_url": "",
+      "dafnee_url": "",
+      "ai_policy_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 4,700",
+      "fees_scope_zh": "可选即时 OA 标价 USD 4,700",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+        "ai_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,700",
+          "en": "Optional immediate OA list price USD 4,700"
+        },
+        "fee_sources": [
+          {
+            "url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "APC price list 2026-12-02, row 2078",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+          "checked_on": "2026-12-28",
+          "section": "The use of AI tools in figures, images and artwork (December 2026 update)",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Elsevier 通则（2026 年 12 月）允许用 AI 辅助部分正文解释图，如概念图或流程图。图注须写明工具、版本和用途，文中 AI 声明也须披露。研究数据图须如实由底层数据生成，并在方法中报告可复现流程和所用工具。原始观察或实验图不得用 AI 伪造或改动。图形摘要应避免使用通用生成式图像工具。",
+          "en": "Elsevier's December 2026 policy permits AI assistance for certain explanatory figures, such as schematics and flow charts. Disclose the tool, version and use in the caption and disclose AI use in the article statement. Data visualisations must faithfully derive from the underlying data, with reproducible methods and tool details reported in Methods. Do not fabricate or alter primary observation or experimental images with AI. Avoid general-purpose generative image tools for graphical abstracts."
+        },
+        "ai_rule": "conditional"
+      },
+      "crossref_api_url": "https://api.crossref.org/journals/0169-2046"
+    },
+    {
+      "id": "global-environmental-change",
+      "name_en": "Global Environmental Change",
+      "name_zh": "Global Environmental Change（全球环境变化）",
+      "issn": "0959-3780",
+      "track": "adjacent",
+      "homepage": "https://www.sciencedirect.com/journal/global-environmental-change",
+      "guidelines_url": "https://www.sciencedirect.com/journal/global-environmental-change/publish/guide-for-authors",
+      "publisher_en": "Elsevier",
+      "publisher_zh": "Elsevier",
+      "society_en": "",
+      "society_zh": "",
+      "is_society": false,
+      "is_dafnee": false,
+      "oa_mode": "hybrid",
+      "zero_fee_path": null,
+      "review_model": "not_stated",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.sciencedirect.com/journal/global-environmental-change/publish/guide-for-authors",
+      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0959-3780",
+      "scirev_url": "",
+      "dafnee_url": "",
+      "ai_policy_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://www.sciencedirect.com/journal/global-environmental-change/about/insights",
+      "fees_supplementary_url": "https://www.sciencedirect.com/journal/global-environmental-change/publish/guide-for-authors",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "No subscription publication fee · Optional immediate OA list price USD 6,210 · Print colour figures are quoted separately",
+      "fees_scope_zh": "订阅发表不收出版费 · 可选即时 OA 标价 USD 6,210 · 印刷彩图另行报价",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.sciencedirect.com/journal/global-environmental-change/about/insights",
+        "ai_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+        "standard": {
+          "zh": "订阅发表不收出版费",
+          "en": "No subscription publication fee"
+        },
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 6,210",
+          "en": "Optional immediate OA list price USD 6,210"
+        },
+        "page_colour": {
+          "zh": "印刷彩图另行报价",
+          "en": "Print colour figures are quoted separately"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.sciencedirect.com/journal/global-environmental-change/about/insights",
+            "checked_on": "2026-12-28",
+            "section": "Publication options",
+            "scope": "journal"
+          },
+          {
+            "url": "https://www.sciencedirect.com/journal/global-environmental-change/publish/guide-for-authors",
+            "checked_on": "2026-12-28",
+            "section": "Color artwork",
+            "scope": "journal"
+          }
+        ],
+        "ai_source": {
+          "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+          "checked_on": "2026-12-28",
+          "section": "The use of AI tools in figures, images and artwork (December 2026 update)",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Elsevier 通则（2026 年 12 月）允许用 AI 辅助部分正文解释图，如概念图或流程图。图注须写明工具、版本和用途，文中 AI 声明也须披露。研究数据图须如实由底层数据生成，并在方法中报告可复现流程和所用工具。原始观察或实验图不得用 AI 伪造或改动。图形摘要应避免使用通用生成式图像工具。",
+          "en": "Elsevier's December 2026 policy permits AI assistance for certain explanatory figures, such as schematics and flow charts. Disclose the tool, version and use in the caption and disclose AI use in the article statement. Data visualisations must faithfully derive from the underlying data, with reproducible methods and tool details reported in Methods. Do not fabricate or alter primary observation or experimental images with AI. Avoid general-purpose generative image tools for graphical abstracts."
+        },
+        "ai_rule": "conditional"
+      },
+      "crossref_api_url": "https://api.crossref.org/journals/0959-3780"
     },
     {
       "id": "earth-system-science-data",
@@ -46,13 +287,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "open_interactive",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.earth-system-science-data.net/peer_review/interactive_review_process.html",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1866-3508",
       "scirev_url": "https://scirev.org/reviews/earth-system-science-data/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.earth-system-science-data.net/policies/ai_policy.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "illustrations_with_disclosure",
+      "ai_images_status": "",
+      "fees_source": "https://www.earth-system-science-data.net/about/article_processing_charges.html",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Full-length submissions from 1 January 2025: EUR 1,400 net, or EUR 1,260 net under an applicable institutional agreement. The APC is waived if all corresponding authors are affiliated with institutions in eligible Research4Life countries.",
+      "fees_scope_zh": "2025-01-01 起投稿的全文型稿件标价 EUR 1,400 净额；适用机构协议的费率为 EUR 1,260 净额。所有通讯作者均隶属 Research4Life 合格国家的机构时免 APC。",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.earth-system-science-data.net/about/article_processing_charges.html",
+        "ai_url": "https://www.earth-system-science-data.net/policies/ai_policy.html",
+        "standard": {
+          "zh": "2025-01-01 起投稿的全文型稿件标价 EUR 1,400 净额；适用机构协议的费率为 EUR 1,260 净额。所有通讯作者均隶属 Research4Life 合格国家的机构时免 APC。",
+          "en": "Full-length submissions from 1 January 2025: EUR 1,400 net, or EUR 1,260 net under an applicable institutional agreement. The APC is waived if all corresponding authors are affiliated with institutions in eligible Research4Life countries."
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.earth-system-science-data.net/about/article_processing_charges.html",
+            "checked_on": "2026-12-28",
+            "section": "Article processing charges for full-length articles",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://www.earth-system-science-data.net/policies/ai_policy.html",
+          "checked_on": "2026-12-28",
+          "section": "Obligations for authors",
+          "scope": "journal"
+        },
+        "ai_images": {
+          "zh": "可生成插图和示意图。须引用工具、说明目的和程度，并在方法或致谢披露。",
+          "en": "AI-generated illustrations and diagrams are permitted. Cite the tool and report its purpose and extent in Methods or Acknowledgements."
+        },
+        "ai_rule": "illustrations_with_disclosure"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1866-3508"
     },
     {
@@ -69,16 +348,60 @@
       "society_zh": "中科院昆明植物所 · 中国植物学会",
       "is_society": true,
       "is_dafnee": false,
-      "oa_mode": "diamond",
-      "zero_fee_path": true,
+      "oa_mode": "gold",
+      "zero_fee_path": false,
       "review_model": "single",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.keaipublishing.com/en/journals/plant-diversity/guide-for-authors/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2468-2659",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.keaipublishing.com/en/journals/plant-diversity/guide-for-authors/",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "prohibited",
+      "ai_images_status": "",
+      "fees_source": "https://www.keaipublishing.com/en/journals/plant-diversity/open-access-journal/",
+      "fees_supplementary_url": "https://www.keaipublishing.com/en/journals/plant-diversity/guide-for-authors/",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Research articles first submitted in 2026: USD 1,200 / CNY 8,500; from 1 January 2027: USD 2,300 / CNY 15,000",
+      "fees_scope_zh": "2026 年初投研究论文 USD 1,200 / CNY 8,500；2027-01-01 起初投 USD 2,300 / CNY 15,000",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.keaipublishing.com/en/journals/plant-diversity/open-access-journal/",
+        "ai_url": "https://www.keaipublishing.com/en/journals/plant-diversity/guide-for-authors/",
+        "standard": {
+          "zh": "2026 年初投研究论文 USD 1,200 / CNY 8,500；2027-01-01 起初投 USD 2,300 / CNY 15,000",
+          "en": "Research articles first submitted in 2026: USD 1,200 / CNY 8,500; from 1 January 2027: USD 2,300 / CNY 15,000"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.keaipublishing.com/en/journals/plant-diversity/open-access-journal/",
+            "checked_on": "2026-12-28",
+            "section": "APC by article type and submission date",
+            "scope": "journal"
+          },
+          {
+            "url": "https://www.keaipublishing.com/en/journals/plant-diversity/guide-for-authors/",
+            "checked_on": "2026-12-28",
+            "section": "Open access charges",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://www.keaipublishing.com/en/journals/plant-diversity/guide-for-authors/",
+          "checked_on": "2026-12-28",
+          "section": "Generative AI and figures",
+          "scope": "journal"
+        },
+        "ai_images": {
+          "zh": "稿件图像不得用生成式 AI 生成或修改；科研方法例外须在方法中写明工具与版本以便复现。",
+          "en": "Do not generate or alter manuscript images with generative AI. For use integral to the research method, describe the tool and version reproducibly in Methods."
+        },
+        "ai_rule": "prohibited"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2468-2659"
     },
     {
@@ -95,16 +418,36 @@
       "society_zh": "北京林业大学 & 中国鸟类学会相关学界",
       "is_society": true,
       "is_dafnee": true,
-      "oa_mode": "gold_waived",
-      "zero_fee_path": true,
+      "oa_mode": "gold",
+      "zero_fee_path": null,
       "review_model": "single",
       "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_source": "https://www.keaipublishing.com/en/journals/avian-research/guide-for-authors/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2053-7166",
       "scirev_url": "https://scirev.org/reviews/avian-research/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.keaipublishing.com/en/journals/avian-research/guide-for-authors/",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.keaipublishing.com/en/journals/avian-research/guide-for-authors/",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.keaipublishing.com/en/journals/avian-research/guide-for-authors/",
+        "ai_url": "https://www.keaipublishing.com/en/journals/avian-research/guide-for-authors/",
+        "fee_entrypoints": [
+          "https://www.keaipublishing.com/en/journals/avian-research/guide-for-authors/",
+          "https://www.keaipublishing.com/en/journals/avian-research/open-access/",
+          "https://www.keaipublishing.com/en/journals/avian-research"
+        ],
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2053-7166"
     },
     {
@@ -125,12 +468,43 @@
       "zero_fee_path": false,
       "review_model": "double",
       "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_source": "https://www.biodiversity-science.net/CN/column/column49.shtml",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1005-0094",
       "scirev_url": "https://scirev.org/reviews/biodiversity-science/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.biodiversity-science.net/CN/column/column49.shtml",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.biodiversity-science.net/CN/column/column49.shtml",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Review and print page charges apply on acceptance · Author guidelines list separate black-and-white and colour print rates",
+      "fees_scope_zh": "录用后须付审稿费和印刷版面费 · 作者指南列黑白和彩色的不同印刷页收费",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.biodiversity-science.net/CN/column/column49.shtml",
+        "ai_url": "https://www.biodiversity-science.net/CN/column/column49.shtml",
+        "standard": {
+          "zh": "录用后须付审稿费和印刷版面费",
+          "en": "Review and print page charges apply on acceptance"
+        },
+        "page_colour": {
+          "zh": "作者指南列黑白和彩色的不同印刷页收费",
+          "en": "Author guidelines list separate black-and-white and colour print rates"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.biodiversity-science.net/CN/column/column49.shtml",
+            "checked_on": "2026-12-28",
+            "section": "撰稿要求 — 审稿费和版面费",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1005-0094"
     },
     {
@@ -151,12 +525,49 @@
       "zero_fee_path": false,
       "review_model": "not_stated",
       "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_source": "https://www.ecologica.cn/stxb/site/menu/20080722101552001",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1000-0933",
       "scirev_url": "https://scirev.org/reviews/acta-ecologica-sinica/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.ecologica.cn/stxb/news/view/20261119110534001",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.ecologica.cn/stxb/site/menu/20080722101552001",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "A publication charge applies on acceptance",
+      "fees_scope_zh": "录用后收发表费",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.ecologica.cn/stxb/ch/index.aspx",
+        "ai_url": "https://www.ecologica.cn/stxb/news/view/20261119110534001",
+        "standard": {
+          "zh": "录用后收发表费",
+          "en": "A publication charge applies on acceptance"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.ecologica.cn/stxb/site/menu/20080722101552001",
+            "checked_on": "2026-12-28",
+            "section": "投稿须知 — 录用后收发表费",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_images": {
+          "zh": "2026-11-19 发布的刊规限 AI 写作用于改善可读性和语言表达，并鼓励在首次投稿时于参考文献前单列声明。原始研究图片须保留证据完整性，允许的统一技术处理须在方法或图注说明。正文概念示意图的生成式 AI 许可未明示。",
+          "en": "The journal rules issued 19 November 2026 limit AI writing assistance to readability and language, and encourage a separate disclosure before the references on initial submission. Preserve the integrity of original research images and describe permitted uniform technical processing in Methods or the caption. Permission for generative AI in conceptual schematics is unspecified."
+        },
+        "ai_source": {
+          "url": "https://www.ecologica.cn/stxb/news/view/20261119110534001",
+          "checked_on": "2026-12-28",
+          "section": "期刊出版制度：三、人工智能政策；作者职责",
+          "scope": "journal"
+        }
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1000-0933"
     },
     {
@@ -177,12 +588,50 @@
       "zero_fee_path": true,
       "review_model": "open_peer_review",
       "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_source": "https://peercommunityjournal.org/page/about/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2804-3871",
       "scirev_url": "",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://peercommunityjournal.org/page/authors/",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "prohibited",
+      "ai_images_status": "",
+      "fees_source": "https://peercommunityjournal.org/page/authors/",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "No author fee for articles recommended by a PCI and submitted to this journal for publication",
+      "fees_scope_zh": "获 PCI 推荐并选择本刊发表的稿件不收作者费用",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://peercommunityjournal.org/page/authors/",
+        "ai_url": "https://peercommunityjournal.org/page/authors/",
+        "standard": {
+          "zh": "获 PCI 推荐并选择本刊发表的稿件不收作者费用",
+          "en": "No author fee for articles recommended by a PCI and submitted to this journal for publication"
+        },
+        "fee_sources": [
+          {
+            "url": "https://peercommunityjournal.org/page/authors/",
+            "checked_on": "2026-12-28",
+            "section": "Scope and publication criteria",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": true,
+        "ai_source": {
+          "url": "https://peercommunityjournal.org/page/authors/",
+          "checked_on": "2026-12-28",
+          "section": "Using AI to generate text, code and illustrations",
+          "scope": "journal"
+        },
+        "ai_images": {
+          "zh": "不得用 AI 生成插图。",
+          "en": "Do not use AI to generate illustrations."
+        },
+        "ai_rule": "prohibited"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2804-3871"
     },
     {
@@ -203,12 +652,60 @@
       "zero_fee_path": true,
       "review_model": "double",
       "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_source": "https://nso-journals.org/oikos",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1600-0706",
       "scirev_url": "",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://nordicsocietyoikos.org/publishing-policy#Artificial-Intelligence",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "restricted",
+      "ai_images_status": "",
+      "fees_source": "https://nordicsocietyoikos.org/publishing-policy#Publication-fees",
+      "fees_supplementary_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "No publication fee on the subscription route · Optional immediate OA list price USD 3,820 / GBP 1,970 / EUR 2,870",
+      "fees_scope_zh": "订阅发表不收出版费 · 可选即时 OA 标价 USD 3,820 / GBP 1,970 / EUR 2,870",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://nordicsocietyoikos.org/publishing-policy#Artificial-Intelligence",
+        "standard": {
+          "zh": "订阅发表不收出版费",
+          "en": "No publication fee on the subscription route"
+        },
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 3,820 / GBP 1,970 / EUR 2,870",
+          "en": "Optional immediate OA list price USD 3,820 / GBP 1,970 / EUR 2,870"
+        },
+        "fee_sources": [
+          {
+            "url": "https://nordicsocietyoikos.org/publishing-policy#Publication-fees",
+            "checked_on": "2026-12-28",
+            "section": "Publication fees",
+            "scope": "society"
+          },
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 932",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": true,
+        "ai_source": {
+          "url": "https://nordicsocietyoikos.org/publishing-policy#Artificial-Intelligence",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "society"
+        },
+        "ai_images": {
+          "zh": "学会一般禁止生成式 AI 制作图像。获许可图像、讨论 AI 或基于可核实数据的工具可有有限例外，须标注。非生成式修改在图注披露。",
+          "en": "The society generally prohibits generative AI images. Limited exceptions for licensed imagery, work about AI or tools using verifiable data must be labelled. Disclose non-generative edits in captions."
+        },
+        "ai_rule": "restricted"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1600-0706"
     },
     {
@@ -228,13 +725,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "single",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.cambridge.org/core/journals/oryx/information/peer-review-information",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1365-3008",
       "scirev_url": "",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.cambridge.org/core/journals/oryx/information/author-instructions/preparing-your-materials",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://www.cambridge.org/core/journals/oryx/information/author-instructions/fees-and-pricing",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article APC, list price GBP 2,610 or USD 3,655",
+      "fees_scope_zh": "常规研究论文 APC 标价 GBP 2,610 或 USD 3,655",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.cambridge.org/core/journals/oryx/information/author-instructions/fees-and-pricing",
+        "ai_url": "https://www.cambridge.org/core/journals/oryx/information/author-instructions/preparing-your-materials",
+        "standard": {
+          "zh": "常规研究论文 APC 标价 GBP 2,610 或 USD 3,655",
+          "en": "Standard research article APC, list price GBP 2,610 or USD 3,655"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.cambridge.org/core/journals/oryx/information/author-instructions/fees-and-pricing",
+            "checked_on": "2026-12-28",
+            "section": "Article processing charges",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://www.cambridge.org/core/journals/oryx/information/author-instructions/preparing-your-materials",
+          "checked_on": "2026-12-28",
+          "section": "Guidance on AI use for figures and images",
+          "scope": "journal"
+        },
+        "ai_images": {
+          "zh": "可在有输入权利且不误导时用 AI 生成部分科学图表。不可生成装饰图或照片；生成或修改须在图注披露。",
+          "en": "Some scientific graphs or diagrams may use AI if you have rights to the inputs and the result is not misleading. Do not generate decorative images or photos; disclose generation or alteration in captions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1365-3008"
     },
     {
@@ -254,13 +789,44 @@
       "oa_mode": "hybrid",
       "zero_fee_path": true,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.cell.com/editorial-policies",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2590-3322",
       "scirev_url": "https://scirev.org/reviews/one-earth/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.cell.com/one-earth/information-for-authors/article-types",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.sciencedirect.com/journal/one-earth/about/insights",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "No publication fee on the standard subscription route · Optional immediate OA list price USD 9,170; the advertised submission rate through 30 June 2027 is USD 6,877.50",
+      "fees_scope_zh": "常规订阅发表不收出版费 · 可选即时 OA 标价 USD 9,170；2027-06-30 当日或之前投稿的公开费率为 USD 6,877.50",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.sciencedirect.com/journal/one-earth/about/insights",
+        "ai_url": "https://www.cell.com/one-earth/information-for-authors/article-types",
+        "standard": {
+          "zh": "常规订阅发表不收出版费",
+          "en": "No publication fee on the standard subscription route"
+        },
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 9,170；2027-06-30 当日或之前投稿的公开费率为 USD 6,877.50",
+          "en": "Optional immediate OA list price USD 9,170; the advertised submission rate through 30 June 2027 is USD 6,877.50"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.sciencedirect.com/journal/one-earth/about/insights",
+            "checked_on": "2026-12-28",
+            "section": "Article publishing options",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": true
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2590-3322"
     },
     {
@@ -278,15 +844,45 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.cell.com/editorial-policies",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0960-9822",
       "scirev_url": "https://scirev.org/reviews/current-biology/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.cell.com/current-biology/information-for-authors/article-types",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.sciencedirect.com/journal/current-biology/about/insights",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "No base publication fee on the subscription route · Optional immediate OA list price USD 7,030",
+      "fees_scope_zh": "常规订阅不收基础出版费 · 可选即时 OA 标价 USD 7,030",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.sciencedirect.com/journal/current-biology",
+        "ai_url": "https://www.cell.com/current-biology/information-for-authors/article-types",
+        "standard": {
+          "zh": "常规订阅不收基础出版费",
+          "en": "No base publication fee on the subscription route"
+        },
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 7,030",
+          "en": "Optional immediate OA list price USD 7,030"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.sciencedirect.com/journal/current-biology/about/insights",
+            "checked_on": "2026-12-28",
+            "section": "Publishing options",
+            "scope": "journal"
+          }
+        ]
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0960-9822"
     },
     {
@@ -304,16 +900,94 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.cell.com/editorial-policies",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0169-5347",
       "scirev_url": "https://scirev.org/reviews/trends-in-ecology-and-evolution/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.cell.com/trends/ecology-evolution/authors",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 7,030",
+      "fees_scope_zh": "可选即时 OA 标价 USD 7,030",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+        "ai_url": "https://www.cell.com/trends/ecology-evolution/authors",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 7,030",
+          "en": "Optional immediate OA list price USD 7,030"
+        },
+        "fee_sources": [
+          {
+            "url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "APC price list 2026-12-02, row 3156",
+            "scope": "publisher"
+          }
+        ]
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0169-5347"
+    },
+    {
+      "id": "annual-review-of-ecology-evolution-and-systematics",
+      "name_en": "Annual Review of Ecology, Evolution, and Systematics",
+      "name_zh": "Annual Review of Ecology, Evolution, and Systematics（生态、进化与系统学年评）",
+      "issn": "1543-592X",
+      "track": "ecology",
+      "homepage": "https://www.annualreviews.org/content/journals/ecolsys",
+      "guidelines_url": "https://www.annualreviews.org/page/authors/general-information",
+      "publisher_en": "Annual Reviews (Non-profit)",
+      "publisher_zh": "Annual Reviews（非营利）",
+      "society_en": "",
+      "society_zh": "",
+      "is_society": false,
+      "is_dafnee": true,
+      "oa_mode": "s2o",
+      "zero_fee_path": null,
+      "review_model": "unverified",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.annualreviews.org/content/journals/ecolsys",
+      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1543-592X",
+      "scirev_url": "",
+      "dafnee_url": "https://dafnee.isem-evolution.fr/",
+      "ai_policy_url": "https://www.annualreviews.org/page/authors/general-information",
+      "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.annualreviews.org/s2o_supplement",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Volume 57 (2026) is listed under Subscribe to Open, subject to the annual support terms",
+      "fees_scope_zh": "2026 年第 57 卷列入 S2O 计划；适用卷按年度支持决定",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.annualreviews.org/s2o_supplement",
+        "ai_url": "https://www.annualreviews.org/page/authors/general-information",
+        "standard": {
+          "zh": "2026 年第 57 卷列入 S2O 计划；适用卷按年度支持决定",
+          "en": "Volume 57 (2026) is listed under Subscribe to Open, subject to the annual support terms"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.annualreviews.org/s2o_supplement",
+            "checked_on": "2026-12-28",
+            "section": "2026 Subscribe to Open volumes",
+            "scope": "journal"
+          }
+        ]
+      },
+      "crossref_api_url": "https://api.crossref.org/journals/1543-592X"
     },
     {
       "id": "global-change-biology",
@@ -330,15 +1004,52 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1354-1013",
       "scirev_url": "https://scirev.org/reviews/global-change-biology/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 4,780 / GBP 3,340 / EUR 4,070",
+      "fees_scope_zh": "可选即时 OA 标价 USD 4,780 / GBP 3,340 / EUR 4,070",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,780 / GBP 3,340 / EUR 4,070",
+          "en": "Optional immediate OA list price USD 4,780 / GBP 3,340 / EUR 4,070"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 458",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1354-1013"
     },
     {
@@ -356,16 +1067,121 @@
       "is_society": true,
       "is_dafnee": true,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1464-7931",
       "scirev_url": "",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 5,610 / GBP 3,760 / EUR 4,660",
+      "fees_scope_zh": "可选即时 OA 标价 USD 5,610 / GBP 3,760 / EUR 4,660",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 5,610 / GBP 3,760 / EUR 4,660",
+          "en": "Optional immediate OA list price USD 5,610 / GBP 3,760 / EUR 4,660"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 166",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1464-7931"
+    },
+    {
+      "id": "the-isme-journal",
+      "name_en": "The ISME Journal",
+      "name_zh": "The ISME Journal（国际微生物生态学会会刊）",
+      "issn": "1751-7362",
+      "track": "ecology",
+      "homepage": "https://academic.oup.com/ismej",
+      "guidelines_url": "https://academic.oup.com/ismej/pages/author-guidelines",
+      "publisher_en": "ISME / Oxford University Press",
+      "publisher_zh": "ISME / 牛津大学出版社 (OUP)",
+      "society_en": "International Society for Microbial Ecology",
+      "society_zh": "国际微生物生态学会 (ISME)",
+      "is_society": true,
+      "is_dafnee": true,
+      "oa_mode": "gold",
+      "zero_fee_path": false,
+      "review_model": "unverified",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://academic.oup.com/journals",
+      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1751-7362",
+      "scirev_url": "",
+      "dafnee_url": "https://dafnee.isem-evolution.fr/",
+      "ai_policy_url": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://academic.oup.com/ismej/pages/author-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Fully open access. Accepted research articles incur an APC, subject to institutional coverage or eligible waivers. ISME-member corresponding authors receive a 10% discount. Use the author-guidelines calculator for the applicable charge. · The journal has no page or colour charges.",
+      "fees_scope_zh": "全开放获取。普通研究稿录用后须付 APC，可由适用机构协议支付或按条件减免。通讯作者为 ISME 会员时减收 10%；按作者指南计算器核价。 · 本刊不收版面费或彩图费。",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://academic.oup.com/ismej/pages/author-guidelines",
+        "ai_url": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+        "fee_sources": [
+          {
+            "url": "https://academic.oup.com/ismej/pages/author-guidelines",
+            "checked_on": "2026-12-28",
+            "section": "Charges — Open access charges; Colour charges; Page charges",
+            "scope": "journal"
+          }
+        ],
+        "standard": {
+          "zh": "全开放获取。普通研究稿录用后须付 APC，可由适用机构协议支付或按条件减免。通讯作者为 ISME 会员时减收 10%；按作者指南计算器核价。",
+          "en": "Fully open access. Accepted research articles incur an APC, subject to institutional coverage or eligible waivers. ISME-member corresponding authors receive a 10% discount. Use the author-guidelines calculator for the applicable charge."
+        },
+        "no_mandatory_fee": false,
+        "page_colour": {
+          "zh": "本刊不收版面费或彩图费。",
+          "en": "The journal has no page or colour charges."
+        },
+        "ai_source": {
+          "url": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+          "checked_on": "2026-12-28",
+          "section": "Permissible uses and disclosure requirements; adopted in The ISME Journal Author guidelines",
+          "scope": "publisher"
+        },
+        "ai_rule": "conditional",
+        "ai_images": {
+          "zh": "刊方要求遵守 OUP 通则。正文解释性示意图通常可用生成式 AI，但须在投稿信及方法或致谢中披露工具、版本和用途。不得用生成式 AI 生成或修改原始事实性或科研证据图像。",
+          "en": "The journal adopts OUP’s policy. Generative AI is typically permitted for explanatory schematics if disclosed, with the tool, version and use reported in the cover letter and in Methods or Acknowledgements. Do not generate or alter primary factual or scientific evidence images."
+        }
+      },
+      "crossref_api_url": "https://api.crossref.org/journals/1751-7362"
     },
     {
       "id": "new-phytologist",
@@ -382,15 +1198,52 @@
       "is_society": true,
       "is_dafnee": true,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://nph.onlinelibrary.wiley.com/hub/journal/14698137/homepage/forauthors.html",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0028-646X",
       "scirev_url": "",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 5,790 / GBP 3,860 / EUR 4,850",
+      "fees_scope_zh": "可选即时 OA 标价 USD 5,790 / GBP 3,860 / EUR 4,850",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 5,790 / GBP 3,860 / EUR 4,850",
+          "en": "Optional immediate OA list price USD 5,790 / GBP 3,860 / EUR 4,850"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 908",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0028-646X"
     },
     {
@@ -408,15 +1261,52 @@
       "is_society": true,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1461-023X",
       "scirev_url": "https://scirev.org/reviews/ecology-letters/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 5,300 / GBP 3,510 / EUR 4,440",
+      "fees_scope_zh": "可选即时 OA 标价 USD 5,300 / GBP 3,510 / EUR 4,440",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 5,300 / GBP 3,510 / EUR 4,440",
+          "en": "Optional immediate OA list price USD 5,300 / GBP 3,510 / EUR 4,440"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 350",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1461-023X"
     },
     {
@@ -436,13 +1326,61 @@
       "oa_mode": "hybrid",
       "zero_fee_path": false,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1540-9295",
       "scirev_url": "https://scirev.org/reviews/frontiers-in-ecology-and-the-environment/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://esa.org/publications/our-policies/publication-fee",
+      "fees_supplementary_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research articles without purchased open access incur USD 75 per typeset PDF page. Frontiers Letters are exempt from this charge. · Optional immediate OA list price USD 4,170 / GBP 2,780 / EUR 3,480",
+      "fees_scope_zh": "普通研究稿不购买即时 OA 时，版面费为 USD 75／排版 PDF 页。 本刊 Letters 不适用此费率。 · 可选即时 OA 标价 USD 4,170 / GBP 2,780 / EUR 3,480",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://esa.org/publications/our-policies/publication-fee",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,170 / GBP 2,780 / EUR 3,480",
+          "en": "Optional immediate OA list price USD 4,170 / GBP 2,780 / EUR 3,480"
+        },
+        "fee_sources": [
+          {
+            "url": "https://esa.org/publications/our-policies/publication-fee",
+            "checked_on": "2026-12-28",
+            "section": "Page Charges",
+            "scope": "society"
+          },
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 431",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional",
+        "standard": {
+          "zh": "普通研究稿不购买即时 OA 时，版面费为 USD 75／排版 PDF 页。 本刊 Letters 不适用此费率。",
+          "en": "Standard research articles without purchased open access incur USD 75 per typeset PDF page. Frontiers Letters are exempt from this charge."
+        },
+        "no_mandatory_fee": false
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1540-9295"
     },
     {
@@ -460,15 +1398,52 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1466-822X",
       "scirev_url": "https://scirev.org/reviews/global-ecology-and-biogeography/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 5,250 / GBP 3,520 / EUR 4,410",
+      "fees_scope_zh": "可选即时 OA 标价 USD 5,250 / GBP 3,520 / EUR 4,410",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 5,250 / GBP 3,520 / EUR 4,410",
+          "en": "Optional immediate OA list price USD 5,250 / GBP 3,520 / EUR 4,410"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 459",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1466-822X"
     },
     {
@@ -486,15 +1461,52 @@
       "is_society": true,
       "is_dafnee": true,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.britishecologicalsociety.org/publications/journals",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0022-0477",
       "scirev_url": "https://scirev.org/reviews/journal-of-ecology/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 3,970 / GBP 2,650 / EUR 3,300",
+      "fees_scope_zh": "可选即时 OA 标价 USD 3,970 / GBP 2,650 / EUR 3,300",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 3,970 / GBP 2,650 / EUR 3,300",
+          "en": "Optional immediate OA list price USD 3,970 / GBP 2,650 / EUR 3,300"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 656",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0022-0477"
     },
     {
@@ -514,13 +1526,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "double",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:0269-8463",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0269-8463",
       "scirev_url": "https://scirev.org/reviews/functional-ecology/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 3,430 / GBP 2,860 / EUR 3,290",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 3,430 / GBP 2,860 / EUR 3,290",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 3,430 / GBP 2,860 / EUR 3,290",
+          "en": "Standard research article OA processing charge, list price USD 3,430 / GBP 2,860 / EUR 3,290"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 248",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0269-8463"
     },
     {
@@ -540,13 +1590,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1366-9516",
       "scirev_url": "https://scirev.org/reviews/diversity-and-distributions/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 4,150 / GBP 3,160 / EUR 3,530",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 4,150 / GBP 3,160 / EUR 3,530",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 4,150 / GBP 3,160 / EUR 3,530",
+          "en": "Standard research article OA processing charge, list price USD 4,150 / GBP 3,160 / EUR 3,530"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 199",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1366-9516"
     },
     {
@@ -564,15 +1652,52 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0962-1083",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 5,210 / GBP 3,900 / EUR 4,550",
+      "fees_scope_zh": "可选即时 OA 标价 USD 5,210 / GBP 3,900 / EUR 4,550",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 5,210 / GBP 3,900 / EUR 4,550",
+          "en": "Optional immediate OA list price USD 5,210 / GBP 3,900 / EUR 4,550"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 877",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0962-1083"
     },
     {
@@ -592,13 +1717,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "double",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2041-210X",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2041-210X",
       "scirev_url": "https://scirev.org/reviews/methods-in-ecology-and-evolution/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 3,780 / GBP 2,860 / EUR 3,190",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 3,780 / GBP 2,860 / EUR 3,190",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 3,780 / GBP 2,860 / EUR 3,190",
+          "en": "Standard research article OA processing charge, list price USD 3,780 / GBP 2,860 / EUR 3,190"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 481",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2041-210X"
     },
     {
@@ -618,13 +1781,61 @@
       "oa_mode": "hybrid",
       "zero_fee_path": false,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0012-9658",
       "scirev_url": "https://scirev.org/reviews/ecology/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://esa.org/publications/our-policies/publication-fee",
+      "fees_supplementary_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research articles without purchased open access incur USD 75 per typeset PDF page. · Optional immediate OA list price USD 4,170 / GBP 2,780 / EUR 3,480",
+      "fees_scope_zh": "普通研究稿不购买即时 OA 时，版面费为 USD 75／排版 PDF 页。 · 可选即时 OA 标价 USD 4,170 / GBP 2,780 / EUR 3,480",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://esa.org/publications/our-policies/publication-fee",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,170 / GBP 2,780 / EUR 3,480",
+          "en": "Optional immediate OA list price USD 4,170 / GBP 2,780 / EUR 3,480"
+        },
+        "fee_sources": [
+          {
+            "url": "https://esa.org/publications/our-policies/publication-fee",
+            "checked_on": "2026-12-28",
+            "section": "Page Charges",
+            "scope": "society"
+          },
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 349",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional",
+        "standard": {
+          "zh": "普通研究稿不购买即时 OA 时，版面费为 USD 75／排版 PDF 页。",
+          "en": "Standard research articles without purchased open access incur USD 75 per typeset PDF page."
+        },
+        "no_mandatory_fee": false
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0012-9658"
     },
     {
@@ -642,15 +1853,52 @@
       "is_society": true,
       "is_dafnee": true,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.britishecologicalsociety.org/publications/journals",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0021-8790",
       "scirev_url": "https://scirev.org/reviews/journal-of-animal-ecology/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 3,970 / GBP 2,650 / EUR 3,300",
+      "fees_scope_zh": "可选即时 OA 标价 USD 3,970 / GBP 2,650 / EUR 3,300",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 3,970 / GBP 2,650 / EUR 3,300",
+          "en": "Optional immediate OA list price USD 3,970 / GBP 2,650 / EUR 3,300"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 609",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0021-8790"
     },
     {
@@ -670,92 +1918,62 @@
       "oa_mode": "hybrid",
       "zero_fee_path": false,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0012-9615",
       "scirev_url": "https://scirev.org/reviews/ecological-monographs/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://esa.org/publications/our-policies/publication-fee",
+      "fees_supplementary_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research articles without purchased open access incur USD 75 per typeset PDF page. · Optional immediate OA list price USD 4,170 / GBP 2,780 / EUR 3,480",
+      "fees_scope_zh": "普通研究稿不购买即时 OA 时，版面费为 USD 75／排版 PDF 页。 · 可选即时 OA 标价 USD 4,170 / GBP 2,780 / EUR 3,480",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://esa.org/publications/our-policies/publication-fee",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,170 / GBP 2,780 / EUR 3,480",
+          "en": "Optional immediate OA list price USD 4,170 / GBP 2,780 / EUR 3,480"
+        },
+        "fee_sources": [
+          {
+            "url": "https://esa.org/publications/our-policies/publication-fee",
+            "checked_on": "2026-12-28",
+            "section": "Page Charges",
+            "scope": "society"
+          },
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 347",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional",
+        "standard": {
+          "zh": "普通研究稿不购买即时 OA 时，版面费为 USD 75／排版 PDF 页。",
+          "en": "Standard research articles without purchased open access incur USD 75 per typeset PDF page."
+        },
+        "no_mandatory_fee": false
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0012-9615"
-    },
-    {
-      "id": "remote-sensing-of-environment",
-      "name_en": "Remote Sensing of Environment",
-      "name_zh": "Remote Sensing of Environment（环境遥感）",
-      "issn": "0034-4257",
-      "track": "adjacent",
-      "homepage": "https://www.sciencedirect.com/journal/remote-sensing-of-environment",
-      "guidelines_url": "https://www.sciencedirect.com/journal/remote-sensing-of-environment/publish/guide-for-authors",
-      "publisher_en": "Elsevier",
-      "publisher_zh": "Elsevier",
-      "society_en": "",
-      "society_zh": "",
-      "is_society": false,
-      "is_dafnee": false,
-      "oa_mode": "hybrid",
-      "zero_fee_path": true,
-      "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
-      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0034-4257",
-      "scirev_url": "",
-      "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
-      "crossref_api_url": "https://api.crossref.org/journals/0034-4257"
-    },
-    {
-      "id": "landscape-and-urban-planning",
-      "name_en": "Landscape and Urban Planning",
-      "name_zh": "Landscape and Urban Planning（景观与城市规划）",
-      "issn": "0169-2046",
-      "track": "adjacent",
-      "homepage": "https://www.sciencedirect.com/journal/landscape-and-urban-planning",
-      "guidelines_url": "https://www.sciencedirect.com/journal/landscape-and-urban-planning/publish/guide-for-authors",
-      "publisher_en": "Elsevier",
-      "publisher_zh": "Elsevier",
-      "society_en": "",
-      "society_zh": "",
-      "is_society": false,
-      "is_dafnee": false,
-      "oa_mode": "hybrid",
-      "zero_fee_path": true,
-      "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
-      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0169-2046",
-      "scirev_url": "",
-      "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
-      "crossref_api_url": "https://api.crossref.org/journals/0169-2046"
-    },
-    {
-      "id": "global-environmental-change",
-      "name_en": "Global Environmental Change",
-      "name_zh": "Global Environmental Change（全球环境变化）",
-      "issn": "0959-3780",
-      "track": "adjacent",
-      "homepage": "https://www.sciencedirect.com/journal/global-environmental-change",
-      "guidelines_url": "https://www.sciencedirect.com/journal/global-environmental-change/publish/guide-for-authors",
-      "publisher_en": "Elsevier",
-      "publisher_zh": "Elsevier",
-      "society_en": "",
-      "society_zh": "",
-      "is_society": false,
-      "is_dafnee": false,
-      "oa_mode": "hybrid",
-      "zero_fee_path": true,
-      "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
-      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0959-3780",
-      "scirev_url": "",
-      "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
-      "crossref_api_url": "https://api.crossref.org/journals/0959-3780"
     },
     {
       "id": "fish-and-fisheries",
@@ -772,15 +1990,52 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1467-2960",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 5,250 / GBP 3,470 / EUR 4,360",
+      "fees_scope_zh": "可选即时 OA 标价 USD 5,250 / GBP 3,470 / EUR 4,360",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 5,250 / GBP 3,470 / EUR 4,360",
+          "en": "Optional immediate OA list price USD 5,250 / GBP 3,470 / EUR 4,360"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 423",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1467-2960"
     },
     {
@@ -800,13 +2055,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1755-263X",
       "scirev_url": "https://scirev.org/reviews/conservation-letters/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 4,290 / GBP 2,680 / EUR 3,210",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 4,290 / GBP 2,680 / EUR 3,210",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 4,290 / GBP 2,680 / EUR 3,210",
+          "en": "Standard research article OA processing charge, list price USD 4,290 / GBP 2,680 / EUR 3,210"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 185",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1755-263X"
     },
     {
@@ -824,15 +2117,52 @@
       "is_society": true,
       "is_dafnee": true,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.britishecologicalsociety.org/publications/journals",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0021-8901",
       "scirev_url": "https://scirev.org/reviews/journal-of-applied-ecology/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 3,970 / GBP 2,650 / EUR 3,300",
+      "fees_scope_zh": "可选即时 OA 标价 USD 3,970 / GBP 2,650 / EUR 3,300",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 3,970 / GBP 2,650 / EUR 3,300",
+          "en": "Optional immediate OA list price USD 3,970 / GBP 2,650 / EUR 3,300"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 613",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0021-8901"
     },
     {
@@ -850,15 +2180,52 @@
       "is_society": true,
       "is_dafnee": true,
       "oa_mode": "hybrid",
-      "zero_fee_path": false,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0888-8892",
       "scirev_url": "https://scirev.org/reviews/conservation-biology/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 3,400 / GBP 2,270 / EUR 2,850",
+      "fees_scope_zh": "可选即时 OA 标价 USD 3,400 / GBP 2,270 / EUR 2,850",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 3,400 / GBP 2,270 / EUR 2,850",
+          "en": "Optional immediate OA list price USD 3,400 / GBP 2,270 / EUR 2,850"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 283",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0888-8892"
     },
     {
@@ -878,13 +2245,55 @@
       "oa_mode": "hybrid",
       "zero_fee_path": true,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://www.sciencedirect.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0006-3207",
       "scirev_url": "https://scirev.org/reviews/biological-conservation/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://www.sciencedirect.com/journal/biological-conservation/about/insights",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "No publication fee on the standard subscription route · Optional immediate OA list price USD 3,640",
+      "fees_scope_zh": "常规订阅发表不收出版费 · 可选即时 OA 标价 USD 3,640",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.sciencedirect.com/journal/biological-conservation/about/insights",
+        "ai_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+        "standard": {
+          "zh": "常规订阅发表不收出版费",
+          "en": "No publication fee on the standard subscription route"
+        },
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 3,640",
+          "en": "Optional immediate OA list price USD 3,640"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.sciencedirect.com/journal/biological-conservation/about/insights",
+            "checked_on": "2026-12-28",
+            "section": "Publication options",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": true,
+        "ai_images": {
+          "zh": "Elsevier 通则（2026 年 12 月）允许用 AI 辅助部分正文解释图，如概念图或流程图。图注须写明工具、版本和用途，文中 AI 声明也须披露。研究数据图须如实由底层数据生成，并在方法中报告可复现流程和所用工具。原始观察或实验图不得用 AI 伪造或改动。图形摘要应避免使用通用生成式图像工具。",
+          "en": "Elsevier's December 2026 policy permits AI assistance for certain explanatory figures, such as schematics and flow charts. Disclose the tool, version and use in the caption and disclose AI use in the article statement. Data visualisations must faithfully derive from the underlying data, with reproducible methods and tool details reported in Methods. Do not fabricate or alter primary observation or experimental images with AI. Avoid general-purpose generative image tools for graphical abstracts."
+        },
+        "ai_rule": "conditional",
+        "ai_source": {
+          "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+          "checked_on": "2026-12-28",
+          "section": "The use of AI tools in figures, images and artwork (December 2026 update)",
+          "scope": "publisher"
+        }
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0006-3207"
     },
     {
@@ -904,13 +2313,61 @@
       "oa_mode": "hybrid",
       "zero_fee_path": false,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1051-0761",
       "scirev_url": "https://scirev.org/reviews/ecological-applications/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://esa.org/publications/our-policies/publication-fee",
+      "fees_supplementary_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research articles without purchased open access incur USD 75 per typeset PDF page. · Optional immediate OA list price USD 4,170 / GBP 2,780 / EUR 3,480",
+      "fees_scope_zh": "普通研究稿不购买即时 OA 时，版面费为 USD 75／排版 PDF 页。 · 可选即时 OA 标价 USD 4,170 / GBP 2,780 / EUR 3,480",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://esa.org/publications/our-policies/publication-fee",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,170 / GBP 2,780 / EUR 3,480",
+          "en": "Optional immediate OA list price USD 4,170 / GBP 2,780 / EUR 3,480"
+        },
+        "fee_sources": [
+          {
+            "url": "https://esa.org/publications/our-policies/publication-fee",
+            "checked_on": "2026-12-28",
+            "section": "Page Charges",
+            "scope": "society"
+          },
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 344",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional",
+        "standard": {
+          "zh": "普通研究稿不购买即时 OA 时，版面费为 USD 75／排版 PDF 页。",
+          "en": "Standard research articles without purchased open access incur USD 75 per typeset PDF page."
+        },
+        "no_mandatory_fee": false
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1051-0761"
     },
     {
@@ -930,13 +2387,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "single",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2575-8314",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2575-8314",
       "scirev_url": "https://scirev.org/reviews/people-and-nature/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 2,880 / GBP 2,170 / EUR 2,620",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 2,880 / GBP 2,170 / EUR 2,620",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 2,880 / GBP 2,170 / EUR 2,620",
+          "en": "Standard research article OA processing charge, list price USD 2,880 / GBP 2,170 / EUR 2,620"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 524",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2575-8314"
     },
     {
@@ -956,13 +2451,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "single",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2578-4854",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2578-4854",
       "scirev_url": "https://scirev.org/reviews/conservation-science-and-practice/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 2,580 / GBP 1,920 / EUR 2,190",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 2,580 / GBP 1,920 / EUR 2,190",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 2,580 / GBP 1,920 / EUR 2,190",
+          "en": "Standard research article OA processing charge, list price USD 2,580 / GBP 1,920 / EUR 2,190"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 186",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2578-4854"
     },
     {
@@ -972,7 +2505,7 @@
       "issn": "2095-9273",
       "track": "china",
       "homepage": "https://www.sciencedirect.com/journal/science-bulletin",
-      "guidelines_url": "https://files.sciengine.com/gridfs/1831156279666540544/ScienceBulletin-GuideforAuthors-240904.pdf",
+      "guidelines_url": "https://files.sciengine.com/gridfs/1872575225690849280/ScienceBulletin-GuideforAuthors-2025.pdf",
       "publisher_en": "Science China Press / Elsevier",
       "publisher_zh": "《中国科学》杂志社 / Elsevier",
       "society_en": "CAS & NSFC",
@@ -980,16 +2513,105 @@
       "is_society": true,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
-      "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "zero_fee_path": null,
+      "review_model": "not_stated",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://files.sciengine.com/gridfs/1872575225690849280/ScienceBulletin-GuideforAuthors-2025.pdf",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2095-9273",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://files.sciengine.com/gridfs/1872575225690849280/ScienceBulletin-GuideforAuthors-2025.pdf",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+      "fees_supplementary_url": "https://files.sciengine.com/gridfs/1872575225690849280/ScienceBulletin-GuideforAuthors-2025.pdf#page=6",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 3,880 · The 2025 journal guide separately lists page charges. It does not establish whether they are added to the immediate OA fee.",
+      "fees_scope_zh": "可选即时 OA 标价 USD 3,880 · 2025 年刊级指南另列版面费，是否与即时 OA 费叠加未明",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+        "ai_url": "https://files.sciengine.com/gridfs/1872575225690849280/ScienceBulletin-GuideforAuthors-2025.pdf",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 3,880",
+          "en": "Optional immediate OA list price USD 3,880"
+        },
+        "page_colour": {
+          "zh": "2025 年刊级指南另列版面费，是否与即时 OA 费叠加未明",
+          "en": "The 2025 journal guide separately lists page charges. It does not establish whether they are added to the immediate OA fee."
+        },
+        "fee_sources": [
+          {
+            "url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "APC price list 2026-12-02, row 2785",
+            "scope": "publisher"
+          },
+          {
+            "url": "https://files.sciengine.com/gridfs/1872575225690849280/ScienceBulletin-GuideforAuthors-2025.pdf#page=6",
+            "checked_on": "2026-12-28",
+            "section": "2025 Guide for Authors, page charges",
+            "scope": "journal"
+          }
+        ]
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2095-9273"
+    },
+    {
+      "id": "national-science-review",
+      "name_en": "National Science Review",
+      "name_zh": "National Science Review（《国家科学评论》）",
+      "issn": "2095-5138",
+      "track": "china",
+      "homepage": "https://academic.oup.com/nsr",
+      "guidelines_url": "https://academic.oup.com/nsr/pages/Manuscript_Instructions",
+      "publisher_en": "Science Press / Oxford University Press",
+      "publisher_zh": "科学出版社 / 牛津大学出版社 (OUP)",
+      "society_en": "Chinese Academy of Sciences / Science Press",
+      "society_zh": "中国科学院主管 · 科学出版社主办",
+      "is_society": true,
+      "is_dafnee": false,
+      "oa_mode": "gold",
+      "zero_fee_path": false,
+      "review_model": "single",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2095-5138",
+      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2095-5138",
+      "scirev_url": "",
+      "dafnee_url": "",
+      "ai_policy_url": "https://academic.oup.com/nsr/pages/Manuscript_Instructions",
+      "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://academic.oup.com/nsr/pages/Manuscript_Instructions",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Fully open access. Research articles incur an open access charge. The author-guidelines calculator uses article type and corresponding-author eligibility. Institutional coverage or eligible relief may apply.",
+      "fees_scope_zh": "全开放获取。发表普通研究论文须支付开放获取费；适用价格由作者指南按稿型和通讯作者资格计算，符合条件时可由协议支付或享减免。",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://academic.oup.com/nsr/pages/Manuscript_Instructions",
+        "ai_url": "https://academic.oup.com/nsr/pages/Manuscript_Instructions",
+        "fee_sources": [
+          {
+            "url": "https://academic.oup.com/nsr/pages/Manuscript_Instructions",
+            "checked_on": "2026-12-28",
+            "section": "Open Access Charges",
+            "scope": "journal"
+          }
+        ],
+        "standard": {
+          "zh": "全开放获取。发表普通研究论文须支付开放获取费；适用价格由作者指南按稿型和通讯作者资格计算，符合条件时可由协议支付或享减免。",
+          "en": "Fully open access. Research articles incur an open access charge. The author-guidelines calculator uses article type and corresponding-author eligibility. Institutional coverage or eligible relief may apply."
+        },
+        "no_mandatory_fee": false
+      },
+      "crossref_api_url": "https://api.crossref.org/journals/2095-5138"
     },
     {
       "id": "geography-and-sustainability",
@@ -1008,14 +2630,105 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "double",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2666-6839",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2666-6839",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 1,700",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 1,700",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.sciencedirect.com/journal/geography-and-sustainability/about/insights",
+        "ai_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 1,700",
+          "en": "Standard research article OA processing charge, list price USD 1,700"
+        },
+        "fee_sources": [
+          {
+            "url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "APC price list 2026-12-02, row 1206",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_images": {
+          "zh": "Elsevier 通则（2026 年 12 月）允许用 AI 辅助部分正文解释图，如概念图或流程图。图注须写明工具、版本和用途，文中 AI 声明也须披露。研究数据图须如实由底层数据生成，并在方法中报告可复现流程和所用工具。原始观察或实验图不得用 AI 伪造或改动。图形摘要应避免使用通用生成式图像工具。",
+          "en": "Elsevier's December 2026 policy permits AI assistance for certain explanatory figures, such as schematics and flow charts. Disclose the tool, version and use in the caption and disclose AI use in the article statement. Data visualisations must faithfully derive from the underlying data, with reproducible methods and tool details reported in Methods. Do not fabricate or alter primary observation or experimental images with AI. Avoid general-purpose generative image tools for graphical abstracts."
+        },
+        "ai_rule": "conditional",
+        "ai_source": {
+          "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+          "checked_on": "2026-12-28",
+          "section": "The use of AI tools in figures, images and artwork (December 2026 update)",
+          "scope": "publisher"
+        }
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2666-6839"
+    },
+    {
+      "id": "journal-of-plant-ecology",
+      "name_en": "Journal of Plant Ecology",
+      "name_zh": "Journal of Plant Ecology（植物生态学报英文版）",
+      "issn": "1752-9921",
+      "track": "china",
+      "homepage": "https://academic.oup.com/jpe",
+      "guidelines_url": "https://academic.oup.com/jpe/pages/General_Instructions",
+      "publisher_en": "IBCAS / Botanical Society of China / OUP",
+      "publisher_zh": "中科院植物所 / 中国植物学会 / OUP",
+      "society_en": "Botanical Society of China & IBCAS (CAS)",
+      "society_zh": "中国植物学会 & 中科院植物研究所",
+      "is_society": true,
+      "is_dafnee": true,
+      "oa_mode": "gold",
+      "zero_fee_path": false,
+      "review_model": "double",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:1752-9921",
+      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1752-9921",
+      "scirev_url": "https://scirev.org/reviews/journal-of-plant-ecology/",
+      "dafnee_url": "https://dafnee.isem-evolution.fr/",
+      "ai_policy_url": "https://academic.oup.com/jpe/pages/General_Instructions",
+      "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.jpe.ac.cn/EN/column/column179.shtml",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Author guidelines list an APC of USD 2,085 on acceptance (CC BY or CC BY-NC)",
+      "fees_scope_zh": "作者指南列录用论文的 APC 为 USD 2,085（CC BY 或 CC BY-NC）",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://academic.oup.com/jpe/pages/General_Instructions",
+        "ai_url": "https://academic.oup.com/jpe/pages/General_Instructions",
+        "standard": {
+          "zh": "作者指南列录用论文的 APC 为 USD 2,085（CC BY 或 CC BY-NC）",
+          "en": "Author guidelines list an APC of USD 2,085 on acceptance (CC BY or CC BY-NC)"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.jpe.ac.cn/EN/column/column179.shtml",
+            "checked_on": "2026-12-28",
+            "section": "Open Access Charges",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false
+      },
+      "crossref_api_url": "https://api.crossref.org/journals/1752-9921"
     },
     {
       "id": "integrative-zoology",
@@ -1031,16 +2744,65 @@
       "society_zh": "国际动物学会 (ISZS) & 中科院动物所",
       "is_society": true,
       "is_dafnee": true,
-      "oa_mode": "gold",
-      "zero_fee_path": false,
+      "oa_mode": "hybrid",
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1749-4877",
       "scirev_url": "https://scirev.org/reviews/integrative-zoology/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://onlinelibrary.wiley.com/page/journal/17494877/homepage/fundedaccess.html",
+      "fees_supplementary_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Wiley lists a standard OA APC of USD 2,450 / GBP 2,040 / EUR 2,350, excluding taxes. The journal announces full OA from 1 January 2027 and specifies submissions received from 1 July 2026 that are accepted and published.",
+      "fees_scope_zh": "Wiley 所列普通稿件 OA 标价 USD 2,450 / GBP 2,040 / EUR 2,350，未含税。刊方公告 2027-01-01 起转全 OA，新方案涉及 2026-07-01 起收到并录用发表的投稿。",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://onlinelibrary.wiley.com/page/journal/17494877/homepage/fundedaccess.html",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "Wiley 所列普通稿件 OA 标价 USD 2,450 / GBP 2,040 / EUR 2,350，未含税。刊方公告 2027-01-01 起转全 OA，新方案涉及 2026-07-01 起收到并录用发表的投稿。",
+          "en": "Wiley lists a standard OA APC of USD 2,450 / GBP 2,040 / EUR 2,350, excluding taxes. The journal announces full OA from 1 January 2027 and specifies submissions received from 1 July 2026 that are accepted and published."
+        },
+        "fee_sources": [
+          {
+            "url": "https://onlinelibrary.wiley.com/page/journal/17494877/homepage/fundedaccess.html",
+            "checked_on": "2026-12-28",
+            "section": "Article Publication Charges (APCs); Taxes on Publication Charges",
+            "scope": "journal"
+          },
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated, 23 Dec 2026, row 329",
+            "scope": "publisher"
+          },
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated, 23 Dec 2026, row 513",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1749-4877"
     },
     {
@@ -1057,16 +2819,42 @@
       "society_zh": "英国皇家学会",
       "is_society": true,
       "is_dafnee": true,
-      "oa_mode": "diamond",
-      "zero_fee_path": true,
+      "oa_mode": "s2o",
+      "zero_fee_path": null,
       "review_model": "double",
       "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_source": "https://doaj.org/api/search/journals/issn:1471-2954",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1471-2954",
       "scirev_url": "",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://royalsocietypublishing.org/rspb/for-authors",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://rs-uks-score01.royalsociety.org/journals/authors/subscribe-to-open-for-authors/",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "No APC for articles published in 2026 under Subscribe to Open",
+      "fees_scope_zh": "S2O 支持的 2026 年发表卷不收 APC",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://rs-uks-score01.royalsociety.org/journals/authors/subscribe-to-open-for-authors/",
+        "ai_url": "https://royalsocietypublishing.org/rspb/for-authors",
+        "standard": {
+          "zh": "S2O 支持的 2026 年发表卷不收 APC",
+          "en": "No APC for articles published in 2026 under Subscribe to Open"
+        },
+        "fee_sources": [
+          {
+            "url": "https://rs-uks-score01.royalsociety.org/journals/authors/subscribe-to-open-for-authors/",
+            "checked_on": "2026-12-28",
+            "section": "2026 Subscribe to Open volumes",
+            "scope": "journal"
+          }
+        ]
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1471-2954"
     },
     {
@@ -1086,13 +2874,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "single",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2150-8925",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2150-8925",
       "scirev_url": "",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 2,800 / GBP 1,750 / EUR 2,270",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 2,800 / GBP 1,750 / EUR 2,270",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 2,800 / GBP 1,750 / EUR 2,270",
+          "en": "Standard research article OA processing charge, list price USD 2,800 / GBP 1,750 / EUR 2,270"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 209",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2150-8925"
     },
     {
@@ -1110,15 +2936,52 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://onlinelibrary.wiley.com/",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1365-2699",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 4,830 / GBP 3,230 / EUR 4,010",
+      "fees_scope_zh": "可选即时 OA 标价 USD 4,830 / GBP 3,230 / EUR 4,010",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,830 / GBP 3,230 / EUR 4,010",
+          "en": "Optional immediate OA list price USD 4,830 / GBP 3,230 / EUR 4,010"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 623",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1365-2699"
     },
     {
@@ -1138,13 +3001,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "single",
-      "rules_verified": "2026-12-25",
-      "rules_source": "",
+      "rules_verified": "2026-12-28",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2351-9894",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2351-9894",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 3,100",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 3,100",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+        "ai_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 3,100",
+          "en": "Standard research article OA processing charge, list price USD 3,100"
+        },
+        "fee_sources": [
+          {
+            "url": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "APC price list 2026-12-02, row 1221",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_images": {
+          "zh": "Elsevier 通则（2026 年 12 月）允许用 AI 辅助部分正文解释图，如概念图或流程图。图注须写明工具、版本和用途，文中 AI 声明也须披露。研究数据图须如实由底层数据生成，并在方法中报告可复现流程和所用工具。原始观察或实验图不得用 AI 伪造或改动。图形摘要应避免使用通用生成式图像工具。",
+          "en": "Elsevier's December 2026 policy permits AI assistance for certain explanatory figures, such as schematics and flow charts. Disclose the tool, version and use in the caption and disclose AI use in the article statement. Data visualisations must faithfully derive from the underlying data, with reproducible methods and tool details reported in Methods. Do not fabricate or alter primary observation or experimental images with AI. Avoid general-purpose generative image tools for graphical abstracts."
+        },
+        "ai_rule": "conditional",
+        "ai_source": {
+          "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+          "checked_on": "2026-12-28",
+          "section": "The use of AI tools in figures, images and artwork (December 2026 update)",
+          "scope": "publisher"
+        }
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2351-9894"
     },
     {
@@ -1162,15 +3063,52 @@
       "is_society": true,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
+      "rules_verified": "2026-12-28",
       "rules_source": "",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1061-2971",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 3,460 / GBP 2,310 / EUR 2,880",
+      "fees_scope_zh": "可选即时 OA 标价 USD 3,460 / GBP 2,310 / EUR 2,880",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 3,460 / GBP 2,310 / EUR 2,880",
+          "en": "Optional immediate OA list price USD 3,460 / GBP 2,310 / EUR 2,880"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 1059",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1061-2971"
     },
     {
@@ -1188,15 +3126,52 @@
       "is_society": true,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
+      "rules_verified": "2026-12-28",
       "rules_source": "",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0022-541X",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 4,270 / GBP 2,870 / EUR 3,570",
+      "fees_scope_zh": "可选即时 OA 标价 USD 4,270 / GBP 2,870 / EUR 3,570",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,270 / GBP 2,870 / EUR 3,570",
+          "en": "Optional immediate OA list price USD 4,270 / GBP 2,870 / EUR 3,570"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 1193",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0022-541X"
     },
     {
@@ -1216,13 +3191,51 @@
       "oa_mode": "gold",
       "zero_fee_path": false,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
+      "rules_verified": "2026-12-28",
       "rules_source": "",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2328-5540",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard research article OA processing charge, list price USD 2,200 / GBP 1,650 / EUR 1,850",
+      "fees_scope_zh": "常规研究稿 OA 处理费标价 USD 2,200 / GBP 1,650 / EUR 1,850",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "standard": {
+          "zh": "常规研究稿 OA 处理费标价 USD 2,200 / GBP 1,650 / EUR 1,850",
+          "en": "Standard research article OA processing charge, list price USD 2,200 / GBP 1,650 / EUR 1,850"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "OA APC Journals Updated 2026-12-23, row 617",
+            "scope": "publisher"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2328-5540"
     },
     {
@@ -1240,15 +3253,52 @@
       "is_society": true,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
-      "rules_verified": "2026-12-25",
+      "rules_verified": "2026-12-28",
       "rules_source": "",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1367-9430",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA list price USD 4,600 / GBP 3,060 / EUR 3,840",
+      "fees_scope_zh": "可选即时 OA 标价 USD 4,600 / GBP 3,060 / EUR 3,840",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+        "ai_url": "https://authors.wiley.com/ethics-guidelines/index.html",
+        "immediate_oa": {
+          "zh": "可选即时 OA 标价 USD 4,600 / GBP 3,060 / EUR 3,840",
+          "en": "Optional immediate OA list price USD 4,600 / GBP 3,060 / EUR 3,840"
+        },
+        "fee_sources": [
+          {
+            "url": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx",
+            "checked_on": "2026-12-28",
+            "section": "Hybrid OA Journals Updated 2026-12-23, row 78",
+            "scope": "publisher"
+          }
+        ],
+        "ai_source": {
+          "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+          "checked_on": "2026-12-28",
+          "section": "Artificial Intelligence",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "Wiley 通则允许 AI 辅助部分数据可视化和插图，投稿时披露并核实。原始照片另有完整性限制。",
+          "en": "Wiley allows AI assistance for some visualisations and illustrations. Disclose it on submission and verify the output. Original photographs have separate integrity restrictions."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1367-9430"
     },
     {
@@ -1266,15 +3316,41 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0028-0836",
       "scirev_url": "https://scirev.org/reviews/nature/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/nature/for-authors",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/nature/for-authors/publishing-options",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Optional immediate OA for primary research accepted in 2026: list price USD 12,850 / GBP 9,390 / EUR 10,850",
+      "fees_scope_zh": "2026 年接收的原始研究可选即时 OA 标价 USD 12,850 / GBP 9,390 / EUR 10,850",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/nature/for-authors/publishing-options",
+        "ai_url": "https://www.nature.com/nature/for-authors",
+        "immediate_oa": {
+          "zh": "2026 年接收的原始研究可选即时 OA 标价 USD 12,850 / GBP 9,390 / EUR 10,850",
+          "en": "Optional immediate OA for primary research accepted in 2026: list price USD 12,850 / GBP 9,390 / EUR 10,850"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.nature.com/nature/for-authors/publishing-options",
+            "checked_on": "2026-12-28",
+            "section": "Publishing options",
+            "scope": "journal"
+          }
+        ]
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0028-0836"
     },
     {
@@ -1292,15 +3368,40 @@
       "is_society": true,
       "is_dafnee": false,
       "oa_mode": "green_sub",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.science.org/content/page/science-journals-editorial-policies",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0036-8075",
       "scirev_url": "https://scirev.org/reviews/science/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.science.org/content/blog-post/correction-14-may-2026-science-cover-image",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.science.org/content/page/science-information-authors",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.science.org/content/page/science-information-authors",
+        "ai_url": "https://www.science.org/content/blog-post/correction-14-may-2026-science-cover-image",
+        "fee_sources": [],
+        "ai_source": {
+          "url": "https://www.science.org/content/blog-post/correction-14-may-2026-science-cover-image",
+          "checked_on": "2026-12-28",
+          "section": "AAAS clarification following the 14 May 2026 Science cover",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "AAAS 官方更正确认，Science 系列期刊的 AI 图像披露要求适用于正文图及封面。用 AI 生成或修改图像须披露，由编辑审查。该更正未给出正文示意图的具体许可条件。",
+          "en": "AAAS’s official clarification applies its image disclosure requirements to figures and covers across the Science journals. Disclose AI-generated or AI-altered imagery for editorial review. The clarification does not specify the permission criteria for explanatory schematics."
+        }
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0036-8075"
     },
     {
@@ -1318,15 +3419,30 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2398-9629",
       "scirev_url": "https://scirev.org/reviews/nature-sustainability/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/natsustain/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/natsustain/submission-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/natsustain/submission-guidelines",
+        "ai_url": "https://www.nature.com/natsustain/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2398-9629"
     },
     {
@@ -1344,15 +3460,30 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1758-678X",
       "scirev_url": "https://scirev.org/reviews/nature-climate-change/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/nclimate/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/nclimate/submission-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/nclimate/submission-guidelines",
+        "ai_url": "https://www.nature.com/nclimate/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1758-678X"
     },
     {
@@ -1370,15 +3501,30 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2662-1355",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/natfood/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/natfood/submission-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/natfood/submission-guidelines",
+        "ai_url": "https://www.nature.com/natfood/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2662-1355"
     },
     {
@@ -1396,15 +3542,30 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "gold",
-      "zero_fee_path": false,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2041-1723",
       "scirev_url": "https://scirev.org/reviews/nature-communications/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/ncomms/submit/how-to-submit",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/ncomms/submit/how-to-submit",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/ncomms/submit/how-to-submit",
+        "ai_url": "https://www.nature.com/ncomms/submit/how-to-submit",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2041-1723"
     },
     {
@@ -1422,15 +3583,30 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2397-334X",
       "scirev_url": "https://scirev.org/reviews/nature-ecology-and-evolution/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/natecolevol/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/natecolevol/submission-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/natecolevol/submission-guidelines",
+        "ai_url": "https://www.nature.com/natecolevol/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2397-334X"
     },
     {
@@ -1448,15 +3624,40 @@
       "is_society": true,
       "is_dafnee": false,
       "oa_mode": "gold",
-      "zero_fee_path": false,
+      "zero_fee_path": null,
       "review_model": "single",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2375-2548",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2375-2548",
       "scirev_url": "https://scirev.org/reviews/science-advances/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.science.org/content/blog-post/correction-14-may-2026-science-cover-image",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.science.org/content/page/science-advances-information-authors",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.science.org/content/page/science-advances-information-authors",
+        "ai_url": "https://www.science.org/content/blog-post/correction-14-may-2026-science-cover-image",
+        "fee_sources": [],
+        "ai_source": {
+          "url": "https://www.science.org/content/blog-post/correction-14-may-2026-science-cover-image",
+          "checked_on": "2026-12-28",
+          "section": "AAAS clarification following the 14 May 2026 Science cover",
+          "scope": "publisher"
+        },
+        "ai_images": {
+          "zh": "AAAS 官方更正确认，Science 系列期刊的 AI 图像披露要求适用于正文图及封面。用 AI 生成或修改图像须披露，由编辑审查。该更正未给出正文示意图的具体许可条件。",
+          "en": "AAAS’s official clarification applies its image disclosure requirements to figures and covers across the Science journals. Disclose AI-generated or AI-altered imagery for editorial review. The clarification does not specify the permission criteria for explanatory schematics."
+        }
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2375-2548"
     },
     {
@@ -1477,12 +3678,60 @@
       "zero_fee_path": false,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.pnas.org/author-center/editorial-and-journal-policies",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0027-8424",
       "scirev_url": "https://scirev.org/reviews/pnas/",
       "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://www.pnas.org/author-center/editorial-and-journal-policies",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "conditional",
+      "ai_images_status": "",
+      "fees_source": "https://www.pnas.org/author-center/publication-charges",
+      "fees_supplementary_url": "https://www.pnas.org/pb-assets/authors/2026_Pub_Fees-1797605885263.pdf",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Regular research article, delayed access: USD 2,510 from Vol. 124; USD 3,025 for Vol. 123 · Immediate OA total: USD 5,560 from Vol. 124; USD 6,075 for Vol. 123",
+      "fees_scope_zh": "普通研究论文延迟开放：第 124 卷起 USD 2,510；第 123 卷 USD 3,025 · 即时 OA 总费：第 124 卷起 USD 5,560；第 123 卷 USD 6,075",
+      "fees_periods": "[{\"basis\":\"publication_volume\",\"volume_from\":123,\"volume_through\":123,\"publication_year\":2026,\"currency\":\"USD\",\"delayed_access_publication_total\":3025,\"immediate_oa_total\":6075,\"immediate_oa_site_license_total\":5575,\"brief_report_total\":2600,\"source_url\":\"https://www.pnas.org/pb-assets/authors/2026_Pub_Fees-1797605885263.pdf\",\"verified_at\":\"2026-12-28\"},{\"basis\":\"publication_volume\",\"volume_from\":124,\"currency\":\"USD\",\"delayed_access_publication_total\":2510,\"immediate_oa_total\":5560,\"immediate_oa_site_license_total\":5060,\"immediate_oa_site_license_eligibility\":\"corresponding_author_at_institution_with_current_year_site_license\",\"brief_report_total\":2200,\"brief_report_access\":\"immediate_oa\",\"source_url\":\"https://www.pnas.org/author-center/publication-charges\",\"verified_at\":\"2026-12-28\"}]",
+      "submission_decision": {
+        "fee_url": "https://www.pnas.org/author-center/publication-charges",
+        "ai_url": "https://www.pnas.org/author-center/editorial-and-journal-policies",
+        "standard": {
+          "zh": "普通研究论文延迟开放：第 124 卷起 USD 2,510；第 123 卷 USD 3,025",
+          "en": "Regular research article, delayed access: USD 2,510 from Vol. 124; USD 3,025 for Vol. 123"
+        },
+        "immediate_oa": {
+          "zh": "即时 OA 总费：第 124 卷起 USD 5,560；第 123 卷 USD 6,075",
+          "en": "Immediate OA total: USD 5,560 from Vol. 124; USD 6,075 for Vol. 123"
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.pnas.org/author-center/publication-charges",
+            "checked_on": "2026-12-28",
+            "section": "Article Processing Charges for volume 124 onward",
+            "scope": "journal"
+          },
+          {
+            "url": "https://www.pnas.org/pb-assets/authors/2026_Pub_Fees-1797605885263.pdf",
+            "checked_on": "2026-12-28",
+            "section": "Volume 123 APC table",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_source": {
+          "url": "https://www.pnas.org/author-center/editorial-and-journal-policies",
+          "checked_on": "2026-12-28",
+          "section": "Artificial intelligence",
+          "scope": "journal"
+        },
+        "ai_images": {
+          "zh": "概念或过程示意图可有限使用生成式 AI，图注说明工具与用途。不得用其生成或实质改动原始科研证据图。研究过程使用在方法中披露。",
+          "en": "Limited generative AI is allowed for illustrations of concepts or processes; identify the tool and use in captions. Do not generate or materially alter primary scientific evidence images. Disclose research use in Methods."
+        },
+        "ai_rule": "conditional"
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0027-8424"
     },
     {
@@ -1500,15 +3749,30 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2731-6084",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/natwater/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/natwater/submission-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/natwater/submission-guidelines",
+        "ai_url": "https://www.nature.com/natwater/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2731-6084"
     },
     {
@@ -1526,68 +3790,31 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2731-9997",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/natcities/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/natcities/submission-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/natcities/submission-guidelines",
+        "ai_url": "https://www.nature.com/natcities/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2731-9997"
-    },
-    {
-      "id": "annual-review-of-ecology-evolution-and-systematics",
-      "name_en": "Annual Review of Ecology, Evolution, and Systematics",
-      "name_zh": "Annual Review of Ecology, Evolution, and Systematics（生态、进化与系统学年评）",
-      "issn": "1543-592X",
-      "track": "ecology",
-      "homepage": "https://www.annualreviews.org/content/journals/ecolsys",
-      "guidelines_url": "https://www.annualreviews.org/page/authors/general-information",
-      "publisher_en": "Annual Reviews (Non-profit)",
-      "publisher_zh": "Annual Reviews（非营利）",
-      "society_en": "",
-      "society_zh": "",
-      "is_society": false,
-      "is_dafnee": true,
-      "oa_mode": "diamond",
-      "zero_fee_path": true,
-      "review_model": "unverified",
-      "rules_verified": null,
-      "rules_source": "",
-      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1543-592X",
-      "scirev_url": "",
-      "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
-      "crossref_api_url": "https://api.crossref.org/journals/1543-592X"
-    },
-    {
-      "id": "the-isme-journal",
-      "name_en": "The ISME Journal",
-      "name_zh": "The ISME Journal（国际微生物生态学会会刊）",
-      "issn": "1751-7362",
-      "track": "ecology",
-      "homepage": "https://academic.oup.com/ismej",
-      "guidelines_url": "https://academic.oup.com/ismej/pages/author-guidelines",
-      "publisher_en": "ISME / Oxford University Press",
-      "publisher_zh": "ISME / 牛津大学出版社 (OUP)",
-      "society_en": "International Society for Microbial Ecology",
-      "society_zh": "国际微生物生态学会 (ISME)",
-      "is_society": true,
-      "is_dafnee": true,
-      "oa_mode": "gold",
-      "zero_fee_path": false,
-      "review_model": "unverified",
-      "rules_verified": null,
-      "rules_source": "",
-      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1751-7362",
-      "scirev_url": "",
-      "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
-      "crossref_api_url": "https://api.crossref.org/journals/1751-7362"
     },
     {
       "id": "scientific-data",
@@ -1604,42 +3831,31 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "gold",
-      "zero_fee_path": false,
+      "zero_fee_path": null,
       "review_model": "single",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://doaj.org/api/search/journals/issn:2052-4463",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2052-4463",
       "scirev_url": "https://scirev.org/reviews/scientific-data/",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://www.nature.com/sdata/publish/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.nature.com/sdata/publish/submission-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.nature.com/sdata/publish/submission-guidelines",
+        "ai_url": "https://www.nature.com/sdata/publish/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2052-4463"
-    },
-    {
-      "id": "national-science-review",
-      "name_en": "National Science Review",
-      "name_zh": "National Science Review（《国家科学评论》）",
-      "issn": "2095-5138",
-      "track": "china",
-      "homepage": "https://academic.oup.com/nsr",
-      "guidelines_url": "https://academic.oup.com/nsr/pages/Manuscript_Instructions",
-      "publisher_en": "Science Press / Oxford University Press",
-      "publisher_zh": "科学出版社 / 牛津大学出版社 (OUP)",
-      "society_en": "Chinese Academy of Sciences / Science Press",
-      "society_zh": "中国科学院主管 · 科学出版社主办",
-      "is_society": true,
-      "is_dafnee": false,
-      "oa_mode": "gold",
-      "zero_fee_path": false,
-      "review_model": "single",
-      "rules_verified": null,
-      "rules_source": "",
-      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2095-5138",
-      "scirev_url": "",
-      "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
-      "crossref_api_url": "https://api.crossref.org/journals/2095-5138"
     },
     {
       "id": "science-china-life-sciences",
@@ -1656,15 +3872,30 @@
       "is_society": true,
       "is_dafnee": false,
       "oa_mode": "china_hybrid",
-      "zero_fee_path": false,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1674-7305",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/11427_Instructions%20for%20Authors_May_2023.pdf",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://link.springer.com/journal/11427/submission-guidelines",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://link.springer.com/journal/11427/submission-guidelines",
+        "ai_url": "https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/11427_Instructions%20for%20Authors_May_2023.pdf",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1674-7305"
     },
     {
@@ -1685,39 +3916,54 @@
       "zero_fee_path": false,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.zoores.ac.cn/guideline",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2095-8137",
       "scirev_url": "https://scirev.org/reviews/zoological-research/",
       "dafnee_url": "",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
+      "ai_policy_url": "https://doi.org/10.24272/j.issn.2095-8137.2026.630",
+      "ai_policy_verified": "2026-12-28",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://www.zoores.ac.cn/news/123",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Research articles submitted from 1 June 2022: USD 1,500 through 10 pages · The notice lists a USD 100 per-page surcharge for 11–15 pages and USD 200 for 16 or more; the notice does not specify how the tiers combine. Add USD 100 per page containing colour figures.",
+      "fees_scope_zh": "2022-06-01 起投稿的研究论文不超过 10 页，基价 USD 1,500 · 官网列 11–15 页每页附加 USD 100，16 页起每页附加 USD 200，跨档累计未明；含彩图页另加 USD 100／页",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://www.zoores.ac.cn/news/123",
+        "ai_url": "https://doi.org/10.24272/j.issn.2095-8137.2026.630",
+        "standard": {
+          "zh": "2022-06-01 起投稿的研究论文不超过 10 页，基价 USD 1,500",
+          "en": "Research articles submitted from 1 June 2022: USD 1,500 through 10 pages"
+        },
+        "page_colour": {
+          "zh": "官网列 11–15 页每页附加 USD 100，16 页起每页附加 USD 200，跨档累计未明；含彩图页另加 USD 100／页",
+          "en": "The notice lists a USD 100 per-page surcharge for 11–15 pages and USD 200 for 16 or more; the notice does not specify how the tiers combine. Add USD 100 per page containing colour figures."
+        },
+        "fee_sources": [
+          {
+            "url": "https://www.zoores.ac.cn/news/123",
+            "checked_on": "2026-12-28",
+            "section": "APC notice for submissions from 1 June 2022",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false,
+        "ai_images": {
+          "zh": "2026 年刊级社论明令禁止用 AI 伪造观察或生成、改动图像来歪曲证据。超出基础拼写和语法纠正的 AI 协助，须在方法或致谢中写明工具及具体用途。正文概念示意图的生成式 AI 许可未明示。",
+          "en": "The 2026 journal editorial prohibits AI-fabricated observations and image generation or alteration that misrepresents evidence. Disclose AI assistance beyond basic spelling and grammar correction in Methods or Acknowledgments, identifying the tool and its purpose. Permission for generative AI in conceptual schematics is unspecified."
+        },
+        "ai_source": {
+          "url": "https://doi.org/10.24272/j.issn.2095-8137.2026.630",
+          "checked_on": "2026-12-28",
+          "section": "Embracing AI, guarding trust (2026), For authors",
+          "scope": "journal"
+        }
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2095-8137"
-    },
-    {
-      "id": "journal-of-plant-ecology",
-      "name_en": "Journal of Plant Ecology",
-      "name_zh": "Journal of Plant Ecology（植物生态学报英文版）",
-      "issn": "1752-9921",
-      "track": "china",
-      "homepage": "https://academic.oup.com/jpe",
-      "guidelines_url": "https://academic.oup.com/jpe/pages/General_Instructions",
-      "publisher_en": "IBCAS / Botanical Society of China / OUP",
-      "publisher_zh": "中科院植物所 / 中国植物学会 / OUP",
-      "society_en": "Botanical Society of China & IBCAS (CAS)",
-      "society_zh": "中国植物学会 & 中科院植物研究所",
-      "is_society": true,
-      "is_dafnee": true,
-      "oa_mode": "gold",
-      "zero_fee_path": false,
-      "review_model": "double",
-      "rules_verified": null,
-      "rules_source": "",
-      "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1752-9921",
-      "scirev_url": "https://scirev.org/reviews/journal-of-plant-ecology/",
-      "dafnee_url": "https://dafnee.isem-evolution.fr/",
-      "ai_policy_url": "",
-      "ai_policy_verified": "",
-      "crossref_api_url": "https://api.crossref.org/journals/1752-9921"
     },
     {
       "id": "biological-invasions",
@@ -1734,15 +3980,30 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=1387-3547",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://link.springer.com/journal/10530/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://link.springer.com/journal/10530/how-to-publish-with-us#fees-and-funding",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://link.springer.com/journal/10530/how-to-publish-with-us#fees-and-funding",
+        "ai_url": "https://link.springer.com/journal/10530/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/1387-3547"
     },
     {
@@ -1760,15 +4021,30 @@
       "is_society": false,
       "is_dafnee": false,
       "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0960-3115",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://link.springer.com/journal/10531/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://link.springer.com/journal/10531/how-to-publish-with-us#fees-and-funding",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://link.springer.com/journal/10531/how-to-publish-with-us#fees-and-funding",
+        "ai_url": "https://link.springer.com/journal/10531/submission-guidelines",
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0960-3115"
     },
     {
@@ -1785,16 +4061,35 @@
       "society_zh": "International Association for Landscape Ecology",
       "is_society": true,
       "is_dafnee": false,
-      "oa_mode": "hybrid",
-      "zero_fee_path": true,
+      "oa_mode": "gold",
+      "zero_fee_path": null,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=0921-2973",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://link.springer.com/journal/10980/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://link.springer.com/journal/10980/how-to-publish-with-us",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "",
+      "fees_status": "unverified",
+      "fees_conflicts": "",
+      "fees_scope_en": "",
+      "fees_scope_zh": "",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://link.springer.com/journal/10980/how-to-publish-with-us",
+        "ai_url": "https://link.springer.com/journal/10980/submission-guidelines",
+        "fee_entrypoints": [
+          "https://link.springer.com/journal/10980/how-to-publish-with-us",
+          "https://link.springer.com/journal/10980/updates/25857272"
+        ],
+        "fee_sources": []
+      },
       "crossref_api_url": "https://api.crossref.org/journals/0921-2973"
     },
     {
@@ -1815,12 +4110,39 @@
       "zero_fee_path": false,
       "review_model": "unverified",
       "rules_verified": null,
-      "rules_source": "",
+      "rules_source": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
       "mjl_lookup_url": "https://mjl.clarivate.com/search-results?issn=2051-3933",
       "scirev_url": "",
       "dafnee_url": "",
-      "ai_policy_url": "",
+      "ai_policy_url": "https://movementecologyjournal.biomedcentral.com/submission-guidelines",
       "ai_policy_verified": "",
+      "ai_images": "",
+      "ai_images_status": "",
+      "fees_source": "https://link.springer.com/journal/40462/how-to-publish-with-us#fees-and-funding",
+      "fees_supplementary_url": "",
+      "fees_verified_at": "2026-12-28",
+      "fees_status": "partially_verified",
+      "fees_conflicts": "",
+      "fees_scope_en": "Standard OA processing charge, list price USD 2,890 / GBP 2,090 / EUR 2,390",
+      "fees_scope_zh": "常规 OA 处理费标价 USD 2,890 / GBP 2,090 / EUR 2,390",
+      "fees_periods": "",
+      "submission_decision": {
+        "fee_url": "https://link.springer.com/journal/40462/how-to-publish-with-us#fees-and-funding",
+        "ai_url": "https://movementecologyjournal.biomedcentral.com/submission-guidelines",
+        "standard": {
+          "zh": "常规 OA 处理费标价 USD 2,890 / GBP 2,090 / EUR 2,390",
+          "en": "Standard OA processing charge, list price USD 2,890 / GBP 2,090 / EUR 2,390"
+        },
+        "fee_sources": [
+          {
+            "url": "https://link.springer.com/journal/40462/how-to-publish-with-us#fees-and-funding",
+            "checked_on": "2026-12-28",
+            "section": "Fees and funding",
+            "scope": "journal"
+          }
+        ],
+        "no_mandatory_fee": false
+      },
       "crossref_api_url": "https://api.crossref.org/journals/2051-3933"
     }
   ]

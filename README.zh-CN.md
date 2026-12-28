@@ -10,22 +10,51 @@
   <a href="LICENSE-DATA">数据: CC BY 4.0</a> · <a href="LICENSE-CODE">代码: MIT</a>
 </p>
 
-面向保护生物学家、野外生态学者、研究生与课题组 PI 的官方源开放科研资源库，涵盖结构化数据表、RFC 5545 实时截止日历与中英双语规范术语库。所有条目均直链官方原始公告并附 90 天时效标记——严守零商业专有指标（不含 JIF/JCR/中科院分区/Nature Index）、零默认汇率换算与零大模型代写摘要的公开边界。
+本目录提供带来源链接的开放数据、RFC 5545 截止日历和中英术语。来源包括机构官网和公开登记数据。各条目的核验日期、适用范围和费用依据见相应记录。
+
+[当前快照和文件校验值](data/release.json) · [历史发行 v2027.1.0（55 刊）](https://github.com/sahmoli/ecology-conservation-resources/releases/tag/v2027.1.0)
 
 ---
 
 ## 六大核心模块速查与下载
 
-| 模块 | 收录规模与数据口径 | 在线互动目录 | 数据文件与订阅日历 |
-| :--- | :--- | :--- | :--- |
-| **科研基金** | **60+** 项国内外基金（覆盖实时开放与常年/年度周期项目）；直链官方原文与 90 天时效标记 | [juanli.me/zh/resources/funding/](https://juanli.me/zh/resources/funding/) | [`grants.csv`](data/grants.csv) · [`grants.json`](data/grants.json) · [`deadlines-grants.ics`](calendars/deadlines-grants.ics) |
-| **期刊专刊** | **70** 本国内外核心期刊 + 实时滚动在征专刊；`P→S→J` 政策矩阵、双盲审稿与 `$0` 路线 | [juanli.me/zh/resources/journals/](https://juanli.me/zh/resources/journals/) | [`journals.csv`](data/journals.csv) · [`journal-cfps.csv`](data/journal-cfps.csv) · [`journals.json`](data/journals.json) |
-| **双语词库** | **185** 个核心概念词义（`zh_pref` + `forbidden_zh` 红线错译）+ **1,129** 条 FAO AGROVOC 参考词 | [juanli.me/zh/resources/glossary/](https://juanli.me/zh/resources/glossary/) | [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) · [`babeldoc.csv`](data/glossary/ecology-core.babeldoc.csv) · [`reference-lexicon.csv`](data/glossary/reference-lexicon.csv) |
-| **报告规范** | **55** 项研究报告规范与生物多样性数据标准 + **6** 类国内外合规仓储分流 | [juanli.me/zh/resources/standards/](https://juanli.me/zh/resources/standards/) | [`standards.csv`](data/standards/standards.csv) · [`repositories.csv`](data/standards/repositories.csv) · [`standards.json`](data/standards/standards.json) |
-| **学术会议** | **25+** 个国内外重要生态与保护学术会议；摘要截止日期与学生/青年差旅资助标注 | [juanli.me/zh/resources/conferences/](https://juanli.me/zh/resources/conferences/) | [`conferences.csv`](data/conferences.csv) · [`conferences.json`](data/conferences.json) · [`deadlines-all.ics`](calendars/deadlines-all.ics) |
-| **学术讲坛** | **20** 个国内外常态化线上/混合生态学讲坛系列 + 近期报告预告 | [juanli.me/zh/resources/seminars/](https://juanli.me/zh/resources/seminars/) | [`seminars.json`](data/seminars.json) · [`seminars.ics`](calendars/seminars.ics) |
+### 科研基金
 
-> 面向表格软件的 CSV 统一采用带 BOM 的 UTF-8（`utf-8-sig`），Excel / WPS 双击打开零乱码；面向程序与翻译工具的文件（`.tsv`、`.json`、`.yaml`、`ecology-core.babeldoc.csv`）保持无 BOM 纯 UTF-8。发现截止日期变动或遗漏条目，可直接在 [GitHub Issues](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) 填表反馈，无需懂 Git。
+**66** 项国内外基金（覆盖实时开放与常年/年度周期项目）；官方原文与核验日期。网页时间轴标注往届与预计关注日期。日历提醒仅使用已核实的正式截止。
+
+[在线目录](https://juanli.me/zh/resources/funding/) · [`grants.csv`](data/grants.csv) · [`grants.json`](data/grants.json) · [`deadlines-grants.ics`](calendars/deadlines-grants.ics)
+
+### 期刊专刊
+
+**70** 本国内外核心期刊 + 实时在征专刊列表；`P→S→J` 政策矩阵、双盲审稿与 `$0` 路线
+
+[在线目录](https://juanli.me/zh/resources/journals/) · [`journals.csv`](data/journals.csv) · [`journal-cfps.csv`](data/journal-cfps.csv) · [`journals.json`](data/journals.json) · [政策 CSV](data/journals-policy.csv) · [政策 JSON](data/journals-policy.json)
+
+### 双语词库
+
+**185** 个核心概念词义（`zh_pref` + `forbidden_zh` 红线错译）+ **1,129** 条 FAO AGROVOC 参考词
+
+[在线目录](https://juanli.me/zh/resources/glossary/) · [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) · [`babeldoc.csv`](data/glossary/ecology-core.babeldoc.csv) · [`reference-lexicon.csv`](data/glossary/reference-lexicon.csv)
+
+### 报告规范
+
+**55** 项研究报告规范与生物多样性数据标准 + **6** 类国内外合规仓储分流
+
+[在线目录](https://juanli.me/zh/resources/standards/) · [`standards.csv`](data/standards/standards.csv) · [`repositories.csv`](data/standards/repositories.csv) · [`standards.json`](data/standards/standards.json)
+
+### 学术会议
+
+**28** 个国内外重要生态与保护学术会议；摘要截稿、差旅资助与参会支持。资助按官方届次及轮次标注。空白表示未核得可用的官方详情。
+
+[在线目录](https://juanli.me/zh/resources/conferences/) · [`conferences.csv`](data/conferences.csv) · [`conferences.json`](data/conferences.json) · [`deadlines-all.ics`](calendars/deadlines-all.ics)
+
+### 学术讲坛
+
+**20** 个国内外常态化线上/混合生态学讲坛系列 + 快照内的近期报告
+
+[在线目录](https://juanli.me/zh/resources/seminars/) · [`seminars.json`](data/seminars.json) · [`seminars.ics`](calendars/seminars.ics)
+
+> CSV 使用 UTF-8。基金、期刊、专刊、会议、核心词库及参考词库 CSV 含 BOM；政策、规范、仓储和 BabelDOC CSV 请按 UTF-8 导入。发现截止日期变动、错误或遗漏，可登录 GitHub 后在 [Issues](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) 填表反馈。
 
 ---
 
@@ -37,36 +66,27 @@
 
 ### 1. 日历订阅与翻译词表导入（零代码）
 
-- **1 分钟订阅 `.ics` 实时截止日历**（苹果日历：*文件 → 新建日历订阅*；Google 日历：*其他日历 → + → 通过网址*；Outlook：*添加日历 → 从 Web 订阅*）：
+- **订阅 `.ics` 截止日历**（苹果日历：*文件 → 新建日历订阅*；Google 日历：*其他日历 → + → 通过网址*；Outlook：*添加日历 → 从 Web 订阅*）：
   - **全部近期滚动截止日**（基金申报 + 会议摘要 + 专刊截稿合一）：
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-all.ics`
   - **仅看科研基金截止日**：
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-grants.ics`
-- **一键导入中英术语表：** 将 [`data/glossary/glossary-translate.tsv`](data/glossary/glossary-translate.tsv)（三列 `en / zh_pref / forbidden_zh`）直接导入 **DeepL**、**沉浸式翻译（Immersive Translate）** 或 **Zotero PDF Translate**，或将 [`data/glossary/ecology-core.babeldoc.csv`](data/glossary/ecology-core.babeldoc.csv) 导入 **BabelDOC**，让 `keystone species → 关键种`、`realized niche → 现实生态位`、`umbrella species → 伞护种` 在看文献与写论文时始终准确。
+- **下载中英术语表。** [三列 TSV](data/glossary/glossary-translate.tsv) 包含 `en / zh_pref / forbidden_zh`，请按工具要求映射列或转换格式。[BabelDOC CSV](data/glossary/ecology-core.babeldoc.csv) 为该工具单独提供。
 
-### 2. R 与 Python 三行直读
+### 2. R 与 Python
 
-```r
-base <- "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/data"
-grants    <- read.csv(paste0(base, "/grants.csv"), encoding = "UTF-8")
-journals  <- read.csv(paste0(base, "/journals.csv"), encoding = "UTF-8")
-standards <- read.csv(paste0(base, "/standards/standards.csv"), encoding = "UTF-8")
-glossary  <- read.csv(paste0(base, "/glossary/glossary.csv"), encoding = "UTF-8")
+下载或克隆数据，在仓库根目录运行以下示例。
+
+```sh
+Rscript examples/quickstart.R
+python examples/quickstart.py
 ```
 
-```python
-import pandas as pd
-
-BASE = "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/data"
-grants    = pd.read_csv(f"{BASE}/grants.csv")
-journals  = pd.read_csv(f"{BASE}/journals.csv")
-standards = pd.read_csv(f"{BASE}/standards/standards.csv")
-glossary  = pd.read_csv(f"{BASE}/glossary/glossary.csv")
-```
+[查看 R 示例](examples/quickstart.R) · [查看 Python 示例](examples/quickstart.py)
 
 ### 3. AI 科研智能体接入与自动化术语校对
 
-为 Claude Code、Cursor、Codex 或 Antigravity 安装只读开放数据技能：
+支持 Skills CLI 的客户端可安装只读数据技能。
 
 ```bash
 npx skills add sahmoli/ecology-conservation-resources
@@ -88,22 +108,15 @@ npx skills add sahmoli/ecology-conservation-resources
 
 ## 整理说明、引用方式与开源协议
 
-> **整理方法与使用说明：** 本目录通过自动化脚本与 AI 辅助，从各资助机构、出版商/学会官网及公开学术数据库（OpenAlex、DOAJ、FAO AGROVOC 等）提取并结构化整理，未经人工逐条审核。自动解析可能存在偏差，且官方政策与截止日期随时可能调整，正式申报、投稿或采用前请务必点击条目直链核对官方最新原文；如发现错漏，欢迎通过 [GitHub Issues](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) 指正。
+> 期刊政策按字段核对官方原文。有证据时区分常规研究费用、可选开放获取、版面或彩印费。AI 图像规则以所列出处与适用范围为准。
 
-如本开放数据集、截止日历或双语术语库对您的教学、翻译或研究有所帮助，欢迎通过 [`CITATION.cff`](CITATION.cff) 或下方 BibTeX 引用：
-
-```bibtex
-@dataset{li2026ecology_open_resources,
-  author       = {Li, Juan},
-  title        = {Ecology \& Conservation Open Resources},
-  year         = {2026},
-  version      = {2027.1.0},
-  publisher    = {GitHub},
-  url          = {https://juanli.me/resources/},
-  howpublished = {https://github.com/sahmoli/ecology-conservation-resources},
-  note         = {ORCID: 0000-0003-1147-2188}
-}
-```
+引用方式见 [`CITATION.cff`](CITATION.cff)。 引用当前数据时，请记录固定 Git 提交及清单的 `source_generation_id`。引用既有发行，请使用该发行标签及附件。
 
 - **双协议开源与来源署名：** 精选数据集与日历（`data/`、`calendars/`）采用 **[CC BY 4.0](LICENSE-DATA)** 协议开放共享；脚本、校验规范与技能代码采用 **[MIT](LICENSE-CODE)** 协议。1,129 条参考术语层（`reference-lexicon.csv` / `.jsonl`）整理自 **FAO AGROVOC**（CC BY 4.0，已规范为简体中文并保留 `aims.fao.org` 原始 URI，详见 [`NOTICE`](NOTICE)）。
 - **维护团队：** 由西交利物浦大学李娟课题组（[juanli.me](https://juanli.me)）整理维护。
+
+[`submission_decision` 字段](data/journals-policy.json)只列普通研究论文有依据的费用与图像规则。PNAS 按发表卷区分延迟开放出版费与即时开放总费。
+
+《动物学研究》按 2022 年 6 月 1 日起投稿的研究论文费表列页数档及彩图附加费。`zero_fee_path` 的 CSV 空值或 JSON `null` 表示常规无强制费用路径待确认。
+
+在仓库根目录运行 `python scripts/verify_release.py .`，或用同一脚本验证含清单的本地 ZIP。SHA-256 对原始字节校验，数据文本使用 LF，日历保留 CRLF。Avian Research 条目附有可核对适用费率的官方入口。

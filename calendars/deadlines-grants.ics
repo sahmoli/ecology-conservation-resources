@@ -1,61 +1,336 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//Juan Li//Ecology & Conservation Deadlines//EN
-CALSCALE:GREGORIAN
-X-WR-CALNAME:Ecology & Conservation Grant Deadlines (juanli.me)
-X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:Verified upcoming Ecology & Conservation grant deadlines
- Ps (updated 2026-12-24)
-BEGIN:VEVENT
-UID:dl-1f155739fdce9fb8@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-STATUS:CONFIRMED
-SUMMARY:[Fund] 穆罕默德·本·扎耶德物种保护基金（MBZ Fund
- ）
-DESCRIPTION:Grant: 穆罕默德·本·扎耶德物种保护基金（MBZ F
- und） (Mohamed bin Zayed Species Conservation Fund (MBZ))\nWindow: 下
- 轮截止 · 2027-01-31\nChina Eligibility: eligible — 中国内地个
- 人研究者与保护工作者均可直接申报，历年有大量中国
- 物种获批记录\nOfficial URL: https://www.speciesconservation.org/bi
- odiversity-nature-people/conservation-philanthropy/grants/
-URL:https://www.speciesconservation.org/biodiversity-nature-people/conser
- vation-philanthropy/grants/
-END:VEVENT
-BEGIN:VEVENT
-UID:dl-8d62ad34c8152140@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
-DTSTART:20270201T040000Z
-STATUS:CONFIRMED
-SUMMARY:[Fund] 香港海洋公园保育基金（OPCFHK）野生动物科
- 研与保育资助
-DESCRIPTION:Grant: 香港海洋公园保育基金（OPCFHK）野生动物
- 科研与保育资助 (Ocean Park Conservation Foundation\, Hong Kong (O
- PCFHK) Grants)\nWindow: 2027–2028 轮 · 2027-02-01 12:00 香港时间
- \nChina Eligibility: conditional — 中国内地机构/学者可申且
- 历年获批多，但属境外资金：申请单位须自行核实并满
- 足本地备案与外汇接收要求；若被要求退还结余款项而
- 未能退回，机构将被列入黑名单\nOfficial URL: https://www.op
- cf.org.hk/en/conservation-research/research-funding/funding-application
-URL:https://www.opcf.org.hk/en/conservation-research/research-funding/fun
- ding-application
-END:VEVENT
-BEGIN:VEVENT
-UID:dl-c6774b5a8940b9b8@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
-DTSTART:20270315T070000Z
-STATUS:CONFIRMED
-SUMMARY:[Fund] Sigma Xi 科研小额资助
-DESCRIPTION:Grant: Sigma Xi 科研小额资助 (Sigma Xi Grants in Aid of
-  Research (GIAR))\nWindow: 春季申请 · 2027-03-15 00:00 太平洋时
- 间\nChina Eligibility: eligible — 不要求美国公民身份或居
- 住地。中国在读本科、硕士、博士生可按同一规则申请
- 。通常拨款到学校，也可由学生请求直接收款。\nOfficia
- l URL: https://sigmaxi.secure-platform.com/a/page/guidelines
-URL:https://sigmaxi.secure-platform.com/a/page/guidelines
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Juan Li//Ecology & Conservation Deadlines//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ecology & Conservation Grant Deadlines (juanli.me)
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:Verified upcoming Ecology & Conservation grant deadlinesPs (up
+ dated 2026-12-28)
+BEGIN:VEVENT
+UID:dl-fb247daa19549ad0@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+STATUS:CONFIRMED
+SUMMARY:[Fund] NSFC–IIASA 2027 暑期青年科学家项目
+DESCRIPTION:Grant: NSFC–IIASA 2027 暑期青年科学家项目 (NSFC–II
+ ASA 2027 Summer Young Scientists Program)\nStage: 正式申报截止 | Cut
+ off: 2027-01-10 (Asia/Shanghai)\nChina Eligibility: conditional — 中国
+ 官方中外双边/国际合作项目：中国内地依托单位可牵头
+ 申报中方经费，但须匹配合资格外方合作者联合提交（
+ 单方申报通常不予受理）。\nOfficial URL: https://www.nsfc.gov.c
+ n/p1/3381/2824/144767.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/144767.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-a94cf29428648dd3@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · PFAS 对生物多样性与生态服务影响
+DESCRIPTION:Grant: Horizon 2027 · PFAS 对生物多样性与生态服务
+ 影响 (Horizon 2027: PFAS & biodiversity/ecosystem services)\nStage: EU
+  正式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)\
+ nChina Eligibility: conditional — 需欧洲牵头联盟（中国内地
+ 机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹/
+ 配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tender
+ s/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2
+ 027-01-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-01-01
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-b7e066e05d506ad9@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · 打击野生动物走私与外来入侵种
+DESCRIPTION:Grant: Horizon 2027 · 打击野生动物走私与外来入侵
+ 种 (Horizon 2027: Wildlife Trafficking & Invasive Species)\nStage: EU 正
+ 式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)\nChi
+ na Eligibility: conditional — 需欧洲牵头联盟（中国内地机构
+ 可按 EU LIFE 联合体规则以第三方伙伴自筹/配套参与）。\
+ nOfficial URL: https://ec.europa.eu/info/funding-tenders/opportunities/por
+ tal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-04
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-02-04
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-43e95e52d29ef723@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · 无脊椎动物多样性丧失驱动因素
+DESCRIPTION:Grant: Horizon 2027 · 无脊椎动物多样性丧失驱动因
+ 素 (Horizon 2027: Drivers of invertebrate biodiversity decline)\nStage: E
+ U 正式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)
+ \nChina Eligibility: conditional — 需欧洲牵头联盟（中国内地
+ 机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹/
+ 配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tender
+ s/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2
+ 027-02-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-02-01
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-a1780b69ebc5e817@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · 活体实验室协同生态修复与风险
+ 韧性
+DESCRIPTION:Grant: Horizon 2027 · 活体实验室协同生态修复与风
+ 险韧性 (Horizon 2027: Living labs for ecosystem restoration)\nStage: EU
+  正式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)\
+ nChina Eligibility: conditional — 需欧洲牵头联盟（中国内地
+ 机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹/
+ 配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tender
+ s/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2
+ 027-02-02
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-02-02
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-850f292468d466fd@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon Europe · 自然修复生活实验室推广网络
+DESCRIPTION:Grant: Horizon Europe · 自然修复生活实验室推广网
+ 络 (Horizon Europe: Scaling living labs for nature restoration)\nStage: E
+ U 正式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)
+ \nChina Eligibility: conditional — 需欧洲牵头联盟（中国内地
+ 机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹/
+ 配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tender
+ s/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2
+ 027-02-03
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-02-03
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-ea8c86a7fe3825fa@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270120T080000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] 重点研发 · 地球观测与导航专项（2026）
+DESCRIPTION:Grant: 重点研发 · 地球观测与导航专项（2026） (N
+ ational Key R&D · Earth Observation & Navigation 2026)\nStage: 正式申
+ 报截止 | Cutoff: 2027-01-20T16:00:00+08:00 (Asia/Shanghai)\nChina Eligi
+ bility: eligible — 中国官方机构公开征集项目，符合指南
+ 条件的中国内地高校与科研院所可直接申报。\nOfficial URL
+ : https://service.most.gov.cn/kjjh_tztg_all/20261216/5969.html
+URL:https://service.most.gov.cn/kjjh_tztg_all/20261216/5969.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-0e1efda067e6aa04@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+STATUS:CONFIRMED
+SUMMARY:[Fund] MBZ 物种保护基金 · 2027 年 1 月轮次
+DESCRIPTION:Grant: MBZ 物种保护基金 · 2027 年 1 月轮次 (MBZ Spec
+ ies Conservation Fund — Jan 2027 Window)\nStage: MBZ January Window 申
+ 报截止 (GMT) | Cutoff: 2027-01-31 (UTC)\nChina Eligibility: conditional
+  — 全球物种保护小额基金（官网声明不限地域与物种，
+ 动植物及真菌保护项目均可申请；具体要求以官网条款
+ 为准）。\nOfficial URL: https://www.speciesconservation.org/grants/
+URL:https://www.speciesconservation.org/grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-8d62ad34c8152140@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270201T040000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] 香港海洋公园保育基金（OPCFHK）野生动物科研
+ 与保育资助
+DESCRIPTION:Grant: 香港海洋公园保育基金（OPCFHK）野生动物
+ 科研与保育资助 (Ocean Park Conservation Foundation\, Hong Kong (OPC
+ FHK) Grants)\nWindow: 2027–2028 轮 · 2027-02-01 12:00 香港时间\nCh
+ ina Eligibility: conditional — 中国内地机构/学者可申且历年
+ 获批多，但属境外资金：申请单位须自行核实并满足本
+ 地备案与外汇接收要求；若被要求退还结余款项而未能
+ 退回，机构将被列入黑名单\nOfficial URL: https://www.opcf.org.h
+ k/en/conservation-research/research-funding/funding-application
+URL:https://www.opcf.org.hk/en/conservation-research/research-funding/fundi
+ ng-application
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-8778cfd4510cd28c@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270209T160000Z
+STATUS:CONFIRMED
+SUMMARY:[EOI 必交] NSFC–UKRI 2027 中英合作研究（城市生态）
+DESCRIPTION:Grant: NSFC–UKRI 2027 中英合作研究（城市生态） (N
+ SFC–UKRI: Sustainable efficiencies in urban environments)\nStage: 外方
+ 必交预申请 (EOI) | Cutoff: 2027-02-09T16:00:00+00:00 (Europe/London)\
+ nChina Eligibility: conditional — 中英/中外双边联合资助项目
+ （已自动关联双边官方指南）：中方依托单位申请中方
+ 经费，须与合资格外方团队联合申报，且须按时提交必
+ 交预申请（EOI），单方申报不予受理。\nOfficial URL: https:/
+ /www.nsfc.gov.cn/p1/3381/2824/147745.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/147745.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-8b205e48bdb2b0de@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270216T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · 全球海洋观测系统与生物多样性
+DESCRIPTION:Grant: Horizon 2027 · 全球海洋观测系统与生物多样
+ 性 (Horizon 2027: Stronger Global Ocean Observing System)\nStage: EU 正
+ 式申请截止 | Cutoff: 2027-02-16T17:00:00+01:00 (Europe/Brussels)\nChi
+ na Eligibility: conditional — 需欧洲牵头联盟（中国内地机构
+ 可按 欧盟官方资助 联合体规则以第三方伙伴自筹/配套
+ 参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tenders/oppo
+ rtunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-04
+ -01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-04-01
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-70cd1450e7fb0c17@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+STATUS:CONFIRMED
+SUMMARY:[Fund] 北美海鸭保护联合基金（SDJV 2027）
+DESCRIPTION:Grant: 北美海鸭保护联合基金（SDJV 2027） (Sea Duck
+  Joint Venture FY27 Grants)\nStage: Grants.gov 正式申请截止 | Cutoff
+ : 2027-03-13 (America/New_York)\nChina Eligibility: conditional — 美国
+ 联邦资助机会（Grants.gov / NSF）：原则上须由美国合资格
+ 机构牵头，中国内地学者通常仅可作为海外合作者参与
+ 且须核查具体指南的外方参与条款。\nOfficial URL: https://ww
+ w.grants.gov/search-results-detail/364351
+URL:https://www.grants.gov/search-results-detail/364351
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-c6774b5a8940b9b8@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270315T070000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Sigma Xi 科研小额资助
+DESCRIPTION:Grant: Sigma Xi 科研小额资助 (Sigma Xi Grants in Aid of R
+ esearch (GIAR))\nWindow: 春季申请 · 2027-03-15 00:00 太平洋时间\
+ nChina Eligibility: eligible — 不要求美国公民身份或居住地
+ 。中国在读本科、硕士、博士生可按同一规则申请。通
+ 常拨款到学校，也可由学生请求直接收款。\nOfficial URL: h
+ ttps://sigmaxi.secure-platform.com/a/page/guidelines
+URL:https://sigmaxi.secure-platform.com/a/page/guidelines
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-93a1a0a016471f36@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270322T080000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] NSFC–NCN 2027 中波合作研究
+DESCRIPTION:Grant: NSFC–NCN 2027 中波合作研究 (NSFC–NCN 2027 Chin
+ a–Poland Research Cooperation)\nStage: 中方正式申请截止 | Cutoff
+ : 2027-03-22T16:00:00+08:00 (Asia/Shanghai)\nChina Eligibility: conditiona
+ l — 中国官方中外双边/国际合作项目：中国内地依托单
+ 位可牵头申报中方经费，但须匹配合资格外方合作者联
+ 合提交（单方申报通常不予受理）。\nOfficial URL: https://ww
+ w.nsfc.gov.cn/p1/3381/2824/147575.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/147575.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-43b687e6b4096e68@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270408T150000Z
+STATUS:CONFIRMED
+SUMMARY:[EOI 必交] 欧盟 Horizon · 土壤健康生活实验室（2027
+ ）
+DESCRIPTION:Grant: 欧盟 Horizon · 土壤健康生活实验室（2027）
+  (Horizon Europe: soil health living labs (2027))\nStage: EU 第一阶段
+ 必交简版申请 (Stage 1) | Cutoff: 2027-04-08T17:00:00+02:00 (Europe/B
+ russels)\nChina Eligibility: conditional — 需欧洲牵头联盟（中
+ 国内地机构可按 欧盟官方资助 联合体规则以第三方伙伴
+ 自筹/配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding
+ -tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-M
+ ISS-2027-05-SOIL-01-two-stage
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-MISS-2027-05-SOIL-01-two-stage
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-77477af7e9c293e2@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270428T150000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] NSFC–UKRI 2027 中英合作研究（城市生态）
+DESCRIPTION:Grant: NSFC–UKRI 2027 中英合作研究（城市生态） (N
+ SFC–UKRI: Sustainable efficiencies in urban environments)\nStage: 英方
+ 正式申请截止 | Cutoff: 2027-04-28T16:00:00+01:00 (Europe/London)\nCh
+ ina Eligibility: conditional — 中英/中外双边联合资助项目（
+ 已自动关联双边官方指南）：中方依托单位申请中方经
+ 费，须与合资格外方团队联合申报，且须按时提交必交
+ 预申请（EOI），单方申报不予受理。\nOfficial URL: https://ww
+ w.nsfc.gov.cn/p1/3381/2824/147745.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/147745.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-9f8bc457b9e2e5fd@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270429T080000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] NSFC–UKRI 2027 中英合作研究（城市生态）
+DESCRIPTION:Grant: NSFC–UKRI 2027 中英合作研究（城市生态） (N
+ SFC–UKRI: Sustainable efficiencies in urban environments)\nStage: 中方
+ 正式申请截止 | Cutoff: 2027-04-29T16:00:00+08:00 (Asia/Shanghai)\nCh
+ ina Eligibility: conditional — 中英/中外双边联合资助项目（
+ 已自动关联双边官方指南）：中方依托单位申请中方经
+ 费，须与合资格外方团队联合申报，且须按时提交必交
+ 预申请（EOI），单方申报不予受理。\nOfficial URL: https://ww
+ w.nsfc.gov.cn/p1/3381/2824/147745.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/147745.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-5645aac336f6a2ca@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+STATUS:CONFIRMED
+SUMMARY:[Fund] MBZ 物种保护基金 · 2027 年 1 月轮次
+DESCRIPTION:Grant: MBZ 物种保护基金 · 2027 年 1 月轮次 (MBZ Spec
+ ies Conservation Fund — Jan 2027 Window)\nStage: MBZ 下一轮 (May Wind
+ ow) 截止 | Cutoff: 2027-05-31 (UTC)\nChina Eligibility: conditional —
+  全球物种保护小额基金（官网声明不限地域与物种，动
+ 植物及真菌保护项目均可申请；具体要求以官网条款为
+ 准）。\nOfficial URL: https://www.speciesconservation.org/grants/
+URL:https://www.speciesconservation.org/grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-4646d16d3645d1a1@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270914T150000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] 欧盟 Horizon · 土壤健康生活实验室（2027）
+DESCRIPTION:Grant: 欧盟 Horizon · 土壤健康生活实验室（2027）
+  (Horizon Europe: soil health living labs (2027))\nStage: EU 第二阶段
+ 正式申请 (Stage 2) | Cutoff: 2027-09-14T17:00:00+02:00 (Europe/Brussel
+ s)\nChina Eligibility: conditional — 需欧洲牵头联盟（中国内
+ 地机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹
+ /配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tende
+ rs/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-20
+ 27-05-SOIL-01-two-stage
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-MISS-2027-05-SOIL-01-two-stage
+END:VEVENT
+END:VCALENDAR

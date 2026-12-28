@@ -4,289 +4,683 @@ PRODID:-//Juan Li//Ecology & Conservation Deadlines//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Ecology & Conservation Deadlines (juanli.me)
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:Verified upcoming Grants/EOI, Conferences & Special Issue CF
- Ps (updated 2026-12-24)
-BEGIN:VEVENT
-UID:dl-febc51fa673c09e7@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-STATUS:CONFIRMED
-SUMMARY:[CFP] Global Ecol. Biogeogr.: 野生动物生物记录与宏生
- 态跨尺度整合
-DESCRIPTION:Special Issue CFP: Global Ecol. Biogeogr.\nTopic: 野生动
- 物生物记录与宏生态跨尺度整合 (Integrating Biologging & Mac
- roecology Across Scales)\nSubmission Deadline: 2026-12-31\nOfficial URL:
-  https://onlinelibrary.wiley.com/page/journal/14668238/homepage/call-for
- -papers/si-2026-000313
-URL:https://onlinelibrary.wiley.com/page/journal/14668238/homepage/call-f
- or-papers/si-2026-000313
-END:VEVENT
+X-WR-CALDESC:Verified upcoming Grants/EOI, Conferences & Special Issue CFPs
+  (updated 2026-12-28)
 BEGIN:VEVENT
 UID:dl-2650223b7593eefb@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 STATUS:CONFIRMED
-SUMMARY:[CFP] Nature 跨刊专题: 全球气候变化下的物种分布
- 迁移
-DESCRIPTION:Special Issue CFP: Nature 跨刊专题\nTopic: 全球气候
- 变化下的物种分布迁移 (Species Redistributions Under Global Cli
- mate Change)\nSubmission Deadline: 2026-12-31\nOfficial URL: https://www
- .nature.com/collections/cafjaahgaf
+SUMMARY:[CFP] Nature 跨刊专题: 全球气候变化下的物种分布迁
+ 移
+DESCRIPTION:Special Issue CFP: Nature 跨刊专题\nTopic: 全球气候变
+ 化下的物种分布迁移 (Species Redistributions Under Global Climate
+  Change)\nSubmission Deadline: 2026-12-31\nOfficial URL: https://www.natur
+ e.com/collections/cafjaahgaf
 URL:https://www.nature.com/collections/cafjaahgaf
 END:VEVENT
 BEGIN:VEVENT
+UID:dl-81739cdf5ec45935@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+STATUS:CONFIRMED
+SUMMARY:[CFP] 《生态学报》: “大宗固废生态化利用”专题
+DESCRIPTION:Special Issue CFP: 《生态学报》\nTopic: “大宗固废
+ 生态化利用”专题 (Ecological Utilization of Bulk Solid Waste)\nSub
+ mission Deadline: 2026-12-31\nOfficial URL: https://www.ecologica.cn/stxb/
+ ch/reader/view_news.aspx?id=20260629112700001
+URL:https://www.ecologica.cn/stxb/ch/reader/view_news.aspx?id=2026062911270
+ 0001
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-cb4378dac4f2d375@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+STATUS:CONFIRMED
+SUMMARY:[CFP] 《生物多样性》: 自然杂交与生物多样性演化
+ 专题
+DESCRIPTION:Special Issue CFP: 《生物多样性》\nTopic: 自然杂交
+ 与生物多样性演化专题 (Natural Hybridization and Biodiversity Evo
+ lution)\nSubmission Deadline: 2026-12-31\nOfficial URL: https://www.biodiv
+ ersity-science.net/CN/column/item1283.shtml
+URL:https://www.biodiversity-science.net/CN/column/item1283.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-fb247daa19549ad0@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+STATUS:CONFIRMED
+SUMMARY:[Fund] NSFC–IIASA 2027 暑期青年科学家项目
+DESCRIPTION:Grant: NSFC–IIASA 2027 暑期青年科学家项目 (NSFC–II
+ ASA 2027 Summer Young Scientists Program)\nStage: 正式申报截止 | Cut
+ off: 2027-01-10 (Asia/Shanghai)\nChina Eligibility: conditional — 中国
+ 官方中外双边/国际合作项目：中国内地依托单位可牵头
+ 申报中方经费，但须匹配合资格外方合作者联合提交（
+ 单方申报通常不予受理）。\nOfficial URL: https://www.nsfc.gov.c
+ n/p1/3381/2824/144767.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/144767.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-a94cf29428648dd3@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · PFAS 对生物多样性与生态服务影响
+DESCRIPTION:Grant: Horizon 2027 · PFAS 对生物多样性与生态服务
+ 影响 (Horizon 2027: PFAS & biodiversity/ecosystem services)\nStage: EU
+  正式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)\
+ nChina Eligibility: conditional — 需欧洲牵头联盟（中国内地
+ 机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹/
+ 配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tender
+ s/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2
+ 027-01-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-01-01
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-b7e066e05d506ad9@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · 打击野生动物走私与外来入侵种
+DESCRIPTION:Grant: Horizon 2027 · 打击野生动物走私与外来入侵
+ 种 (Horizon 2027: Wildlife Trafficking & Invasive Species)\nStage: EU 正
+ 式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)\nChi
+ na Eligibility: conditional — 需欧洲牵头联盟（中国内地机构
+ 可按 EU LIFE 联合体规则以第三方伙伴自筹/配套参与）。\
+ nOfficial URL: https://ec.europa.eu/info/funding-tenders/opportunities/por
+ tal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-04
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-02-04
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-43e95e52d29ef723@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · 无脊椎动物多样性丧失驱动因素
+DESCRIPTION:Grant: Horizon 2027 · 无脊椎动物多样性丧失驱动因
+ 素 (Horizon 2027: Drivers of invertebrate biodiversity decline)\nStage: E
+ U 正式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)
+ \nChina Eligibility: conditional — 需欧洲牵头联盟（中国内地
+ 机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹/
+ 配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tender
+ s/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2
+ 027-02-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-02-01
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-a1780b69ebc5e817@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · 活体实验室协同生态修复与风险
+ 韧性
+DESCRIPTION:Grant: Horizon 2027 · 活体实验室协同生态修复与风
+ 险韧性 (Horizon 2027: Living labs for ecosystem restoration)\nStage: EU
+  正式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)\
+ nChina Eligibility: conditional — 需欧洲牵头联盟（中国内地
+ 机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹/
+ 配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tender
+ s/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2
+ 027-02-02
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-02-02
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-850f292468d466fd@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270114T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon Europe · 自然修复生活实验室推广网络
+DESCRIPTION:Grant: Horizon Europe · 自然修复生活实验室推广网
+ 络 (Horizon Europe: Scaling living labs for nature restoration)\nStage: E
+ U 正式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)
+ \nChina Eligibility: conditional — 需欧洲牵头联盟（中国内地
+ 机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹/
+ 配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tender
+ s/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2
+ 027-02-03
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-02-03
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-5a3f001f1292d071@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART:20270115T165900Z
 STATUS:CONFIRMED
-SUMMARY:[Conf] ESEB 2027 · 欧洲进化生物学学会多中心大会 (
- 摘要截点 / Abstract Cutoff)
+SUMMARY:[Conf] ESEB 2027 · 欧洲进化生物学学会多中心大会 (摘
+ 要截点 / Abstract Cutoff)
 DESCRIPTION:Conference: ESEB 2027 · 欧洲进化生物学学会多中心
- 大会 (ESEB 2027 · European Society for Evolutionary Biology Hub Congr
- ess)\nCutoff (abstract): 2027-01-15T16:59:00+00:00 — 摘要截点 / Ab
- stract Cutoff\nOfficial URL: https://eseb2027.org/abstracts/
+ 大会 (ESEB 2027 · European Society for Evolutionary Biology Hub Congres
+ s)\nCutoff (abstract): 2027-01-15T16:59:00+00:00 — 摘要截点 / Abstra
+ ct Cutoff\nOfficial URL: https://eseb2027.org/abstracts/
 URL:https://eseb2027.org/abstracts/
 END:VEVENT
 BEGIN:VEVENT
+UID:dl-ea8c86a7fe3825fa@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270120T080000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] 重点研发 · 地球观测与导航专项（2026）
+DESCRIPTION:Grant: 重点研发 · 地球观测与导航专项（2026） (N
+ ational Key R&D · Earth Observation & Navigation 2026)\nStage: 正式申
+ 报截止 | Cutoff: 2027-01-20T16:00:00+08:00 (Asia/Shanghai)\nChina Eligi
+ bility: eligible — 中国官方机构公开征集项目，符合指南
+ 条件的中国内地高校与科研院所可直接申报。\nOfficial URL
+ : https://service.most.gov.cn/kjjh_tztg_all/20261216/5969.html
+URL:https://service.most.gov.cn/kjjh_tztg_all/20261216/5969.html
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-6b76ff90cef1ee88@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 STATUS:CONFIRMED
 SUMMARY:[CFP] Nat. Ecol. Evol.: 气候胁迫下的珊瑚生物学
-DESCRIPTION:Special Issue CFP: Nat. Ecol. Evol.\nTopic: 气候胁迫下
- 的珊瑚生物学 (Coral Biology Under Climate Stress)\nSubmission Dead
- line: 2027-01-27\nOfficial URL: https://www.nature.com/collections/bjjgj
- egbhg
+DESCRIPTION:Special Issue CFP: Nat. Ecol. Evol.\nTopic: 气候胁迫下的
+ 珊瑚生物学 (Coral Biology Under Climate Stress)\nSubmission Deadline:
+  2027-01-27\nOfficial URL: https://www.nature.com/collections/bjjgjegbhg
 URL:https://www.nature.com/collections/bjjgjegbhg
 END:VEVENT
 BEGIN:VEVENT
-UID:dl-1f155739fdce9fb8@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+UID:dl-0e1efda067e6aa04@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 STATUS:CONFIRMED
-SUMMARY:[Fund] 穆罕默德·本·扎耶德物种保护基金（MBZ Fund
- ）
-DESCRIPTION:Grant: 穆罕默德·本·扎耶德物种保护基金（MBZ F
- und） (Mohamed bin Zayed Species Conservation Fund (MBZ))\nWindow: 下
- 轮截止 · 2027-01-31\nChina Eligibility: eligible — 中国内地个
- 人研究者与保护工作者均可直接申报，历年有大量中国
- 物种获批记录\nOfficial URL: https://www.speciesconservation.org/bi
- odiversity-nature-people/conservation-philanthropy/grants/
-URL:https://www.speciesconservation.org/biodiversity-nature-people/conser
- vation-philanthropy/grants/
+SUMMARY:[Fund] MBZ 物种保护基金 · 2027 年 1 月轮次
+DESCRIPTION:Grant: MBZ 物种保护基金 · 2027 年 1 月轮次 (MBZ Spec
+ ies Conservation Fund — Jan 2027 Window)\nStage: MBZ January Window 申
+ 报截止 (GMT) | Cutoff: 2027-01-31 (UTC)\nChina Eligibility: conditional
+  — 全球物种保护小额基金（官网声明不限地域与物种，
+ 动植物及真菌保护项目均可申请；具体要求以官网条款
+ 为准）。\nOfficial URL: https://www.speciesconservation.org/grants/
+URL:https://www.speciesconservation.org/grants/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-6161f7840e7f0a5c@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 STATUS:CONFIRMED
-SUMMARY:[Conf] IMC 14 · 第 14 届国际兽类学大会（全球哺乳
- 动物旗舰） (摘要截点 / Abstract Cutoff)
-DESCRIPTION:Conference: IMC 14 · 第 14 届国际兽类学大会（全
- 球哺乳动物旗舰） (IMC 14 · 14th International Mammalogical Cong
- ress)\nCutoff (abstract): 2027-01-31 — 摘要截点 / Abstract Cutoff
- \nOfficial URL: https://elo.iweventos.com.br/site/imc2027/abstract-submi
- ssion-guidelines
-URL:https://elo.iweventos.com.br/site/imc2027/abstract-submission-guideli
- nes
+SUMMARY:[Conf] IMC 14 · 第 14 届国际兽类学大会（全球哺乳动
+ 物旗舰） (摘要截点 / Abstract Cutoff)
+DESCRIPTION:Conference: IMC 14 · 第 14 届国际兽类学大会（全球
+ 哺乳动物旗舰） (IMC 14 · 14th International Mammalogical Congress)
+ \nCutoff (abstract): 2027-01-31 — 摘要截点 / Abstract Cutoff\nOffici
+ al URL: https://elo.iweventos.com.br/site/imc2027/abstract-submission-guid
+ elines
+URL:https://elo.iweventos.com.br/site/imc2027/abstract-submission-guideline
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-7c96b345851fdb3a@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 STATUS:CONFIRMED
-SUMMARY:[CFP] Nature 跨刊专题: 全球泥炭地生物多样性与生
- 态功能
-DESCRIPTION:Special Issue CFP: Nature 跨刊专题\nTopic: 全球泥炭
- 地生物多样性与生态功能 (Biodiversity & Ecosystem Functioning 
- of Global Peatlands)\nSubmission Deadline: 2027-01-31\nOfficial URL: htt
- ps://www.nature.com/collections/cfidfgibjj
+SUMMARY:[CFP] Nature 跨刊专题: 全球泥炭地生物多样性与生态
+ 功能
+DESCRIPTION:Special Issue CFP: Nature 跨刊专题\nTopic: 全球泥炭地
+ 生物多样性与生态功能 (Biodiversity & Ecosystem Functioning of Gl
+ obal Peatlands)\nSubmission Deadline: 2027-01-31\nOfficial URL: https://ww
+ w.nature.com/collections/cfidfgibjj
 URL:https://www.nature.com/collections/cfidfgibjj
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-8d62ad34c8152140@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART:20270201T040000Z
 STATUS:CONFIRMED
-SUMMARY:[Fund] 香港海洋公园保育基金（OPCFHK）野生动物科
- 研与保育资助
+SUMMARY:[Fund] 香港海洋公园保育基金（OPCFHK）野生动物科研
+ 与保育资助
 DESCRIPTION:Grant: 香港海洋公园保育基金（OPCFHK）野生动物
- 科研与保育资助 (Ocean Park Conservation Foundation\, Hong Kong (O
- PCFHK) Grants)\nWindow: 2027–2028 轮 · 2027-02-01 12:00 香港时间
- \nChina Eligibility: conditional — 中国内地机构/学者可申且
- 历年获批多，但属境外资金：申请单位须自行核实并满
- 足本地备案与外汇接收要求；若被要求退还结余款项而
- 未能退回，机构将被列入黑名单\nOfficial URL: https://www.op
- cf.org.hk/en/conservation-research/research-funding/funding-application
-URL:https://www.opcf.org.hk/en/conservation-research/research-funding/fun
- ding-application
+ 科研与保育资助 (Ocean Park Conservation Foundation\, Hong Kong (OPC
+ FHK) Grants)\nWindow: 2027–2028 轮 · 2027-02-01 12:00 香港时间\nCh
+ ina Eligibility: conditional — 中国内地机构/学者可申且历年
+ 获批多，但属境外资金：申请单位须自行核实并满足本
+ 地备案与外汇接收要求；若被要求退还结余款项而未能
+ 退回，机构将被列入黑名单\nOfficial URL: https://www.opcf.org.h
+ k/en/conservation-research/research-funding/funding-application
+URL:https://www.opcf.org.hk/en/conservation-research/research-funding/fundi
+ ng-application
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-8778cfd4510cd28c@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270209T160000Z
+STATUS:CONFIRMED
+SUMMARY:[EOI 必交] NSFC–UKRI 2027 中英合作研究（城市生态）
+DESCRIPTION:Grant: NSFC–UKRI 2027 中英合作研究（城市生态） (N
+ SFC–UKRI: Sustainable efficiencies in urban environments)\nStage: 外方
+ 必交预申请 (EOI) | Cutoff: 2027-02-09T16:00:00+00:00 (Europe/London)\
+ nChina Eligibility: conditional — 中英/中外双边联合资助项目
+ （已自动关联双边官方指南）：中方依托单位申请中方
+ 经费，须与合资格外方团队联合申报，且须按时提交必
+ 交预申请（EOI），单方申报不予受理。\nOfficial URL: https:/
+ /www.nsfc.gov.cn/p1/3381/2824/147745.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/147745.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-e282fbab37233ad7@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 STATUS:CONFIRMED
-SUMMARY:[Conf] SER 2027 · 第 12 届世界生态恢复大会 (摘要截
- 点 / Abstract Cutoff)
-DESCRIPTION:Conference: SER 2027 · 第 12 届世界生态恢复大会 (S
- ER 2027 · 12th World Conference on Ecological Restoration)\nCutoff (abs
- tract): 2027-02-10 — 摘要截点 / Abstract Cutoff\nOfficial URL: htt
- ps://ser2027.org/abstracts-and-workshops/
+SUMMARY:[Conf] SER 2027 · 第 12 届世界生态恢复大会 (摘要截点
+  / Abstract Cutoff)
+DESCRIPTION:Conference: SER 2027 · 第 12 届世界生态恢复大会 (SER
+  2027 · 12th World Conference on Ecological Restoration)\nCutoff (abstrac
+ t): 2027-02-10 — 摘要截点 / Abstract Cutoff\nOfficial URL: https://s
+ er2027.org/abstracts-and-workshops/
 URL:https://ser2027.org/abstracts-and-workshops/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-a2655d01c3f41bf3@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 STATUS:CONFIRMED
 SUMMARY:[Conf] ICCB 2027 · 第 33 届国际保护生物学大会 (摘要
  截点 / Abstract Cutoff)
-DESCRIPTION:Conference: ICCB 2027 · 第 33 届国际保护生物学大
- 会 (ICCB 2027 · 33rd International Congress for Conservation Biology (
- SCB))\nCutoff (abstract): 2027-02-11 — 摘要截点 / Abstract Cutoff
- \nOfficial URL: https://conbio.org/mini-sites/iccb-2027/program/session-
- types
+DESCRIPTION:Conference: ICCB 2027 · 第 33 届国际保护生物学大会
+  (ICCB 2027 · 33rd International Congress for Conservation Biology (SCB))
+ \nCutoff (abstract): 2027-02-11 — 摘要截点 / Abstract Cutoff\nOffici
+ al URL: https://conbio.org/mini-sites/iccb-2027/program/session-types
 URL:https://conbio.org/mini-sites/iccb-2027/program/session-types
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-9cc15ae6e3b84333@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 STATUS:CONFIRMED
 SUMMARY:[Conf] IALE 2027 · 国际景观生态学世界大会（首次落
  地南美） (摘要截点 / Abstract Cutoff)
 DESCRIPTION:Conference: IALE 2027 · 国际景观生态学世界大会（
- 首次落地南美） (IALE 2027 World Congress (Int. Assoc. for Landsca
- pe Ecology))\nCutoff (abstract): 2027-02-15 — 摘要截点 / Abstract 
- Cutoff\nOfficial URL: https://iale2027.com/registration/submit-proposals
- /
+ 首次落地南美） (IALE 2027 World Congress (Int. Assoc. for Landscape
+  Ecology))\nCutoff (abstract): 2027-02-15 — 摘要截点 / Abstract Cuto
+ ff\nOfficial URL: https://iale2027.com/registration/submit-proposals/
 URL:https://iale2027.com/registration/submit-proposals/
 END:VEVENT
 BEGIN:VEVENT
+UID:dl-8b205e48bdb2b0de@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270216T160000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] Horizon 2027 · 全球海洋观测系统与生物多样性
+DESCRIPTION:Grant: Horizon 2027 · 全球海洋观测系统与生物多样
+ 性 (Horizon 2027: Stronger Global Ocean Observing System)\nStage: EU 正
+ 式申请截止 | Cutoff: 2027-02-16T17:00:00+01:00 (Europe/Brussels)\nChi
+ na Eligibility: conditional — 需欧洲牵头联盟（中国内地机构
+ 可按 欧盟官方资助 联合体规则以第三方伙伴自筹/配套
+ 参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tenders/oppo
+ rtunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-04
+ -01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-NATURE-2027-04-01
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-31b55915fdce987f@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART:20270218T220000Z
 STATUS:CONFIRMED
 SUMMARY:[Conf] ESA 2027 · 第 112 届美国生态学会年会 (摘要截
  点 / Abstract Cutoff)
-DESCRIPTION:Conference: ESA 2027 · 第 112 届美国生态学会年会 (
- ESA 2027 · 112th Ecological Society of America Annual Meeting)\nCutoff 
- (abstract): 2027-02-18T17:00:00-05:00 — 摘要截点 / Abstract Cutoff
- \nOfficial URL: https://esa.org/toronto2027/program/important-dates/
+DESCRIPTION:Conference: ESA 2027 · 第 112 届美国生态学会年会 (ES
+ A 2027 · 112th Ecological Society of America Annual Meeting)\nCutoff (abs
+ tract): 2027-02-18T17:00:00-05:00 — 摘要截点 / Abstract Cutoff\nOffi
+ cial URL: https://esa.org/toronto2027/program/important-dates/
 URL:https://esa.org/toronto2027/program/important-dates/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-7ff95be6eeb6bca7@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 STATUS:CONFIRMED
-SUMMARY:[Conf] ATBC 2027 · 第 63 届热带生物学与保护协会年
- 会 (摘要截点 / Abstract Cutoff)
-DESCRIPTION:Conference: ATBC 2027 · 第 63 届热带生物学与保护
- 协会年会 (ATBC 2027 · 63rd Annual Meeting of the Assoc. for Tropica
- l Biology & Conservation)\nCutoff (abstract): 2027-02-19 — 摘要截
- 点 / Abstract Cutoff\nOfficial URL: https://www.atbc2027.org/call-abstr
- acts
+SUMMARY:[Conf] ATBC 2027 · 第 63 届热带生物学与保护协会年会
+  (摘要截点 / Abstract Cutoff)
+DESCRIPTION:Conference: ATBC 2027 · 第 63 届热带生物学与保护协
+ 会年会 (ATBC 2027 · 63rd Annual Meeting of the Assoc. for Tropical Bio
+ logy & Conservation)\nCutoff (abstract): 2027-02-19 — 摘要截点 / Abs
+ tract Cutoff\nOfficial URL: https://www.atbc2027.org/call-abstracts
 URL:https://www.atbc2027.org/call-abstracts
 END:VEVENT
 BEGIN:VEVENT
+UID:dl-4a7bde7a16cc3322@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+STATUS:CONFIRMED
+SUMMARY:[CFP] 《生态学报》: “新形势下水电开发生态保护
+ 的机遇与挑战”专题
+DESCRIPTION:Special Issue CFP: 《生态学报》\nTopic: “新形势下
+ 水电开发生态保护的机遇与挑战”专题 (Ecological Conservati
+ on in Hydropower Development Under New Contexts)\nSubmission Deadline: 202
+ 7-02-28\nOfficial URL: https://www.ecologica.cn/stxb/ch/reader/view_news.a
+ spx?id=20260518093648001
+URL:https://www.ecologica.cn/stxb/ch/reader/view_news.aspx?id=2026051809364
+ 8001
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-70cd1450e7fb0c17@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+STATUS:CONFIRMED
+SUMMARY:[Fund] 北美海鸭保护联合基金（SDJV 2027）
+DESCRIPTION:Grant: 北美海鸭保护联合基金（SDJV 2027） (Sea Duck
+  Joint Venture FY27 Grants)\nStage: Grants.gov 正式申请截止 | Cutoff
+ : 2027-03-13 (America/New_York)\nChina Eligibility: conditional — 美国
+ 联邦资助机会（Grants.gov / NSF）：原则上须由美国合资格
+ 机构牵头，中国内地学者通常仅可作为海外合作者参与
+ 且须核查具体指南的外方参与条款。\nOfficial URL: https://ww
+ w.grants.gov/search-results-detail/364351
+URL:https://www.grants.gov/search-results-detail/364351
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-c6774b5a8940b9b8@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART:20270315T070000Z
 STATUS:CONFIRMED
 SUMMARY:[Fund] Sigma Xi 科研小额资助
-DESCRIPTION:Grant: Sigma Xi 科研小额资助 (Sigma Xi Grants in Aid of
-  Research (GIAR))\nWindow: 春季申请 · 2027-03-15 00:00 太平洋时
- 间\nChina Eligibility: eligible — 不要求美国公民身份或居
- 住地。中国在读本科、硕士、博士生可按同一规则申请
- 。通常拨款到学校，也可由学生请求直接收款。\nOfficia
- l URL: https://sigmaxi.secure-platform.com/a/page/guidelines
+DESCRIPTION:Grant: Sigma Xi 科研小额资助 (Sigma Xi Grants in Aid of R
+ esearch (GIAR))\nWindow: 春季申请 · 2027-03-15 00:00 太平洋时间\
+ nChina Eligibility: eligible — 不要求美国公民身份或居住地
+ 。中国在读本科、硕士、博士生可按同一规则申请。通
+ 常拨款到学校，也可由学生请求直接收款。\nOfficial URL: h
+ ttps://sigmaxi.secure-platform.com/a/page/guidelines
 URL:https://sigmaxi.secure-platform.com/a/page/guidelines
 END:VEVENT
 BEGIN:VEVENT
+UID:dl-93a1a0a016471f36@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270322T080000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] NSFC–NCN 2027 中波合作研究
+DESCRIPTION:Grant: NSFC–NCN 2027 中波合作研究 (NSFC–NCN 2027 Chin
+ a–Poland Research Cooperation)\nStage: 中方正式申请截止 | Cutoff
+ : 2027-03-22T16:00:00+08:00 (Asia/Shanghai)\nChina Eligibility: conditiona
+ l — 中国官方中外双边/国际合作项目：中国内地依托单
+ 位可牵头申报中方经费，但须匹配合资格外方合作者联
+ 合提交（单方申报通常不予受理）。\nOfficial URL: https://ww
+ w.nsfc.gov.cn/p1/3381/2824/147575.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/147575.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-43b687e6b4096e68@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270408T150000Z
+STATUS:CONFIRMED
+SUMMARY:[EOI 必交] 欧盟 Horizon · 土壤健康生活实验室（2027
+ ）
+DESCRIPTION:Grant: 欧盟 Horizon · 土壤健康生活实验室（2027）
+  (Horizon Europe: soil health living labs (2027))\nStage: EU 第一阶段
+ 必交简版申请 (Stage 1) | Cutoff: 2027-04-08T17:00:00+02:00 (Europe/B
+ russels)\nChina Eligibility: conditional — 需欧洲牵头联盟（中
+ 国内地机构可按 欧盟官方资助 联合体规则以第三方伙伴
+ 自筹/配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding
+ -tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-M
+ ISS-2027-05-SOIL-01-two-stage
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-MISS-2027-05-SOIL-01-two-stage
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-77477af7e9c293e2@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270428T150000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] NSFC–UKRI 2027 中英合作研究（城市生态）
+DESCRIPTION:Grant: NSFC–UKRI 2027 中英合作研究（城市生态） (N
+ SFC–UKRI: Sustainable efficiencies in urban environments)\nStage: 英方
+ 正式申请截止 | Cutoff: 2027-04-28T16:00:00+01:00 (Europe/London)\nCh
+ ina Eligibility: conditional — 中英/中外双边联合资助项目（
+ 已自动关联双边官方指南）：中方依托单位申请中方经
+ 费，须与合资格外方团队联合申报，且须按时提交必交
+ 预申请（EOI），单方申报不予受理。\nOfficial URL: https://ww
+ w.nsfc.gov.cn/p1/3381/2824/147745.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/147745.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-9f8bc457b9e2e5fd@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270429T080000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] NSFC–UKRI 2027 中英合作研究（城市生态）
+DESCRIPTION:Grant: NSFC–UKRI 2027 中英合作研究（城市生态） (N
+ SFC–UKRI: Sustainable efficiencies in urban environments)\nStage: 中方
+ 正式申请截止 | Cutoff: 2027-04-29T16:00:00+08:00 (Asia/Shanghai)\nCh
+ ina Eligibility: conditional — 中英/中外双边联合资助项目（
+ 已自动关联双边官方指南）：中方依托单位申请中方经
+ 费，须与合资格外方团队联合申报，且须按时提交必交
+ 预申请（EOI），单方申报不予受理。\nOfficial URL: https://ww
+ w.nsfc.gov.cn/p1/3381/2824/147745.html
+URL:https://www.nsfc.gov.cn/p1/3381/2824/147745.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-345ecac7d839c008@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+STATUS:CONFIRMED
+SUMMARY:[CFP] 《生物多样性》: 中国生态系统恢复研究与实
+ 践专刊
+DESCRIPTION:Special Issue CFP: 《生物多样性》\nTopic: 中国生态
+ 系统恢复研究与实践专刊 (Ecosystem Restoration Research and Prac
+ tice in China)\nSubmission Deadline: 2027-04-30\nOfficial URL: https://www
+ .biodiversity-science.net/CN/column/item1295.shtml
+URL:https://www.biodiversity-science.net/CN/column/item1295.shtml
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-8ffc8b220309af6c@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 STATUS:CONFIRMED
 SUMMARY:[CFP] Scientific Data: 灾后生物多样性与生境恢复数据
  集
 DESCRIPTION:Special Issue CFP: Scientific Data\nTopic: 灾后生物多样
- 性与生境恢复数据集 (Biodiversity & Habitats After Disasters (Da
- tasets))\nSubmission Deadline: 2027-05-05\nOfficial URL: https://www.nat
- ure.com/collections/adjiiaigac
+ 性与生境恢复数据集 (Biodiversity & Habitats After Disasters (Data
+ sets))\nSubmission Deadline: 2027-05-05\nOfficial URL: https://www.nature.
+ com/collections/adjiiaigac
 URL:https://www.nature.com/collections/adjiiaigac
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-f196774c1a8f738b@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 STATUS:CONFIRMED
 SUMMARY:[CFP] Comms Earth Env: 基于自然的解决方案（NbS）社会
  治理
 DESCRIPTION:Special Issue CFP: Comms Earth Env\nTopic: 基于自然的解
- 决方案（NbS）社会治理 (Social & Governance Dimensions of Nature
- -Based Solutions)\nSubmission Deadline: 2027-05-26\nOfficial URL: https:
- //www.nature.com/collections/ieebhfhhjh
+ 决方案（NbS）社会治理 (Social & Governance Dimensions of Nature-B
+ ased Solutions)\nSubmission Deadline: 2027-05-26\nOfficial URL: https://ww
+ w.nature.com/collections/ieebhfhhjh
 URL:https://www.nature.com/collections/ieebhfhhjh
 END:VEVENT
 BEGIN:VEVENT
+UID:dl-5645aac336f6a2ca@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+STATUS:CONFIRMED
+SUMMARY:[Fund] MBZ 物种保护基金 · 2027 年 1 月轮次
+DESCRIPTION:Grant: MBZ 物种保护基金 · 2027 年 1 月轮次 (MBZ Spec
+ ies Conservation Fund — Jan 2027 Window)\nStage: MBZ 下一轮 (May Wind
+ ow) 截止 | Cutoff: 2027-05-31 (UTC)\nChina Eligibility: conditional —
+  全球物种保护小额基金（官网声明不限地域与物种，动
+ 植物及真菌保护项目均可申请；具体要求以官网条款为
+ 准）。\nOfficial URL: https://www.speciesconservation.org/grants/
+URL:https://www.speciesconservation.org/grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-10a3f94d424d4573@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+STATUS:CONFIRMED
+SUMMARY:[CFP] 《生态学报》: “全球变化与国土空间安全韧
+ 性”专题
+DESCRIPTION:Special Issue CFP: 《生态学报》\nTopic: “全球变化
+ 与国土空间安全韧性”专题 (Global Change and Territorial Spatia
+ l Security & Resilience)\nSubmission Deadline: 2027-06-30\nOfficial URL: h
+ ttps://www.ecologica.cn/stxb/ch/reader/view_news.aspx?id=20261029125203001
+URL:https://www.ecologica.cn/stxb/ch/reader/view_news.aspx?id=2026102912520
+ 3001
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-804ffc7e2bff1c9a@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+STATUS:CONFIRMED
+SUMMARY:[CFP] 《生物多样性》: “非明星动植物物种保护生
+ 物学研究与实践”专辑
+DESCRIPTION:Special Issue CFP: 《生物多样性》\nTopic: “非明星
+ 动植物物种保护生物学研究与实践”专辑 (Conservation Biolo
+ gy of Non-Charismatic Animal and Plant Species)\nSubmission Deadline: 2027
+ -06-30\nOfficial URL: https://www.biodiversity-science.net/CN/column/item1
+ 297.shtml
+URL:https://www.biodiversity-science.net/CN/column/item1297.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-08dac081d9a11f08@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+STATUS:CONFIRMED
+SUMMARY:[CFP] 《生物多样性》: 中国植物大类群系统发育与
+ 物种编目专辑
+DESCRIPTION:Special Issue CFP: 《生物多样性》\nTopic: 中国植物
+ 大类群系统发育与物种编目专辑 (Phylogenetics and Species Inve
+ ntory of Major Plant Clades in China)\nSubmission Deadline: 2027-06-30\nOf
+ ficial URL: https://www.biodiversity-science.net/CN/column/item1294.shtml
+URL:https://www.biodiversity-science.net/CN/column/item1294.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-171eeda84028fb84@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+STATUS:CONFIRMED
+SUMMARY:[CFP] 《生物多样性》: 人兽冲突与共存治理专题
+DESCRIPTION:Special Issue CFP: 《生物多样性》\nTopic: 人兽冲突
+ 与共存治理专题 (Human-Wildlife Conflict and Coexistence Governance)
+ \nSubmission Deadline: 2027-06-30\nOfficial URL: https://www.biodiversity-
+ science.net/CN/column/item1296.shtml
+URL:https://www.biodiversity-science.net/CN/column/item1296.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-3f6f9f4135c60e18@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+STATUS:CONFIRMED
+SUMMARY:[CFP] Global Ecol. Biogeogr.: 野生动物生物记录与宏生态
+ 跨尺度整合
+DESCRIPTION:Special Issue CFP: Global Ecol. Biogeogr.\nTopic: 野生动物
+ 生物记录与宏生态跨尺度整合 (Integrating Biologging & Macroeco
+ logy Across Scales)\nSubmission Deadline: 2027-06-30\nOfficial URL: https:
+ //onlinelibrary.wiley.com/page/journal/14668238/homepage/call-for-papers/s
+ i-2026-000313
+URL:https://onlinelibrary.wiley.com/page/journal/14668238/homepage/call-for
+ -papers/si-2026-000313
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-9f47d1d5c9e770a7@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 STATUS:CONFIRMED
-SUMMARY:[Conf] 中国鸟类学大会（奇数年双年）& 翠鸟论坛
- （研究生年度专场） (注册截点 / Registration Cutoff)
-DESCRIPTION:Conference: 中国鸟类学大会（奇数年双年）& 翠
- 鸟论坛（研究生年度专场） (China Ornithological Congress (Odd
-  Years) & Kingfisher Student Forum)\nCutoff (registration): 2027-07-31 
- — 注册截点 / Registration Cutoff\nOfficial URL: https://chinabird.
- bnu.edu.cn/xxhyjkb/3959098a8e1f476cae5690e5ec37d35d.htm
-URL:https://chinabird.bnu.edu.cn/xxhyjkb/3959098a8e1f476cae5690e5ec37d35d
- .htm
+SUMMARY:[Conf] 中国鸟类学大会（奇数年双年）& 翠鸟论坛（
+ 研究生年度专场） (注册截点 / Registration Cutoff)
+DESCRIPTION:Conference: 中国鸟类学大会（奇数年双年）& 翠鸟
+ 论坛（研究生年度专场） (China Ornithological Congress (Odd Year
+ s) & Kingfisher Student Forum)\nCutoff (registration): 2027-07-31 — 注
+ 册截点 / Registration Cutoff\nOfficial URL: https://chinabird.bnu.edu.c
+ n/xxhyjkb/3959098a8e1f476cae5690e5ec37d35d.htm
+URL:https://chinabird.bnu.edu.cn/xxhyjkb/3959098a8e1f476cae5690e5ec37d35d.h
+ tm
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-4646d16d3645d1a1@juanli.me
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
+DTSTART:20270914T150000Z
+STATUS:CONFIRMED
+SUMMARY:[Fund] 欧盟 Horizon · 土壤健康生活实验室（2027）
+DESCRIPTION:Grant: 欧盟 Horizon · 土壤健康生活实验室（2027）
+  (Horizon Europe: soil health living labs (2027))\nStage: EU 第二阶段
+ 正式申请 (Stage 2) | Cutoff: 2027-09-14T17:00:00+02:00 (Europe/Brussel
+ s)\nChina Eligibility: conditional — 需欧洲牵头联盟（中国内
+ 地机构可按 欧盟官方资助 联合体规则以第三方伙伴自筹
+ /配套参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tende
+ rs/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-20
+ 27-05-SOIL-01-two-stage
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-MISS-2027-05-SOIL-01-two-stage
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-6e935e1bd9adff8d@juanli.me
-DTSTAMP:20261224T050000Z
-LAST-MODIFIED:20261224T050000Z
+DTSTAMP:20261227T160000Z
+LAST-MODIFIED:20261227T160000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 STATUS:CONFIRMED
-SUMMARY:[CFP] Comms Earth Env: 生物多样性空间制图（遥感/eDNA/
- AI）
+SUMMARY:[CFP] Comms Earth Env: 生物多样性空间制图（遥感/eDNA/AI
+ ）
 DESCRIPTION:Special Issue CFP: Comms Earth Env\nTopic: 生物多样性空
- 间制图（遥感/eDNA/AI） (Advances in Biodiversity Spatial Mapping)
- \nSubmission Deadline: 2027-11-02\nOfficial URL: https://www.nature.com/
- collections/giaicjjibh
+ 间制图（遥感/eDNA/AI） (Advances in Biodiversity Spatial Mapping)\n
+ Submission Deadline: 2027-11-02\nOfficial URL: https://www.nature.com/coll
+ ections/giaicjjibh
 URL:https://www.nature.com/collections/giaicjjibh
 END:VEVENT
 END:VCALENDAR
