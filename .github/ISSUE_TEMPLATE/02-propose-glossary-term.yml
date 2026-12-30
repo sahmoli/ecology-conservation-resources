@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Help improve our deterministic EN↔ZH Ecology & Conservation Termbase.
-        Layer 1 focuses on core ecological concepts (not comprehensive species checklists).
+        This termbase focuses on core ecological concepts; for species binomials consult Catalogue of Life China or the GBIF Backbone Taxonomy.
   - type: input
     id: en_term
     attributes:
@@ -46,7 +46,6 @@ body:
         - landscape
         - macroecology
         - evolution
-        - taxa-cache (error-prone teaching/plateau species only)
     validations:
       required: true
   - type: textarea

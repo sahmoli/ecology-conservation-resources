@@ -32,9 +32,9 @@ Open datasets, RFC 5545 deadline calendars, and an English–Chinese terminology
 
 ### Bilingual Glossary
 
-**185** core concept senses (`zh_pref` + `forbidden_zh` traps) + **1,129** FAO AGROVOC reference terms
+**142** core concept senses (**62** with red-flag warnings, **37** contrastive cards) · **134** polysemy-filtered `pdf2zh` CSV pairs · **125** FAO AGROVOC reference labels (`ecoterm v1.0`)
 
-[Web directory](https://juanli.me/resources/glossary/) · [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) · [`babeldoc.csv`](data/glossary/ecology-core.babeldoc.csv) · [`reference-lexicon.csv`](data/glossary/reference-lexicon.csv)
+[Web directory](https://juanli.me/resources/glossary/) · [`pdf2zh-core.csv`](data/glossary/pdf2zh-core.csv) · [`glossary.json`](data/glossary/glossary.json) · [`termbase.json`](data/glossary/termbase.json) · [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv)
 
 ### Reporting Standards
 
@@ -54,7 +54,7 @@ Open datasets, RFC 5545 deadline calendars, and an English–Chinese terminology
 
 [Web directory](https://juanli.me/resources/seminars/) · [`seminars.json`](data/seminars.json) · [`seminars.ics`](calendars/seminars.ics)
 
-> CSV files are UTF-8. Grants, journals, CFPs, conferences, glossary and reference-lexicon CSVs include a BOM. Import policy, standards, repository and BabelDOC CSVs as UTF-8. Report outdated information, errors, or missing entries via a [GitHub Issue](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) (GitHub sign-in required).
+> CSV files are UTF-8. Grants, journals, CFPs, conferences and `glossary.csv` include a BOM. Import policy, standards, repository and `pdf2zh-core.csv` as UTF-8. Report outdated information, errors, or missing entries via a [GitHub Issue](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) (GitHub sign-in required).
 
 ---
 
@@ -71,7 +71,7 @@ Open datasets, RFC 5545 deadline calendars, and an English–Chinese terminology
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-all.ics`
   - **Grants & fellowships only**:
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-grants.ics`
-- **Download the English–Chinese glossary.** The [three-column TSV](data/glossary/glossary-translate.tsv) contains `en / zh_pref / forbidden_zh`. Map columns or convert the file as required by your tool. The [BabelDOC CSV](data/glossary/ecology-core.babeldoc.csv) is provided separately.
+- **Download the English–Chinese glossary.** The polysemy-filtered [`pdf2zh-core.csv`](data/glossary/pdf2zh-core.csv) provides 134 `source,target,tgt_lng` pairs (omitting 8 bare polysemous English headwords; review replacements in context). The 142-sense [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) (`en / zh_pref / forbidden_zh`) and [`glossary.csv`](data/glossary/glossary.csv) contain core senses only.
 
 ### 2. R and Python
 
@@ -95,12 +95,12 @@ npx skills add sahmoli/ecology-conservation-resources
 This repository distributes **factual open datasets only** (and every directory page on [`juanli.me/resources/`](https://juanli.me/resources/) also serves clean Markdown when requested with `Accept: text/markdown`); structured research methodology workflows live separately in [`sahmoli/lj-skills`](https://github.com/sahmoli/lj-skills).
 
 <details>
-<summary><strong>CAT, Ontology &amp; Automated Linter Exports (TBX, SKOS, SSSOM, Vale, textlint, CLI)</strong></summary>
+<summary><strong>Bilingual Termbase (`ecoterm v1.0`): Browseable Layers, Direct Links &amp; CLI Skill</strong></summary>
 
-- **CAT & Localization:** ISO 30042 TBX ([`data/glossary/dist/ecology-core.tbx`](data/glossary/dist/ecology-core.tbx)) for Trados, MemoQ, and OmegaT.
-- **Linked Open Data:** W3C SKOS JSON-LD ([`ecology-core.skos.jsonld`](data/glossary/dist/ecology-core.skos.jsonld)) and SSSOM crosswalks ([`crosswalks.sssom.tsv`](data/glossary/mappings/crosswalks.sssom.tsv)) preserving FAO AGROVOC `aims.fao.org` concept URIs.
-- **Prose Linters & CLI:** Ready-to-load rulesets for **Vale** ([`dist/vale/`](data/glossary/dist/vale/)) and **textlint / prh** ([`dist/textlint/prh.yml`](data/glossary/dist/textlint/prh.yml)), plus deterministic CLI checks (`python data/glossary/scripts/lint_terms.py --prompt-pack --source draft.md` and `--check draft.md`).
-- **Validation Schemas:** Strict JSON Schemas under [`data/standards/standards.schema.json`](data/standards/standards.schema.json) and [`data/glossary/schemas/termbase.schema.json`](data/glossary/schemas/termbase.schema.json).
+- **Browseable vs. direct core links:** [`data/glossary/termbase.json`](data/glossary/termbase.json) includes 142 core senses (62 with red-flag warnings, 37 contrastive cards), 533 Darwin Core term-version records, 1,607 IPBES preferred English labels, 15 bilingual KMGBF pairs, and 125 AGROVOC reference labels. Direct core links: 0 Darwin Core, 29 IPBES, 5 KMGBF, 4 AGROVOC, and 61 Wikidata Q-IDs, plus 105 literature links across 70 senses from 52 Crossref-verified DOIs (33 senses pending structured external evidence).
+- **Journal usage:** Aggregate counts and DOI pointers from 874 bilingual *Biodiversity Science* articles (displayed on 27 core senses).
+- **Automated verification & CLI:** For context-sensitive `scan`, `pack`, `check`, and `verify`, use [`skills/ecology-term-guard/SKILL.md`](skills/ecology-term-guard/SKILL.md) with [`data/glossary/`](https://github.com/sahmoli/ecology-conservation-resources/tree/main/data/glossary) (`ecoterm v1.0`) (passes 40/40 frozen engineering cases; semantic equivalence requires independent scientific review).
+- **Validation Schema:** [`data/standards/standards.schema.json`](data/standards/standards.schema.json) validates reporting standards.
 
 </details>
 
@@ -112,7 +112,7 @@ This repository distributes **factual open datasets only** (and every directory 
 
 Citation metadata is in [`CITATION.cff`](CITATION.cff). For the working data, cite a pinned Git commit and the manifest’s `source_generation_id`. For a historical release, cite its tag and asset.
 
-- **Dual License & Attribution:** Curated datasets and calendars (`data/`, `calendars/`) are licensed under **[CC BY 4.0](LICENSE-DATA)**; scripts, schemas, and agent skills are licensed under **[MIT](LICENSE-CODE)**. The 1,129-term external reference layer (`reference-lexicon.csv` / `.jsonl`) is adapted from **FAO AGROVOC** (CC BY 4.0, Simplified Chinese normalized, `aims.fao.org` URIs preserved; see [`NOTICE`](NOTICE)).
+- **Dual License & Attribution:** Curated datasets and calendars (`data/`, `calendars/`) are licensed under **[CC BY 4.0](LICENSE-DATA)**; scripts, schemas, and agent skills are licensed under **[MIT](LICENSE-CODE)**. The terminology release (`ecoterm v1.0`) incorporates 8 attributed upstream sources under their respective licenses (`CC-BY-4.0`, `CC0-1.0`, and `LicenseRef-UN-Public-Domain-Official-Decision`); no upstream endorsement is implied (see [`NOTICE`](NOTICE)).
 - **Maintainer:** Maintained by Prof. Juan Li's research group at Xi'an Jiaotong-Liverpool University · [juanli.me](https://juanli.me).
 
 The [`submission_decision` field](data/journals-policy.json) lists supported costs and image rules for a standard research article. For PNAS, delayed access and immediate OA totals are shown separately by publication volume.

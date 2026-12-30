@@ -17,21 +17,21 @@ zero net growth isocline,零净增长等值线,zh-CN
 requirement niche,需求生态位,zh-CN
 impact niche,影响生态位,zh-CN
 n-dimensional hypervolume,n 维超体积,zh-CN
-niche overlap,生态位重叠度,zh-CN
-demography,种群统计学,zh-CN
+niche overlap,生态位重叠,zh-CN
+Schoener's D,Schoener D 指数,zh-CN
 source-sink dynamics,源-汇动态,zh-CN
 pseudosink,伪汇,zh-CN
 Allee effect,Allee 效应,zh-CN
 metapopulation,集合种群,zh-CN
 extinction debt,灭绝债务,zh-CN
 rescue effect,拯救效应,zh-CN
+evolutionary rescue,演化拯救,zh-CN
 carrying capacity,环境容纳量,zh-CN
 intrinsic rate of increase,内禀增长率,zh-CN
 life history,生活史,zh-CN
 competitive exclusion,竞争排斥,zh-CN
 modern coexistence theory,现代共存理论,zh-CN
 fitness difference,适合度差异,zh-CN
-facilitation,种间促进,zh-CN
 trophic cascade,营养级联,zh-CN
 keystone species,关键种,zh-CN
 umbrella species,伞护种,zh-CN
@@ -42,17 +42,21 @@ environmental filtering,环境过滤,zh-CN
 community assembly,群落构建,zh-CN
 defaunation,动物群丧失,zh-CN
 ecological marginalization,生态边缘化,zh-CN
+refugee species,难民物种,zh-CN
 shifting baseline syndrome,基线漂移综合征,zh-CN
 rewilding,再野化,zh-CN
 biodiversity credits,生物多样性信用,zh-CN
 conservation culturomics,保护文化组学,zh-CN
 novel ecosystem,新型生态系统,zh-CN
 geographic range,地理分布区,zh-CN
+range size,分布区大小,zh-CN
 habitat fragmentation,生境破碎化,zh-CN
 ecological drift,生态漂变,zh-CN
+genetic drift,遗传漂变,zh-CN
 correlative species distribution model,相关性物种分布模型,zh-CN
 mechanistic species distribution model,机制性物种分布模型,zh-CN
 false absence,假缺失,zh-CN
+detection probability,检出概率,zh-CN
 occupancy modeling,占域模型,zh-CN
 spatial grain and extent,空间粒度与幅度,zh-CN
 statistical power,统计功效,zh-CN
@@ -64,46 +68,29 @@ niche breadth,生态位宽度,zh-CN
 niche divergence,生态位分化,zh-CN
 niche equivalency test,生态位等价性检验,zh-CN
 niche similarity test,生态位相似性检验,zh-CN
-biotic filtering,生物过滤,zh-CN
-limiting similarity,限制相似性,zh-CN
-species distribution,物种分布,zh-CN
-range size,分布区大小,zh-CN
 range contraction,分布区收缩,zh-CN
 range expansion,分布区扩张,zh-CN
 range shift,分布区偏移,zh-CN
-disjunct distribution,间断分布,zh-CN
-evolutionary distinctiveness,进化独特性,zh-CN
 phylogenetic diversity,系统发育多样性,zh-CN
-island biogeography,岛屿生物地理学,zh-CN
-conservation biology,保护生物学,zh-CN
-surrogate species,替代物种,zh-CN
-indicator species,指示物种,zh-CN
+surrogate species,代理种,zh-CN
+indicator species,指示种,zh-CN
 protected area,保护地,zh-CN
-strict nature reserve,严格自然保护地,zh-CN
-ecological redline,生态保护红线,zh-CN
 restoration ecology,恢复生态学,zh-CN
 assisted migration,辅助迁移,zh-CN
 ex situ conservation,迁地保护,zh-CN
 in situ conservation,就地保护,zh-CN
-genetic rescue,遗传救援,zh-CN
+genetic rescue,遗传拯救,zh-CN
 minimum viable population,最小可存活种群,zh-CN
 effective population size,有效种群大小,zh-CN
 population viability analysis,种群生存力分析,zh-CN
-conservation translocation,保护性易地,zh-CN
-human-wildlife coexistence,人兽共存,zh-CN
 Kunming-Montreal Global Biodiversity Framework,昆明-蒙特利尔全球生物多样性框架,zh-CN
-biodiversity target,生物多样性目标,zh-CN
-area-based conservation,基于区域的保护,zh-CN
-nature-positive,自然向好,zh-CN
 ecosystem integrity,生态系统完整性,zh-CN
 ecosystem services,生态系统服务,zh-CN
 Nature's Contributions to People,自然对人类的贡献,zh-CN
 environmental impact assessment,环境影响评价,zh-CN
 strategic environmental assessment,战略环境评价,zh-CN
 species distribution model,物种分布模型,zh-CN
-occupancy model,占域模型,zh-CN
-detection probability,探测概率,zh-CN
-imperfect detection,不完全探测,zh-CN
+imperfect detection,不完全检出,zh-CN
 hierarchical model,层级模型,zh-CN
 generalized linear model,广义线性模型,zh-CN
 generalized additive model,广义加性模型,zh-CN
@@ -111,34 +98,22 @@ zero-inflated model,零膨胀模型,zh-CN
 hurdle model,障碍模型,zh-CN
 temporal autocorrelation,时间自相关,zh-CN
 Moran's I,莫兰指数,zh-CN
-conditional autoregressive model,条件自回归模型,zh-CN
-generalized dissimilarity modeling,广义相异性模型,zh-CN
 structural equation model,结构方程模型,zh-CN
 causal inference,因果推断,zh-CN
 directed acyclic graph,有向无环图,zh-CN
-counterfactual,反事实,zh-CN
 random effect,随机效应,zh-CN
 latent variable,潜变量,zh-CN
 posterior predictive check,后验预测检验,zh-CN
 credible interval,可信区间,zh-CN
 prior distribution,先验分布,zh-CN
-likelihood,似然,zh-CN
-landscape ecology,景观生态学,zh-CN
 landscape connectivity,景观连通性,zh-CN
 functional connectivity,功能连通性,zh-CN
 structural connectivity,结构连通性,zh-CN
 habitat corridor,生境廊道,zh-CN
-stepping stone,生态踏脚石,zh-CN
-core habitat,核心生境,zh-CN
 edge effect,边缘效应,zh-CN
-fragmentation threshold,破碎化阈值,zh-CN
 least-cost path,最小成本路径,zh-CN
-circuit theory,电路理论,zh-CN
 resistance surface,阻力面,zh-CN
-remote sensing,遥感,zh-CN
-land-cover classification,土地覆盖分类,zh-CN
 normalized difference vegetation index,归一化植被指数,zh-CN
-species-area relationship,种-面积关系,zh-CN
 species richness,物种丰富度,zh-CN
 species evenness,物种均匀度,zh-CN
 species turnover,物种周转,zh-CN
@@ -146,41 +121,15 @@ beta diversity,β多样性,zh-CN
 alpha diversity,α多样性,zh-CN
 gamma diversity,γ多样性,zh-CN
 functional diversity,功能多样性,zh-CN
-functional richness,功能丰富度,zh-CN
-functional evenness,功能均匀度,zh-CN
-functional dispersion,功能离散度,zh-CN
-trait space,性状空间,zh-CN
 phylogenetic signal,系统发育信号,zh-CN
-food web,食物网,zh-CN
-enemy release,天敌释放,zh-CN
-interspecific competition,种间竞争,zh-CN
-mutualism,互利共生,zh-CN
-pollination network,传粉网络,zh-CN
-ecosystem ecology,生态系统生态学,zh-CN
-primary production,初级生产力,zh-CN
-net primary production,净初级生产力,zh-CN
-gross primary production,总初级生产力,zh-CN
-ecosystem respiration,生态系统呼吸,zh-CN
 carbon stock,碳储量,zh-CN
 carbon sequestration,碳固存,zh-CN
-nutrient cycling,养分循环,zh-CN
-ecological stoichiometry,生态化学计量学,zh-CN
-disturbance regime,干扰制度,zh-CN
-resilience,韧性,zh-CN
-resistance,抵抗力,zh-CN
-alternative stable state,替代稳定态,zh-CN
-tipping point,临界转折点,zh-CN
-regime shift,状态转变,zh-CN
 ecological restoration,生态修复,zh-CN
-invasive alien species,外来入侵种,zh-CN
+invasive alien species,外来入侵物种,zh-CN
 biological invasion,生物入侵,zh-CN
-ecosystem multifunctionality,生态系统多功能性,zh-CN
-human-wildlife conflict,人兽冲突,zh-CN
-human-wildlife interaction,人与野生动物互作,zh-CN
-environmental justice,环境正义,zh-CN
-local ecological knowledge,地方生态知识,zh-CN
-traditional ecological knowledge,传统生态知识,zh-CN
-citizen science,公民科学,zh-CN
-social-ecological system,社会—生态系统,zh-CN
-ecosystem disservices,生态系统负效应,zh-CN
-wildlife trade,野生动物贸易,zh-CN
+habitat loss,生境丧失,zh-CN
+spatial scale,空间尺度,zh-CN
+spatial grain,空间粒度,zh-CN
+spatial extent,空间幅度,zh-CN
+habitat preference,生境偏好,zh-CN
+habitat quality,生境质量,zh-CN

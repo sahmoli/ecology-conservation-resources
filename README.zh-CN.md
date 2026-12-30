@@ -32,9 +32,9 @@
 
 ### 双语词库
 
-**185** 个核心概念词义（`zh_pref` + `forbidden_zh` 红线错译）+ **1,129** 条 FAO AGROVOC 参考词
+**142** 条核心概念义项（**62** 条含误译红牌、**37** 张辨析卡）· **134** 对多义词过滤 `pdf2zh` CSV · **125** 条 FAO AGROVOC 参考标签（`ecoterm v1.0`）
 
-[在线目录](https://juanli.me/zh/resources/glossary/) · [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) · [`babeldoc.csv`](data/glossary/ecology-core.babeldoc.csv) · [`reference-lexicon.csv`](data/glossary/reference-lexicon.csv)
+[在线目录](https://juanli.me/zh/resources/glossary/) · [`pdf2zh-core.csv`](data/glossary/pdf2zh-core.csv) · [`glossary.json`](data/glossary/glossary.json) · [`termbase.json`](data/glossary/termbase.json) · [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv)
 
 ### 报告规范
 
@@ -54,7 +54,7 @@
 
 [在线目录](https://juanli.me/zh/resources/seminars/) · [`seminars.json`](data/seminars.json) · [`seminars.ics`](calendars/seminars.ics)
 
-> CSV 使用 UTF-8。基金、期刊、专刊、会议、核心词库及参考词库 CSV 含 BOM；政策、规范、仓储和 BabelDOC CSV 请按 UTF-8 导入。发现截止日期变动、错误或遗漏，可登录 GitHub 后在 [Issues](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) 填表反馈。
+> CSV 使用 UTF-8。基金、期刊、专刊、会议及 `glossary.csv` 含 BOM；政策、规范、仓储与 `pdf2zh-core.csv` 请按 UTF-8 导入。发现截止日期变动、错误或遗漏，可登录 GitHub 后在 [Issues](https://github.com/sahmoli/ecology-conservation-resources/issues/new/choose) 填表反馈。
 
 ---
 
@@ -71,7 +71,7 @@
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-all.ics`
   - **仅看科研基金截止日**：
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-grants.ics`
-- **下载中英术语表。** [三列 TSV](data/glossary/glossary-translate.tsv) 包含 `en / zh_pref / forbidden_zh`，请按工具要求映射列或转换格式。[BabelDOC CSV](data/glossary/ecology-core.babeldoc.csv) 为该工具单独提供。
+- **下载中英术语表。** 经多义词过滤的 [`pdf2zh-core.csv`](data/glossary/pdf2zh-core.csv) 提供 134 对 `source,target,tgt_lng`（排除 8 个易歧义英文单词词头，自动替换仍须结合语境复核）。[`glossary-translate.tsv`](data/glossary/glossary-translate.tsv)（`en / zh_pref / forbidden_zh`）与 [`glossary.csv`](data/glossary/glossary.csv) 仅收录 142 条核心义项。
 
 ### 2. R 与 Python
 
@@ -95,12 +95,12 @@ npx skills add sahmoli/ecology-conservation-resources
 本仓库**仅分发客观开放科研数据**（[`juanli.me/zh/resources/`](https://juanli.me/zh/resources/) 各模块同时支持 `Accept: text/markdown` 原生 Markdown 响应）；文献精读、科研绘图与方法学工作流独立维护于 [`sahmoli/lj-skills`](https://github.com/sahmoli/lj-skills)。
 
 <details>
-<summary><strong>专业译者、编辑部与术语工程产物（TBX / SKOS / SSSOM / Vale / textlint / CLI）</strong></summary>
+<summary><strong>双语术语库（`ecoterm v1.0`）：可浏览词表、直连统计与命令行技能</strong></summary>
 
-- **计算机辅助翻译（CAT）：** ISO 30042 TBX 术语库（[`data/glossary/dist/ecology-core.tbx`](data/glossary/dist/ecology-core.tbx)），兼容 Trados、MemoQ 与 OmegaT。
-- **语义网与关联开放数据：** W3C SKOS JSON-LD（[`ecology-core.skos.jsonld`](data/glossary/dist/ecology-core.skos.jsonld)）与 SSSOM 跨词表映射（[`crosswalks.sssom.tsv`](data/glossary/mappings/crosswalks.sssom.tsv)），完整保留 FAO AGROVOC `aims.fao.org` 概念 URI。
-- **自动校对规则与 CLI：** 内置 **Vale**（[`dist/vale/`](data/glossary/dist/vale/)）与 **textlint / prh**（[`dist/textlint/prh.yml`](data/glossary/dist/textlint/prh.yml)）规则包，并支持确定性脚本按需注入正词与稿后红线扫描（`python data/glossary/scripts/lint_terms.py --prompt-pack --source draft.md` 及 `--check draft.md`）。
-- **数据契约校验：** 提供 [`data/standards/standards.schema.json`](data/standards/standards.schema.json) 与 [`data/glossary/schemas/termbase.schema.json`](data/glossary/schemas/termbase.schema.json) 严格校验字段与时效。
+- **可浏览词表与核心义项直连：** [`data/glossary/termbase.json`](data/glossary/termbase.json) 收录 142 条核心义项（62 条含误译红牌、37 张辨析卡）、533 条 Darwin Core 术语版本、1,607 条 IPBES 英文首选标签、15 对昆蒙框架双语术语及 125 条 AGROVOC 参考标签。核心直连：Darwin Core 0 条、IPBES 29 条、昆蒙框架 5 条、AGROVOC 4 条、Wikidata Q-ID 61 个；52 个经 Crossref 核验的 DOI 在 70 个义项形成 105 条文献链接（33 个义项待补结构化外部证据）。
+- **期刊用法统计：** 基于《生物多样性》874 篇双语论文标题与关键词（按 DOI 去重），27 个核心义项含聚合计数与 DOI 指针。
+- **命令行与智能体技能：** 语境分流 `scan`、`pack`、`check`、`verify` 见 [`skills/ecology-term-guard/SKILL.md`](skills/ecology-term-guard/SKILL.md) 及 [`data/glossary/`](https://github.com/sahmoli/ecology-conservation-resources/tree/main/data/glossary)（`ecoterm v1.0`）（通过 40/40 冻结工程基准；语义等价须经独立科学审读）。
+- **数据契约校验：** 报告规范校验见 [`data/standards/standards.schema.json`](data/standards/standards.schema.json)。
 
 </details>
 
@@ -112,7 +112,7 @@ npx skills add sahmoli/ecology-conservation-resources
 
 引用方式见 [`CITATION.cff`](CITATION.cff)。 引用当前数据时，请记录固定 Git 提交及清单的 `source_generation_id`。引用既有发行，请使用该发行标签及附件。
 
-- **双协议开源与来源署名：** 精选数据集与日历（`data/`、`calendars/`）采用 **[CC BY 4.0](LICENSE-DATA)** 协议开放共享；脚本、校验规范与技能代码采用 **[MIT](LICENSE-CODE)** 协议。1,129 条参考术语层（`reference-lexicon.csv` / `.jsonl`）整理自 **FAO AGROVOC**（CC BY 4.0，已规范为简体中文并保留 `aims.fao.org` 原始 URI，详见 [`NOTICE`](NOTICE)）。
+- **双协议开源与来源署名：** 精选数据集与日历（`data/`、`calendars/`）采用 **[CC BY 4.0](LICENSE-DATA)** 协议开放共享；脚本、校验规范与技能代码采用 **[MIT](LICENSE-CODE)** 协议。双语术语层（`ecoterm v1.0`）整合 8 项上游数据来源，各自适用原始许可（`CC-BY-4.0`、`CC0-1.0`、`LicenseRef-UN-Public-Domain-Official-Decision`），不代表上游机构背书（详见 [`NOTICE`](NOTICE)）。
 - **维护团队：** 由西交利物浦大学李娟课题组（[juanli.me](https://juanli.me)）整理维护。
 
 [`submission_decision` 字段](data/journals-policy.json)只列普通研究论文有依据的费用与图像规则。PNAS 按发表卷区分延迟开放出版费与即时开放总费。

@@ -1,15 +1,19 @@
 # Third-Party Attribution & Academic Independence Notice
 
-## 1. FAO AGROVOC & Terminology Reference Sources
+## 1. Bilingual Glossary & Upstream Sources (`data/glossary/`, `ecoterm v1.0`)
 
-The external reference lexicon layer (`data/glossary/lexicon/reference-lexicon.jsonl` and `data/glossary/reference-lexicon.csv`, 1,129 rows; upstream retrieval timestamp: **2026-12-25**) and crosswalks (`data/glossary/mappings/crosswalks.sssom.tsv`) include adapted terminology labels from:
+The `data/glossary/` directory is projected from `ecoterm v1.0` (locked build commit `3bc1c958e83ea590c69b7b9e6642ccc75c3fddb0`, distributed in [`sahmoli/ecology-conservation-resources`](https://github.com/sahmoli/ecology-conservation-resources/tree/main/data/glossary), release date `2026-12-30`). Code is released under `MIT`; curated terminology records and contrastive cards are available under `CC-BY-4.0` (retain attribution and indicate modifications). Upstream layers ship under their respective licenses, and no endorsement by any upstream organization is implied:
 
-- **FAO AGROVOC Multilingual Thesaurus** — Food and Agriculture Organization of the United Nations. Note on dual FAO licensing documentation: the FAO AGROVOC maintenance page (<https://www.fao.org/agrovoc/index.php/maintenance>) declares **CC BY 4.0**, while the FAO AIMS AGROVOC FAQ (<https://aims.fao.org/standards/agrovoc/faq>) references **CC-BY IGO 3.0**. Both attributions and original `http://aims.fao.org/aos/agrovoc/...` concept URIs are preserved in full.
-- **TDWG Darwin Core** — Biodiversity Information Standards (TDWG), licensed under **CC BY 4.0**.
-- **GEMET** — General Multilingual Environmental Thesaurus, European Environment Agency (EEA), licensed under **CC BY**.
-- **Wikidata** — CC0 1.0 Universal.
+1. **`ecology-core`** (`CC-BY-4.0`, `2026-12-30`) — Ecology Bilingual Termbase contributors. 142 core senses, red-flag warnings on 62 senses, and 37 contrastive boundary cards. <https://github.com/sahmoli/ecology-conservation-resources/tree/main/data/glossary>
+2. **`FAO-AGROVOC`** (`CC-BY-4.0`, `v1-lookup-subset`) — FAO AGROVOC. 125 selected concept labels normalized for Simplified Chinese (1 Tier 2A Verified Reference / 124 Tier 2B Lookup Reference); original concept URIs retained; no FAO endorsement implied. <https://www.fao.org/agrovoc/>
+3. **`Biodiversity-Science`** (`CC-BY-4.0` aggregate telemetry, `2026-12-30` publisher issue sample) — Underlying bilingual records published by *Biodiversity Science*; only `ecoterm`'s original aggregate concordance counts across 874 articles and factual DOI references are distributed. <https://www.biodiversity-science.net/>
+4. **`CBD-KMGBF`** (`LicenseRef-UN-Public-Domain-Official-Decision`, `CBD/COP/DEC/15/4`) — Convention on Biological Diversity, Conference of the Parties, Decision 15/4 (2022); 15 paired English and Chinese terms anchored to official decision sections. <https://digitallibrary.un.org/record/4080812>
+5. **`Crossref`** (`CC0-1.0`, `2026-12-30`) — Crossref bibliographic metadata contributors; 52 verified foundational DOIs and citation records. <https://api.crossref.org/>
+6. **`IPBES-Thesaurus`** (`CC-BY-4.0`, `2026-12-30`) — IPBES Body of Knowledge RDF concept scheme; 1,607 preferred English concept labels and identifiers (excluding 11 starred groupings). <https://ibok.ipbes.net/thesaurus/en/>
+7. **`TDWG-DWC`** (`CC-BY-4.0`, `2026-12-30`) — Biodiversity Information Standards (TDWG), Darwin Core Maintenance Group; 533 recommended labels and identifiers from the term-version register. <https://www.tdwg.org/standards/dwc/>
+8. **`Wikidata`** (`CC0-1.0`, `2026-12-30`) — Wikidata contributors; 61 matched item Q-IDs, labels, and structured descriptions. <https://www.wikidata.org/>
 
-**Simplified Chinese Normalization Notice:** Upstream Traditional Chinese and mixed-script labels from FAO AGROVOC and other reference vocabularies have been normalized to Simplified Chinese (`zh-Hans`) and combined with original ecological curation. Every reference row retains its upstream `source`, `uri`, `license`, `retrieved_at` (`2026-12-25`), and `script_converted` provenance metadata.
+**Scope & Browseable vs. Direct Links:** Browse 533 Darwin Core term-version records, 1,607 IPBES preferred English labels, 15 bilingual KMGBF pairs, and 125 AGROVOC reference labels. Core senses carry 0 direct Darwin Core links, 29 IPBES links, 5 KMGBF links, 4 AGROVOC links, and 61 Wikidata Q-IDs. There are 105 literature links across 70 senses from 52 Crossref-verified DOIs; structured external evidence is pending for 33 of 142 senses. For species binomials, consult Catalogue of Life China or the GBIF Backbone Taxonomy.
 
 ## 2. Proprietary Metrics Exclusion Policy
 
@@ -17,4 +21,4 @@ This public open-data repository intentionally excludes proprietary journal impa
 
 ## 3. Curation & Usage Note
 
-Maintained by Prof. Juan Li's research group at Xi'an Jiaotong-Liverpool University (https://juanli.me). Entries are compiled and structured via automated scripts and AI-assisted extraction from official funder/publisher pages and open scholarly registries (OpenAlex, DOAJ, FAO AGROVOC), without manual human review. Always verify final details against the linked primary source before submitting or relying on an entry.
+Compiled with AI assistance against mainland Chinese ecological conventions, official funder/publisher pages, open international standards, and Crossref-verified bibliographic metadata; entries have not been exhaustively expert-audited line by line, and errors may remain. Always verify final details against the linked primary source before submitting or relying on an entry. Corrections are welcome via [GitHub Issues](https://github.com/sahmoli/ecology-conservation-resources/issues).

@@ -26,7 +26,7 @@ def main() -> None:
     print(
         f"Release {release['checked_date_bjt']} | "
         f"{len(grants)} grants, {len(journals)} journals ({len(cfps)} CFPs), "
-        f"{len(conferences)} conferences, {len(glossary)} canonical glossary senses"
+        f"{len(conferences)} conferences, {len(glossary)} core glossary senses"
     )
 
     # Example 1: Double-blind journals with a $0 publishing path

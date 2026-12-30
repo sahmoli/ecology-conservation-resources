@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Ecology &amp; Conservation Open Resources</title>
-  <desc id="hero-desc">Bilingual primary-source open research repository curated by Juan Li Lab at XJTLU: 60+ grants, 70 core journals and CFPs, 185 bilingual glossary terms, 55 reporting standards, 25+ conferences, and 20 seminar series.</desc>
+  <desc id="hero-desc">Bilingual primary-source open research repository curated by Juan Li Lab at XJTLU: 60+ grants, 70 core journals and CFPs, 142 bilingual glossary senses, 55 reporting standards, 25+ conferences, and 20 seminar series.</desc>
   <defs>
     <linearGradient id="ridge-grad" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="1028" y2="0">
       <stop offset="0%" stop-color="#94501F" stop-opacity="0.90"/>
@@ -47,7 +47,7 @@
   <g>
     <rect x="385" y="202" width="144" height="2.4" rx="1.2" fill="#275D46"/>
     <text x="529" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8A8078" letter-spacing="0.6">03</text>
-    <text x="385" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">185</text>
+    <text x="385" y="246" font-family="Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif" font-size="34" font-weight="400" fill="#201D1B" letter-spacing="-0.6">142</text>
     <text x="385" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="600" fill="#201D1B">Bilingual Glossary</text>
     <text x="385" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="400" fill="#5C524B">规范术语与禁译词库</text>
   </g>

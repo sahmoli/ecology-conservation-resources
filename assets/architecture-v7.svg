@@ -57,8 +57,8 @@
     <text x="404" y="201" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.4" fill="#1B4D52">calendars/*.ics</text>
     <text x="676" y="201" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#5C524B">Rolling live cutoffs</text>
 
-    <text x="404" y="224" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.4" fill="#1B4D52">SKILL.md &amp; dist/</text>
-    <text x="676" y="224" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#5C524B">TBX · SKOS · Vale</text>
+    <text x="404" y="224" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.4" fill="#1B4D52">SKILL.md &amp; glossary/</text>
+    <text x="676" y="224" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#5C524B">pdf2zh · JSON · CLI</text>
 
     <text x="404" y="245" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#1B4D52">Data: CC BY 4.0  ·  Code &amp; Skills: MIT</text>
   </g>
