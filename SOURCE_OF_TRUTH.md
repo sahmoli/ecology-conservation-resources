@@ -21,7 +21,7 @@ This repository is the public, versioned data source for the Ecology & Conservat
 
 ## Canonical migration
 
-`data/resource.schema.json` defines the target record contract. Existing module files remain in their native shapes until a migration adds a lossless `canonical_records` layer with stable IDs, source and rights states, provenance, release identity, and content hashes. The migration must preserve the original files and produce a field-level diff.
+`data/resource.schema.json` defines the target record contract. The current candidate has completed a lossless migration of 400 records into `data/canonical_records.json`, with stable IDs, source and rights states, provenance, release identity, content hashes, and a field-level migration report. Existing module files remain in their native shapes and are retained as the original inputs. No native record was overwritten. Website parity and browser-level page/download checks remain external gates.
 
 ## Release workflow
 
@@ -30,6 +30,7 @@ This repository is the public, versioned data source for the Ecology & Conservat
 3. Run `python scripts/verify_release.py . --json`.
 4. Run `python scripts/validate_resources.py . --json --receipt resource-validation.json`.
 5. Run `python scripts/validate_canonical.py . --json --receipt canonical-validation.json`.
-6. Build the website from the same candidate release and run its page/download parity checks.
-7. Review the receipts, field-level migration report, diff, changelog, and license/rights states.
-8. Tag and publish only after all P0 gates pass. Keep the preceding tag available for rollback.
+6. Run `python scripts/build_metadata.py .` and `python scripts/validate_metadata.py . --json --receipt metadata-validation.json`.
+7. Build the website from the same candidate release and run its page/download parity checks.
+8. Review the receipts, field-level migration report, diff, changelog, and license/rights states.
+9. Tag and publish only after all P0 gates pass. Keep the preceding tag available for rollback.

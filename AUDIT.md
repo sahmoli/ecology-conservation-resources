@@ -11,7 +11,7 @@
 - Top-level assets include `data/`, `calendars/`, `scripts/verify_release.py`, `skills/`, `assets/`, `examples/`, issue templates, `README.md`, `README.zh-CN.md`, `CITATION.cff`, `NOTICE`, `LICENSE-DATA`, and `LICENSE-CODE`.
 - `data/release.json` declares 23 exact-byte SHA-256 digests and counts for grants, journals, CFPs, standards, repositories, conferences, seminars, glossary layers, and calendars. The original manifest did not include `source_commit`, a canonical schema version, a file list, or a machine-readable validation summary.
 - The original release verifier passed its 23 digest checks. The new verifier additionally checks JSON/CSV ID parity, glossary parity, ICS event counts, manifest safety, and the canonical schema contract.
-- Current native module records remain heterogeneous. Only `data/standards/standards.schema.json` existed before this snapshot. Canonical migration is therefore explicit and pending. No source records were rewritten in this baseline change.
+- Current native module records remain heterogeneous by design. Only `data/standards/standards.schema.json` existed before this snapshot. The candidate now materializes all 400 source records in a lossless `data/canonical_records.json` layer with a field-level migration report. Native files remain unchanged and retained as originals.
 - There is no repository-local generator that proves the public website pages, downloads, and this release manifest came from one build. Website parity remains an external gate.
 
 ## Verified public-site observations
@@ -29,7 +29,7 @@ The following observations were recorded separately at 2026-12-31 UTC and must b
 ## Open P0/P1 findings
 
 1. The public `/resources/` root must become a real index or an explicit documented redirect. It currently lands on funding.
-2. Every public record needs a canonical migration path for `rights`, `source_type`, `verified_at`, `review_state`, `release_id`, and `content_hash`. The schema and gate now exist, but current module files are not yet materialized into canonical records.
+2. The repository candidate has a complete 400-record canonical migration with explicit `rights`, `source_type`, `verified_at`, `review_state`, `release_id`, and `content_hash` fields. Public website parity with that candidate release still needs to be proved in the site repository.
 3. A site-repository build must publish the same release manifest and receipt used by downloads and page counts.
 4. Page-level EN/ZH, download, JSON-LD, accessibility, and performance checks must be attached to the site CI. This repository gate cannot prove them.
 
@@ -43,7 +43,7 @@ The candidate now contains three deterministic sidecars under `data/metadata/`.
 
 `scripts/validate_metadata.py` checks JSON syntax, manifest-bound sidecar digests, release identity, distribution parity, DCAT 3 conformance, and PROV entity/activity links. The sidecars do not assert facts absent from `data/release.json`. The data license is read from `license_data`; an unsupported value remains `unknown`.
 
-The metadata output is committed as part of the candidate release inventory, while the sidecars intentionally exclude `data/metadata/` from their own distribution lists so their checksums do not create a self-referential hash cycle.
+The metadata output is committed as part of the candidate release inventory, while the sidecars intentionally exclude `data/metadata/` from their own distribution lists so their checksums do not create a self-referential hash cycle. Canonical migration files are marked `candidate_only` with `unknown` download URLs because the pinned pre-migration source commit does not contain those derived artifacts.
 
 ## Evidence and commands
 
