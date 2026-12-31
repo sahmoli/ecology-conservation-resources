@@ -30,7 +30,7 @@ class MetadataContractTests(unittest.TestCase):
             digest = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()
             self.assertEqual(digest, manifest["sha256"][rel])
         schema = json.loads((ROOT / "data/metadata/schemaorg.jsonld").read_text(encoding="utf-8"))
-        candidate = {item for item in schema["distribution"] if item["name"].startswith("data/canonical_")}
+        candidate = [item for item in schema["distribution"] if item["name"].startswith("data/canonical_")]
         self.assertEqual(len(candidate), 2)
         self.assertTrue(all(item["contentUrl"] == "unknown" and item["availability"] == "candidate_only" for item in candidate))
 
