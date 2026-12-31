@@ -22,6 +22,16 @@ def published_files(manifest: dict[str, Any]) -> list[str]:
     return sorted(path for path in manifest.get("file_list", []) if not path.startswith("data/metadata/"))
 
 
+def source_bound(path: str) -> bool:
+    """Return whether a path is part of the pinned upstream source snapshot.
+
+    Canonical migration outputs are candidate-release artifacts. Their bytes are
+    hashed and distributed, but the older manifest source commit cannot be used
+    as a download URL for them.
+    """
+    return path not in {"data/canonical_records.json", "data/canonical_migration_report.json"}
+
+
 def format_for(path: str) -> str:
     mime, _ = mimetypes.guess_type(path)
     return mime or "application/octet-stream"
@@ -67,7 +77,8 @@ def build(root: Path) -> dict[str, dict[str, Any]]:
     for rel in published_files(manifest):
         digest = manifest.get("sha256", {}).get(rel, "unknown")
         dist_id = f"{base_id}/distribution/{rel}"
-        content_url = raw_base + rel
+        content_url = raw_base + rel if source_bound(rel) else "unknown"
+        availability = "source_commit" if source_bound(rel) else "candidate_only"
         distributions_schema.append({
             "@type": "DataDownload",
             "@id": dist_id,
@@ -75,12 +86,14 @@ def build(root: Path) -> dict[str, dict[str, Any]]:
             "contentUrl": content_url,
             "encodingFormat": format_for(rel),
             "sha256": digest,
+            "availability": availability,
         })
         distributions_dcat.append({
             "@id": dist_id,
             "@type": "dcat:Distribution",
             "dct:title": {"@value": rel, "@language": "en"},
             "dcat:downloadURL": {"@id": content_url},
+            "dct:accessRights": {"@value": availability},
             "dct:format": {"@value": format_for(rel)},
             "spdx:checksum": {
                 "@type": "spdx:Checksum",
@@ -161,7 +174,7 @@ def build(root: Path) -> dict[str, dict[str, Any]]:
             {
                 "@id": activity_id,
                 "@type": "prov:Activity",
-                "prov:used": [{"@id": f"{repository}/blob/{source_commit}/{path}"} for path in published_files(manifest)],
+                "prov:used": [{"@id": f"{repository}/blob/{source_commit}/{path}"} for path in published_files(manifest) if source_bound(path)],
                 "prov:generated": {"@id": base_id},
                 "prov:startedAtTime": generated_at,
                 "prov:endedAtTime": generated_at,

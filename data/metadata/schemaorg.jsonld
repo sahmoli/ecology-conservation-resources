@@ -14,6 +14,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/calendars/deadlines-all.ics",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/calendars/deadlines-all.ics",
       "encodingFormat": "text/calendar",
       "name": "calendars/deadlines-all.ics",
@@ -22,6 +23,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/calendars/deadlines-grants.ics",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/calendars/deadlines-grants.ics",
       "encodingFormat": "text/calendar",
       "name": "calendars/deadlines-grants.ics",
@@ -30,6 +32,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/calendars/seminars.ics",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/calendars/seminars.ics",
       "encodingFormat": "text/calendar",
       "name": "calendars/seminars.ics",
@@ -38,7 +41,8 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/canonical_migration_report.json",
       "@type": "DataDownload",
-      "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/canonical_migration_report.json",
+      "availability": "candidate_only",
+      "contentUrl": "unknown",
       "encodingFormat": "application/json",
       "name": "data/canonical_migration_report.json",
       "sha256": "92ad1c2e990134675f20e7b611f6a07a082627305701e0381c208f77fc8d13ab"
@@ -46,7 +50,8 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/canonical_records.json",
       "@type": "DataDownload",
-      "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/canonical_records.json",
+      "availability": "candidate_only",
+      "contentUrl": "unknown",
       "encodingFormat": "application/json",
       "name": "data/canonical_records.json",
       "sha256": "b5624dbd0355e9e725ed78884d4e1ae2cb6c896b4ea528f4dc39e07303ac3a24"
@@ -54,6 +59,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/conferences.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/conferences.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/conferences.csv",
@@ -62,6 +68,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/conferences.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/conferences.json",
       "encodingFormat": "application/json",
       "name": "data/conferences.json",
@@ -70,6 +77,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/glossary/README.md",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/README.md",
       "encodingFormat": "application/octet-stream",
       "name": "data/glossary/README.md",
@@ -78,6 +86,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/glossary/glossary-translate.tsv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/glossary-translate.tsv",
       "encodingFormat": "text/tab-separated-values",
       "name": "data/glossary/glossary-translate.tsv",
@@ -86,6 +95,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/glossary/glossary.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/glossary.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/glossary/glossary.csv",
@@ -94,6 +104,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/glossary/glossary.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/glossary.json",
       "encodingFormat": "application/json",
       "name": "data/glossary/glossary.json",
@@ -102,6 +113,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/glossary/pdf2zh-core.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/pdf2zh-core.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/glossary/pdf2zh-core.csv",
@@ -110,6 +122,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/glossary/termbase.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/termbase.json",
       "encodingFormat": "application/json",
       "name": "data/glossary/termbase.json",
@@ -118,6 +131,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/grants.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/grants.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/grants.csv",
@@ -126,6 +140,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/grants.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/grants.json",
       "encodingFormat": "application/json",
       "name": "data/grants.json",
@@ -134,6 +149,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/journal-cfps.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journal-cfps.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/journal-cfps.csv",
@@ -142,6 +158,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/journals-policy.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journals-policy.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/journals-policy.csv",
@@ -150,6 +167,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/journals-policy.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journals-policy.json",
       "encodingFormat": "application/json",
       "name": "data/journals-policy.json",
@@ -158,6 +176,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/journals.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journals.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/journals.csv",
@@ -166,6 +185,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/journals.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journals.json",
       "encodingFormat": "application/json",
       "name": "data/journals.json",
@@ -174,6 +194,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/seminars.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/seminars.json",
       "encodingFormat": "application/json",
       "name": "data/seminars.json",
@@ -182,6 +203,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/standards/repositories.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/standards/repositories.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/standards/repositories.csv",
@@ -190,6 +212,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/standards/standards.csv",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/standards/standards.csv",
       "encodingFormat": "application/vnd.ms-excel",
       "name": "data/standards/standards.csv",
@@ -198,6 +221,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/standards/standards.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/standards/standards.json",
       "encodingFormat": "application/json",
       "name": "data/standards/standards.json",
@@ -206,6 +230,7 @@
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/standards/standards.schema.json",
       "@type": "DataDownload",
+      "availability": "source_commit",
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/standards/standards.schema.json",
       "encodingFormat": "application/json",
       "name": "data/standards/standards.schema.json",

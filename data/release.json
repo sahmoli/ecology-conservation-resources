@@ -89,9 +89,9 @@
     "data/standards/standards.schema.json": "c492a27ab21bcf46610ec1a151521fa70c17bee1684db587fb4c20f2e8c817d9",
     "data/canonical_records.json": "b5624dbd0355e9e725ed78884d4e1ae2cb6c896b4ea528f4dc39e07303ac3a24",
     "data/canonical_migration_report.json": "92ad1c2e990134675f20e7b611f6a07a082627305701e0381c208f77fc8d13ab",
-    "data/metadata/schemaorg.jsonld": "cbbacb113c99561b951f4563151f388f76d2449749a0b00aad6d6ed3a7ed9654",
-    "data/metadata/dcat.jsonld": "c4f2b59fc18d5ddd05736e63a92e0d12f31288d1973798922b0fdd3ee5aa35b4",
-    "data/metadata/prov.jsonld": "b365554ebd9785160f0d1e21effdb817f381d60f3b1a0a3edb297481b66464d5"
+    "data/metadata/schemaorg.jsonld": "7ced6444a7302de7fce14cd8b7bcfa34e37532db9d4824c23cb813757477864f",
+    "data/metadata/dcat.jsonld": "15afb8fe78b809300aed5045ed916b9f72a74c16af8d2c4bb96e4086dd1144ef",
+    "data/metadata/prov.jsonld": "c6a1bee56b8fd874125a96b1e467474d4369df72c133d9c81ff7eccb8ed00302"
   },
   "checksum_algorithm": "sha256",
   "checksum_scope": "raw delivered bytes; LF data text, CRLF iCalendar",

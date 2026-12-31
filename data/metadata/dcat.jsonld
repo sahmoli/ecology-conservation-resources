@@ -16,6 +16,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/calendars/deadlines-all.ics"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "text/calendar"
       },
@@ -36,6 +39,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/calendars/deadlines-grants.ics"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "text/calendar"
@@ -58,6 +64,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/calendars/seminars.ics"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "text/calendar"
       },
@@ -77,7 +86,10 @@
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/canonical_migration_report.json",
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
-        "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/canonical_migration_report.json"
+        "@id": "unknown"
+      },
+      "dct:accessRights": {
+        "@value": "candidate_only"
       },
       "dct:format": {
         "@value": "application/json"
@@ -98,7 +110,10 @@
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.1/distribution/data/canonical_records.json",
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
-        "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/canonical_records.json"
+        "@id": "unknown"
+      },
+      "dct:accessRights": {
+        "@value": "candidate_only"
       },
       "dct:format": {
         "@value": "application/json"
@@ -121,6 +136,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/conferences.csv"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
       },
@@ -141,6 +159,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/conferences.json"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/json"
@@ -163,6 +184,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/README.md"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/octet-stream"
       },
@@ -183,6 +207,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/glossary-translate.tsv"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "text/tab-separated-values"
@@ -205,6 +232,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/glossary.csv"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
       },
@@ -225,6 +255,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/glossary.json"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/json"
@@ -247,6 +280,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/pdf2zh-core.csv"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
       },
@@ -267,6 +303,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/glossary/termbase.json"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/json"
@@ -289,6 +328,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/grants.csv"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
       },
@@ -309,6 +351,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/grants.json"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/json"
@@ -331,6 +376,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journal-cfps.csv"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
       },
@@ -351,6 +399,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journals-policy.csv"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
@@ -373,6 +424,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journals-policy.json"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/json"
       },
@@ -393,6 +447,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journals.csv"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
@@ -415,6 +472,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/journals.json"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/json"
       },
@@ -435,6 +495,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/seminars.json"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/json"
@@ -457,6 +520,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/standards/repositories.csv"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
       },
@@ -477,6 +543,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/standards/standards.csv"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/vnd.ms-excel"
@@ -499,6 +568,9 @@
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/standards/standards.json"
       },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
       "dct:format": {
         "@value": "application/json"
       },
@@ -519,6 +591,9 @@
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
         "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/6d228e50d9ab694591995561be076f56139bb417/data/standards/standards.schema.json"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
       },
       "dct:format": {
         "@value": "application/json"
