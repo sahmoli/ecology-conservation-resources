@@ -25,6 +25,10 @@ jobs:
         run: python scripts/verify_release.py . --json > release-validation.json
       - name: Validate lossless canonical records and source-ID parity
         run: python scripts/validate_canonical.py . --json --receipt canonical-validation.json
+      - name: Regenerate and validate machine-readable metadata
+        run: |
+          python scripts/build_metadata.py .
+          python scripts/validate_metadata.py . --json --receipt metadata-validation.json
       - name: Run resource gate and retain receipt
         run: python scripts/validate_resources.py . --json --receipt resource-validation.json
       - name: Check citation and README anchors
@@ -47,4 +51,5 @@ jobs:
           path: |
             release-validation.json
             canonical-validation.json
+            metadata-validation.json
             resource-validation.json

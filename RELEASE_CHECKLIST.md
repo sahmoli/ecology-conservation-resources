@@ -30,7 +30,10 @@ Run from the repository root for every candidate release.
 
 ## P3 machine access
 
-- [ ] Schema.org Dataset, DCAT, citation, and provenance metadata validate.
+- [ ] Run `python scripts/build_metadata.py .` to generate deterministic JSON-LD sidecars.
+- [ ] Run `python scripts/validate_metadata.py . --json --receipt metadata-validation.json` and retain the receipt with the candidate release.
+- [ ] Schema.org Dataset, DCAT 3, and PROV metadata bind the release ID, source commit, distribution SHA-256 values, and canonical record count.
+- [ ] Unknown license or provenance facts remain explicit as `unknown` or `unavailable`; metadata generation does not infer permissions.
 - [ ] Sitemap, robots, `llms.txt` and the agent catalog point to the same release.
 - [ ] Machine-readable indexes and API responses expose evidence and uncertainty without leaking sensitive locations.
 

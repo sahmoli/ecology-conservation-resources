@@ -33,6 +33,18 @@ The following observations were recorded separately at 2026-12-31 UTC and must b
 3. A site-repository build must publish the same release manifest and receipt used by downloads and page counts.
 4. Page-level EN/ZH, download, JSON-LD, accessibility, and performance checks must be attached to the site CI. This repository gate cannot prove them.
 
+## P3 machine-readable metadata added in the working-tree candidate
+
+The candidate now contains three deterministic sidecars under `data/metadata/`.
+
+- `schemaorg.jsonld` declares a Schema.org Dataset with the release ID, source commit, canonical record count, and each manifest distribution's SHA-256 digest.
+- `dcat.jsonld` declares a DCAT 3 Dataset and uses SPDX checksum nodes for the same distribution inventory.
+- `prov.jsonld` records the release entity, the canonical migration activity, the software agent, source-commit inputs, and checksum-bearing distribution entities.
+
+`scripts/validate_metadata.py` checks JSON syntax, manifest-bound sidecar digests, release identity, distribution parity, DCAT 3 conformance, and PROV entity/activity links. The sidecars do not assert facts absent from `data/release.json`. The data license is read from `license_data`; an unsupported value remains `unknown`.
+
+The metadata output is committed as part of the candidate release inventory, while the sidecars intentionally exclude `data/metadata/` from their own distribution lists so their checksums do not create a self-referential hash cycle.
+
 ## Evidence and commands
 
 ```text
