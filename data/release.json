@@ -86,7 +86,9 @@
     "data/standards/repositories.csv": "8c2bf6cc353f6fb91703c63c3a9b230297f0ffb0a3fb8ebd080240027aa3b754",
     "data/standards/standards.csv": "71914d4bbf649fb2ec6380b0c4e8d21f7c516077c67bd9605efb713d9944b537",
     "data/standards/standards.json": "c6e03252464234e270524b2e8fd59b6914653305b53d439a6d614375b1a05b7a",
-    "data/standards/standards.schema.json": "c492a27ab21bcf46610ec1a151521fa70c17bee1684db587fb4c20f2e8c817d9"
+    "data/standards/standards.schema.json": "c492a27ab21bcf46610ec1a151521fa70c17bee1684db587fb4c20f2e8c817d9",
+    "data/canonical_records.json": "b5624dbd0355e9e725ed78884d4e1ae2cb6c896b4ea528f4dc39e07303ac3a24",
+    "data/canonical_migration_report.json": "92ad1c2e990134675f20e7b611f6a07a082627305701e0381c208f77fc8d13ab"
   },
   "checksum_algorithm": "sha256",
   "checksum_scope": "raw delivered bytes; LF data text, CRLF iCalendar",
@@ -98,6 +100,8 @@
     "calendars/deadlines-all.ics",
     "calendars/deadlines-grants.ics",
     "calendars/seminars.ics",
+    "data/canonical_migration_report.json",
+    "data/canonical_records.json",
     "data/conferences.csv",
     "data/conferences.json",
     "data/glossary/README.md",
@@ -155,10 +159,12 @@
       "json_csv_parity",
       "glossary_parity",
       "ics_event_counts",
-      "canonical_schema_contract"
+      "canonical_schema_contract",
+      "canonical_records"
     ],
-    "canonical_record_migration": "pending",
-    "external_site_parity": "pending"
+    "canonical_record_migration": "passed",
+    "external_site_parity": "pending",
+    "canonical_records": 400
   },
   "changelog": [
     {
@@ -168,6 +174,10 @@
     {
       "release_id": "working-tree-baseline-2026-12-31",
       "summary": "Added canonical schema and deterministic release validation without changing source records."
+    },
+    {
+      "release_id": "working-tree-canonical-migration-2026-12-31",
+      "summary": "Added lossless canonical_records and migration receipt without rewriting native records."
     }
   ]
 }

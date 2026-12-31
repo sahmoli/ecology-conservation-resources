@@ -140,10 +140,9 @@ def audit(read_bytes):
     for label, actual in ics_counts.items():
         _compare_count(receipt, label, actual, counts.get(label))
     receipt["checks"]["ics_event_counts"] = {"ok": True, **ics_counts}
-    receipt["warnings"].extend([
-        "Existing module records have not yet been materialized into the canonical resource schema.",
-        "External website parity and the observed /resources/ root redirect require the site repository gate."
-    ])
+    if "data/canonical_records.json" not in manifest.get("sha256", {}):
+        receipt["warnings"].append("Existing module records have not yet been materialized into the canonical resource schema.")
+    receipt["warnings"].append("External website parity and the observed /resources/ root redirect require the site repository gate.")
     receipt["manifest_release_id"] = manifest["release_id"]
     receipt["source_commit"] = source_commit
     return receipt

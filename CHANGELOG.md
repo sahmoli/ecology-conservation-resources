@@ -12,6 +12,12 @@
 
 ### Known limits
 - Native module records are not yet fully materialized into canonical records. External website parity and the `/resources/` root redirect remain site-repository gates.
+
+## [2026-12-31] - Canonical migration layer
+
+### Added
+- Added a lossless `data/canonical_records.json` layer for 400 grants, journals, CFPs, standards, conferences, seminar series/talks and glossary senses.
+- Added `data/canonical_migration_report.json`, `scripts/build_canonical_records.py` and `scripts/validate_canonical.py` for deterministic field mapping, reproducible content hashes and source-ID parity. Missing access dates and unsupported rights remain explicit `unknown` values.
 # Changelog
 
 All notable changes to `ecology-conservation-resources` will be documented in this file.

@@ -10,6 +10,8 @@ Run from the repository root for every candidate release.
 - [ ] JSON/CSV IDs, glossary senses, and ICS event counts match the manifest.
 - [ ] No source record is silently overwritten. Any canonical migration has a field-level diff.
 - [ ] Each migrated canonical record has source URL/type, verified or accessed date, rights state, release ID, provenance, and review state.
+- [ ] `python scripts/validate_canonical.py . --json --receipt canonical-validation.json` passes and its source-ID parity is complete.
+- [ ] `data/canonical_migration_report.json` records all native sources and unknown-value decisions without overwriting originals.
 - [ ] Website and downloads expose the same release ID and counts as the manifest.
 - [ ] P0 privacy, security, license, and version-parity issues are zero.
 

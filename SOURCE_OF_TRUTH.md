@@ -7,8 +7,9 @@ This repository is the public, versioned data source for the Ecology & Conservat
 1. **Release identity** comes from `data/release.json`, including `release_id`, `source_commit`, `canonical_schema_version`, `file_list`, and SHA-256 digests.
 2. **Published data bytes** are the files named by `data/release.json` under `sha256`. A file not in the manifest is not part of the release contract.
 3. **Record meaning** comes from the native module record and its official `official_url` / source fields. Missing evidence stays empty or `unknown`; it is never inferred silently.
-4. **Website pages and navigation counts** are generated consumers. They must expose the same release identity and counts and must never become a second hand-maintained source.
-5. **Historical releases** are immutable Git tags and release assets. A current working snapshot is cited by pinned commit plus `source_generation_id`.
+4. **Canonical records** are a lossless derived layer in `data/canonical_records.json`. The native record is preserved under each record's `extensions.raw_record`, and `data/canonical_migration_report.json` documents the field-level mapping and unknown-value policy.
+5. **Website pages and navigation counts** are generated consumers. They must expose the same release identity and counts and must never become a second hand-maintained source.
+6. **Historical releases** are immutable Git tags and release assets. A current working snapshot is cited by pinned commit plus `source_generation_id`.
 
 ## Processing states
 
@@ -28,6 +29,7 @@ This repository is the public, versioned data source for the Ecology & Conservat
 2. Generate normalized outputs and a candidate `data/release.json`.
 3. Run `python scripts/verify_release.py . --json`.
 4. Run `python scripts/validate_resources.py . --json --receipt resource-validation.json`.
-5. Build the website from the same candidate release and run its page/download parity checks.
-6. Review the receipt, diff, changelog, and license/rights states.
-7. Tag and publish only after all P0 gates pass. Keep the preceding tag available for rollback.
+5. Run `python scripts/validate_canonical.py . --json --receipt canonical-validation.json`.
+6. Build the website from the same candidate release and run its page/download parity checks.
+7. Review the receipts, field-level migration report, diff, changelog, and license/rights states.
+8. Tag and publish only after all P0 gates pass. Keep the preceding tag available for rollback.
