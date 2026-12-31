@@ -6,11 +6,11 @@
     },
     "dcat_json_syntax": {
       "ok": true,
-      "sha256": "c4f2b59fc18d5ddd05736e63a92e0d12f31288d1973798922b0fdd3ee5aa35b4"
+      "sha256": "15afb8fe78b809300aed5045ed916b9f72a74c16af8d2c4bb96e4086dd1144ef"
     },
     "prov_json_syntax": {
       "ok": true,
-      "sha256": "b365554ebd9785160f0d1e21effdb817f381d60f3b1a0a3edb297481b66464d5"
+      "sha256": "c6a1bee56b8fd874125a96b1e467474d4369df72c133d9c81ff7eccb8ed00302"
     },
     "prov_metadata": {
       "activities": 1,
@@ -24,7 +24,7 @@
     },
     "schemaorg_json_syntax": {
       "ok": true,
-      "sha256": "cbbacb113c99561b951f4563151f388f76d2449749a0b00aad6d6ed3a7ed9654"
+      "sha256": "7ced6444a7302de7fce14cd8b7bcfa34e37532db9d4824c23cb813757477864f"
     }
   },
   "metadata_files": [
