@@ -90,5 +90,84 @@
   },
   "checksum_algorithm": "sha256",
   "checksum_scope": "raw delivered bytes; LF data text, CRLF iCalendar",
-  "glossary_updated_date": "2026-12-30"
+  "glossary_updated_date": "2026-12-30",
+  "source_commit": "6d228e50d9ab694591995561be076f56139bb417",
+  "release_id": "v2027.1.1",
+  "canonical_schema_version": "eco-resource/v1.0",
+  "file_list": [
+    "calendars/deadlines-all.ics",
+    "calendars/deadlines-grants.ics",
+    "calendars/seminars.ics",
+    "data/conferences.csv",
+    "data/conferences.json",
+    "data/glossary/README.md",
+    "data/glossary/glossary-translate.tsv",
+    "data/glossary/glossary.csv",
+    "data/glossary/glossary.json",
+    "data/glossary/pdf2zh-core.csv",
+    "data/glossary/termbase.json",
+    "data/grants.csv",
+    "data/grants.json",
+    "data/journal-cfps.csv",
+    "data/journals-policy.csv",
+    "data/journals-policy.json",
+    "data/journals.csv",
+    "data/journals.json",
+    "data/seminars.json",
+    "data/standards/repositories.csv",
+    "data/standards/standards.csv",
+    "data/standards/standards.json",
+    "data/standards/standards.schema.json"
+  ],
+  "website_routes": {
+    "root": {
+      "url": "https://juanli.me/resources/",
+      "observed_status": 301,
+      "observed_location": "/resources/funding/",
+      "observed_at_utc": "2026-12-31"
+    },
+    "en": [
+      "/resources/funding/",
+      "/resources/journals/",
+      "/resources/glossary/",
+      "/resources/standards/",
+      "/resources/conferences/",
+      "/resources/seminars/",
+      "/resources/skills/"
+    ],
+    "zh": [
+      "/zh/resources/funding/",
+      "/zh/resources/journals/",
+      "/zh/resources/glossary/",
+      "/zh/resources/standards/",
+      "/zh/resources/conferences/",
+      "/zh/resources/seminars/",
+      "/zh/resources/skills/"
+    ]
+  },
+  "validation_summary": {
+    "status": "baseline_verified",
+    "validator": "scripts/verify_release.py",
+    "checked_at_utc": "2026-12-31T16:45:00Z",
+    "checks": [
+      "sha256",
+      "manifest_safety",
+      "json_csv_parity",
+      "glossary_parity",
+      "ics_event_counts",
+      "canonical_schema_contract"
+    ],
+    "canonical_record_migration": "pending",
+    "external_site_parity": "pending"
+  },
+  "changelog": [
+    {
+      "release_id": "v2027.1.1",
+      "summary": "Clean ecoterm v1.0 glossary release and existing open-resource snapshot."
+    },
+    {
+      "release_id": "working-tree-baseline-2026-12-31",
+      "summary": "Added canonical schema and deterministic release validation without changing source records."
+    }
+  ]
 }

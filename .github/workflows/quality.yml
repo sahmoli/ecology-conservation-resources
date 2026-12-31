@@ -1,0 +1,47 @@
+﻿name: Resource quality gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate release manifest, checksums and cross-format parity
+        run: python scripts/verify_release.py . --json > release-validation.json
+      - name: Run resource gate and retain receipt
+        run: python scripts/validate_resources.py . --json --receipt resource-validation.json
+      - name: Check citation and README anchors
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          for path in ('README.md', 'README.zh-CN.md', 'CITATION.cff', 'data/release.json'):
+              if not Path(path).is_file():
+                  raise SystemExit(f'missing required release file: {path}')
+          text = Path('README.md').read_text(encoding='utf-8')
+          for link in ('data/release.json', 'CITATION.cff', 'scripts/verify_release.py'):
+              if link not in text:
+                  raise SystemExit(f'README.md missing governance link: {link}')
+          PY
+      - name: Upload validation receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resource-validation-receipts
+          path: |
+            release-validation.json
+            resource-validation.json

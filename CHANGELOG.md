@@ -1,3 +1,17 @@
+## [2026-12-31] - Baseline governance and release gate
+
+### Added
+- Added `AUDIT.md`, `SOURCE_OF_TRUTH.md`, `RESOURCE_SCHEMA.md`, `RELEASE_CHECKLIST.md`, `DECISIONS.md`, and `REJECTED.md` with dated baseline evidence and rollback rules.
+- Added `data/resource.schema.json` as the versioned canonical record target.
+- Added `scripts/validate_resources.py` and expanded `scripts/verify_release.py` with manifest safety, JSON/CSV ID parity, glossary parity, ICS counts, and machine-readable receipts.
+- Added `.github/workflows/quality.yml` for dependency-free release integrity checks.
+
+### Changed
+- Added release identity, file inventory, website route observations, validation summary, and changelog fields to `data/release.json` without changing existing source record bytes.
+- Linked release governance documents from both README languages.
+
+### Known limits
+- Native module records are not yet fully materialized into canonical records. External website parity and the `/resources/` root redirect remain site-repository gates.
 # Changelog
 
 All notable changes to `ecology-conservation-resources` will be documented in this file.

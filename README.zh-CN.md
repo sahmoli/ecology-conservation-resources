@@ -120,3 +120,7 @@ npx skills add sahmoli/ecology-conservation-resources
 《动物学研究》按 2022 年 6 月 1 日起投稿的研究论文费表列页数档及彩图附加费。`zero_fee_path` 的 CSV 空值或 JSON `null` 表示常规无强制费用路径待确认。
 
 在仓库根目录运行 `python scripts/verify_release.py .`，或用同一脚本验证含清单的本地 ZIP。SHA-256 对原始字节校验，数据文本使用 LF，日历保留 CRLF。Avian Research 条目附有可核对适用费率的官方入口。
+
+## 发布治理
+
+统一资源记录目标契约见 [`data/resource.schema.json`](data/resource.schema.json)。来源事实、基线证据、发布清单与决策记录见 [`SOURCE_OF_TRUTH.md`](SOURCE_OF_TRUTH.md)、[`AUDIT.md`](AUDIT.md)、[`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md)、[`DECISIONS.md`](DECISIONS.md) 和 [`REJECTED.md`](REJECTED.md)。引用候选版本前请运行 `python scripts/verify_release.py . --json` 与 `python scripts/validate_resources.py . --json`。

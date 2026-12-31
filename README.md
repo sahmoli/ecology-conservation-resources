@@ -120,3 +120,7 @@ The [`submission_decision` field](data/journals-policy.json) lists supported cos
 Zoological Research uses the fee schedule for submissions from 1 June 2022. The decision records the research-article page tiers and colour surcharge. An empty CSV value or JSON `null` in `zero_fee_path` leaves the ordinary route unconfirmed.
 
 Run `python scripts/verify_release.py .` at the repository root, or use the same script on a local ZIP with a manifest. SHA-256 covers raw bytes, with LF for data text and CRLF for calendars. The Avian Research record links to the official pages for checking the applicable fee.
+
+## Release governance
+
+The canonical record target is [`data/resource.schema.json`](data/resource.schema.json). The source-of-truth, baseline evidence, release checklist, and decision log are [`SOURCE_OF_TRUTH.md`](SOURCE_OF_TRUTH.md), [`AUDIT.md`](AUDIT.md), [`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md), [`DECISIONS.md`](DECISIONS.md), and [`REJECTED.md`](REJECTED.md). Run `python scripts/verify_release.py . --json` and `python scripts/validate_resources.py . --json` before citing a candidate release.
