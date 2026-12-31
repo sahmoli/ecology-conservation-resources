@@ -1,0 +1,146 @@
+{
+  "candidate": ".",
+  "checks": {
+    "canonical_schema_contract": {
+      "ok": true,
+      "required_fields": [
+        "id",
+        "official_url",
+        "resource_type",
+        "review_state",
+        "rights",
+        "source_type",
+        "source_url",
+        "title_en"
+      ]
+    },
+    "glossary_parity": {
+      "core_senses": 142,
+      "ok": true
+    },
+    "ics_event_counts": {
+      "deadlines_all_ics_events": 42,
+      "deadlines_grants_ics_events": 19,
+      "ok": true,
+      "seminars_ics_events": 4
+    },
+    "json_csv_parity": {
+      "ok": true
+    },
+    "manifest_safety": {
+      "ok": true,
+      "release_id": "v2027.1.1",
+      "source_commit": "6d228e50d9ab694591995561be076f56139bb417"
+    },
+    "sha256": {
+      "files": 28,
+      "ok": true
+    }
+  },
+  "counts": {
+    "conferences": {
+      "actual": 28,
+      "expected": 28,
+      "ok": true
+    },
+    "deadlines_all_ics_events": {
+      "actual": 42,
+      "expected": 42,
+      "ok": true
+    },
+    "deadlines_grants_ics_events": {
+      "actual": 19,
+      "expected": 19,
+      "ok": true
+    },
+    "glossary_core": {
+      "actual": 142,
+      "expected": 142,
+      "ok": true
+    },
+    "grants": {
+      "actual": 66,
+      "expected": 66,
+      "ok": true
+    },
+    "journal_cfps": {
+      "actual": 15,
+      "expected": 15,
+      "ok": true
+    },
+    "journals": {
+      "actual": 70,
+      "expected": 70,
+      "ok": true
+    },
+    "repositories": {
+      "actual": 6,
+      "expected": 6,
+      "ok": true
+    },
+    "seminars_ics_events": {
+      "actual": 4,
+      "expected": 4,
+      "ok": true
+    },
+    "seminars_series": {
+      "actual": 20,
+      "expected": 20,
+      "ok": true
+    },
+    "seminars_upcoming": {
+      "actual": 4,
+      "expected": 4,
+      "ok": true
+    },
+    "standards": {
+      "actual": 55,
+      "expected": 55,
+      "ok": true
+    }
+  },
+  "gate": "pass",
+  "id_parity": {
+    "conferences": {
+      "extra": [],
+      "left_count": 28,
+      "missing": [],
+      "ok": true,
+      "right_count": 28
+    },
+    "glossary": {
+      "extra": [],
+      "left_count": 142,
+      "missing": [],
+      "ok": true,
+      "right_count": 142
+    },
+    "grants": {
+      "extra": [],
+      "left_count": 66,
+      "missing": [],
+      "ok": true,
+      "right_count": 66
+    },
+    "journals": {
+      "extra": [],
+      "left_count": 70,
+      "missing": [],
+      "ok": true,
+      "right_count": 70
+    },
+    "standards": {
+      "extra": [],
+      "left_count": 55,
+      "missing": [],
+      "ok": true,
+      "right_count": 55
+    }
+  },
+  "manifest_release_id": "v2027.1.1",
+  "source_commit": "6d228e50d9ab694591995561be076f56139bb417",
+  "status": "passed",
+  "warnings": [
+    "External website parity and the observed /resources/ root redirect require the site repository gate."
+  ]
+}
