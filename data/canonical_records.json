@@ -27129,7 +27129,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1000-0933",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "f4fda453eb00d5c8106c60ca106f3720c30663d0806e3a464cc7540ffb25f521",
       "country_or_region": [
@@ -27265,7 +27268,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1367-9430",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "b923471f30da80e09448602f214cfda4d3399444c78c29ed504d83aafaad355d",
       "country_or_region": [
@@ -27401,7 +27407,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1543-592X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "6a1a2ad6c51daca2dd794800023c55195f063b95de4f4807c40d8062b1a58a5f",
       "country_or_region": [
@@ -27526,7 +27535,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2053-7166",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "36df069740a0b42f98fc064b263f3517d09699500b18f8333bd560efb68ee8d4",
       "country_or_region": [
@@ -27645,7 +27657,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0960-3115",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "103b9569242e357421212908b0603dc616dda6aa984ca43e6313b49ce7a612b7",
       "country_or_region": [
@@ -27759,7 +27774,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1005-0094",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "45443715e8bcdd6ce4b13650749f01b73f2545ae013d7fe3370d19c51b9dc9c1",
       "country_or_region": [
@@ -27889,7 +27907,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0006-3207",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "78d3a21d088ece053408f994e8f6be5e5793b627a5c76c9b6bef4dc876921166",
       "country_or_region": [
@@ -28030,7 +28051,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1387-3547",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "0a2237569025c5175dba4225473d6e6a45b6f148db21d2c68ed7c6f7265671d2",
       "country_or_region": [
@@ -28144,7 +28168,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1464-7931",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "4423720b8a655c1ba2a0f87a5f90742d00ada2a414dbf8a51abea79656caefe3",
       "country_or_region": [
@@ -28280,7 +28307,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0888-8892",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "883dfaed580b9b8ff24e7f48b02431b14b194998c351bc8f04063001b57bfdcb",
       "country_or_region": [
@@ -28416,7 +28446,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1755-263X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "30aff29aa24328ab605d15339b8cf580ca47064fe6b6b0f3d7efc4dd9dd5c7d8",
       "country_or_region": [
@@ -28553,7 +28586,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2578-4854",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "fc213ad8f2a641505f099d82136609e276ea4be6098c055f5030bca699394ca4",
       "country_or_region": [
@@ -28690,7 +28726,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0960-9822",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "8f78c1a6efd01d28ce9e9f5cc02fdd160e9eb4cf0e370629ac2a8b151f3e3123",
       "country_or_region": [
@@ -28819,7 +28858,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1366-9516",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "1e003ca01e96bba381a36a814e56fe354d06f2af30f039673c17a6361189e7ac",
       "country_or_region": [
@@ -28956,7 +28998,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1866-3508",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "3cd238267de6dec16a9f4615b300a5eb35afb4e56bd19578d49321ad3d3b2f85",
       "country_or_region": [
@@ -29093,7 +29138,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0906-7590",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "c78caad589f07c0ced8fc361d3bb678a3018c0992684f333fe1b5b03147969ae",
       "country_or_region": [
@@ -29230,7 +29278,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1051-0761",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "7922d662d74b853c7b3cdd5ded06f804f5726f6f2d3491befbd4c908543e67da",
       "country_or_region": [
@@ -29377,7 +29428,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0012-9615",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "c0bd7065ae59a7e41b6c9014142f779585df47aa76736f5d6f78b435f56db7b7",
       "country_or_region": [
@@ -29524,7 +29578,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0012-9658",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "d94e8f49b3efeb08ec290d7b6f8af053ba0267cc150ecbe99484a18ebe8f26ff",
       "country_or_region": [
@@ -29671,7 +29728,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1461-023X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "4cafc044ecf7bf2129bc2978b3e8291683482ad751bebfaf37d967e851cec365",
       "country_or_region": [
@@ -29807,7 +29867,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2150-8925",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "146f6dae3a72f2f62912303da562d864b93c1f244fedbedd4a48f7a0170038aa",
       "country_or_region": [
@@ -29944,7 +30007,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1467-2960",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "1696c0b0d7a03c47867cd80fbea9fbd97720c8cf1873fbecbcfeda397788119f",
       "country_or_region": [
@@ -30080,7 +30146,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1540-9295",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "b7e950d0fa583afdcfa532418586d92d1b72c62983b2f6bce54a812ad67489ac",
       "country_or_region": [
@@ -30227,7 +30296,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0269-8463",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "4bd0be8347dfc60c1f6160621717e9edbd45fbc07bd31d9ba980928143de7c36",
       "country_or_region": [
@@ -30364,7 +30436,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2666-6839",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "4f8317f2d5d3f535bec646d2b28ceac20a3089449e472ca996c1660d883381de",
       "country_or_region": [
@@ -30501,7 +30576,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1354-1013",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "5c90abab4608689560852d8e7efd96ca381870a6b87e8bf3752b1add012c623e",
       "country_or_region": [
@@ -30637,7 +30715,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1466-822X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "b2adf77c9464ccc7dea64bce3794902ed7c9dbc9d829991ac241d79f543776ae",
       "country_or_region": [
@@ -30773,7 +30854,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2351-9894",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "00d8f1f221776496ccf1c9acfb09144d841ef7a7af7f96698844c49c43c17ee3",
       "country_or_region": [
@@ -30910,7 +30994,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0959-3780",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "14c7bc6ae78f206dfe389d2dd19eb70d32b8f7f66464e6a1f60f4c5931592dc3",
       "country_or_region": [
@@ -31060,7 +31147,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1749-4877",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "0437a5226fc8d89efe3e8b1bc70b827ab140ba924c653c4f6a071a7f34ec1c18",
       "country_or_region": [
@@ -31208,7 +31298,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0021-8790",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "daca85601e74c894642ea6447a2009c5a51232067e384d04e83cef8d644a8b43",
       "country_or_region": [
@@ -31344,7 +31437,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0021-8901",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "6270ff768b81fb7eb557f0c300f7a5b37028b8c24beb7ab8c64df992ac611a79",
       "country_or_region": [
@@ -31480,7 +31576,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1365-2699",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "3ed23f2188770d0075fb3756211b1431593ecd719c4b34056fe5842a6760e7f2",
       "country_or_region": [
@@ -31616,7 +31715,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0022-0477",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "94c7d109ca1862a0529ba568acba0c8494da7ffa6567103ca3d226b0d2302823",
       "country_or_region": [
@@ -31752,7 +31854,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1752-9921",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "fbd0aad06b99600bb3e7c7335192009a347230485c4787984daa604ed1967f63",
       "country_or_region": [
@@ -31878,7 +31983,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0022-541X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "5f8fcd02810fc61da38c5264ce77569c5c5ba438cafba18ed51218b36fbaaba9",
       "country_or_region": [
@@ -32014,7 +32122,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0169-2046",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "3407db7e6d621a7a094820d68bb098ade79dc4a7910936073092dc72f202450c",
       "country_or_region": [
@@ -32150,7 +32261,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0921-2973",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "5f2a863ea635ffad3dbc2731397fb04701812a03f556e75b10d50751d8675470",
       "country_or_region": [
@@ -32268,7 +32382,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2041-210X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "7f71c32baf3949c4e71024d517c7f99b0d3de1f885fa2f17c3f227f044afd79a",
       "country_or_region": [
@@ -32405,7 +32522,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0962-1083",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "119f0dc714e6cb3d9ed503688f033666d890554c27a706c780ecac2c9acf7f8a",
       "country_or_region": [
@@ -32541,7 +32661,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2051-3933",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "b3fd5eea1176c50de4a09ede588d833897bf9ff8e06c566a51e269f5197056f4",
       "country_or_region": [
@@ -32667,7 +32790,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2095-5138",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "aa6b955e9bf4779eacc5a8bd01364d45a87eb8fee3454697a1ed06ff8afa5479",
       "country_or_region": [
@@ -32793,7 +32919,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0028-0836",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "223000f67f6fb6cdc97737fcd5e97570c7bf3114d820d8dfeb8884cb0d39d70a",
       "country_or_region": [
@@ -32918,7 +33047,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2731-9997",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "c6fc7fce9ff9c4aa96d1ea25010a9eb0f2f7d2a4cb87a21fc474d6db0b1effee",
       "country_or_region": [
@@ -33032,7 +33164,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1758-678X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "fbfd8a9a6884fcd21dedb780fe1e092456c1d0e10620e175cec705f7fec102fd",
       "country_or_region": [
@@ -33146,7 +33281,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2041-1723",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "b9d9472e17f5880b34d96c3a449c22b743b2712417693b5c96360d3486675e3a",
       "country_or_region": [
@@ -33260,7 +33398,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2397-334X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "7fcf813864e26adbcf7fd40cf1af12cbc83b6c429e7f710ca3b5da2f1dd122d5",
       "country_or_region": [
@@ -33374,7 +33515,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2662-1355",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "5b7fed7c6f97c51f083ab64c4be63615c0bf4aa3078bb087cb5b5b4ae67c2337",
       "country_or_region": [
@@ -33488,7 +33632,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2398-9629",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "9050adcf3647bc983866b6e45ccbe397bb0dfde229cc6f0b9dc136f0dda6cc98",
       "country_or_region": [
@@ -33602,7 +33749,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2731-6084",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "4a3ccbde41f3a7a1a4d289f9dcad08d96fcec4bcc83becec0603488734ce6dfd",
       "country_or_region": [
@@ -33716,7 +33866,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0028-646X",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "fda549492a44f16e82b32653f6abca67fd892cc9e87ce9dc774d67c64d73ed6f",
       "country_or_region": [
@@ -33852,7 +34005,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1600-0706",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "433ae1e1a2f1c056ea7899b08fe5ef56c5156f55b6894ac31e2ae7b5a0b4559e",
       "country_or_region": [
@@ -33999,7 +34155,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2590-3322",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "c49832bf73b703b3424ba6d1d52ef28e4b5c6720bcda5d19c7d0cbef972e5fe8",
       "country_or_region": [
@@ -34129,7 +34288,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1365-3008",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "2e19fc739e3f9186c5ff407b16c5b30711106f6fe7d0c6a158a08172d04ff502",
       "country_or_region": [
@@ -34266,7 +34428,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2804-3871",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "da8262adbcbb20a240135dd30ffdbcb077fc931813eee0d227fab6fe1e091a5b",
       "country_or_region": [
@@ -34403,7 +34568,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2575-8314",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "fc3e7679fa19173f617724ae1ab923a8e47347550051437d64b15f65a14d0ac9",
       "country_or_region": [
@@ -34540,7 +34708,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2468-2659",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "b20e0dcadaca00e804953d9df03bf14e2c941c6a36235d0e4881878d1b22bf22",
       "country_or_region": [
@@ -34683,7 +34854,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0027-8424",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "4bbbd1f8776432b89ab3eafa8a3c0709fecf9af7bd410764dbf156820f5d3a1e",
       "country_or_region": [
@@ -34830,7 +35004,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1471-2954",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "af3a82b8c5a7ef2c1044134c819f47fe54b33c3b77abc281fa6cf88559e5bd40",
       "country_or_region": [
@@ -34955,7 +35132,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0034-4257",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "fbfe2ab452f2cac6ebf0aca9a69032f2438850cfc66c2dfc17eab0c069fa3ae8",
       "country_or_region": [
@@ -35091,7 +35271,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1061-2971",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "fe5d70858ed503da335a431b8b19326d8e1a3a968f33012b69903c46d4771ec1",
       "country_or_region": [
@@ -35227,7 +35410,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0036-8075",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "114a3d44101712dfc2305faaf8824b20ba9e6881850d039044e47ea18e19f957",
       "country_or_region": [
@@ -35351,7 +35537,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2375-2548",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "cafa3e4a9820eb588fafeb1a07ab30a421c2414f55af059ac65d8cb8e7ddc40c",
       "country_or_region": [
@@ -35475,7 +35664,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2095-9273",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "771658eafb08bee8a4d6730a9c71a63027406046589d7389b6fe968b45d2207c",
       "country_or_region": [
@@ -35610,7 +35802,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1674-7305",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "40c941e167bbdb661a9d966f8fbf5b2e9696510c5c5e167e797d96d54b920112",
       "country_or_region": [
@@ -35724,7 +35919,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2052-4463",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "3c912c4dceb8e387b5314a1d68c87e17349250d0356e2a7dce5c1e1f9df60dad",
       "country_or_region": [
@@ -35838,7 +36036,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "1751-7362",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "aceb45eb6c1a2feeb3c5289bb9f85224d4737bdbb279b6f3fe9f5eb42d6e6cba",
       "country_or_region": [
@@ -35979,7 +36180,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "0169-5347",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "e819c8acdcb1850c9a71edf7f26c79fb2b461e371a104460537ce7867ed1f68f",
       "country_or_region": [
@@ -36104,7 +36308,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2328-5540",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "ad3a7d50bfc0afcfbc6d5c61fd75bb4aada9cf52c76276925954bb277aaee3ea",
       "country_or_region": [
@@ -36241,7 +36448,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "2095-8137",
+        "identifier_type": "issn"
+      },
       "confidence": "unknown",
       "content_hash": "e535b12772902be1ef210c3acb802e02e38c6a3a1c121918474f98dccadf0808",
       "country_or_region": [
@@ -36455,8 +36665,8 @@
       "thematic_scope": [
         "Ecological Conservation in Hydropower Development Under New Contexts"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Ecological Conservation in Hydropower Development Under New Contexts",
+      "title_zh": "“新形势下水电开发生态保护的机遇与挑战”专题",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -36536,8 +36746,8 @@
       "thematic_scope": [
         "Ecological Utilization of Bulk Solid Waste"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Ecological Utilization of Bulk Solid Waste",
+      "title_zh": "“大宗固废生态化利用”专题",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -36617,8 +36827,8 @@
       "thematic_scope": [
         "Global Change and Territorial Spatial Security & Resilience"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Global Change and Territorial Spatial Security & Resilience",
+      "title_zh": "“全球变化与国土空间安全韧性”专题",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -36698,8 +36908,8 @@
       "thematic_scope": [
         "Conservation Biology of Non-Charismatic Animal and Plant Species"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Conservation Biology of Non-Charismatic Animal and Plant Species",
+      "title_zh": "“非明星动植物物种保护生物学研究与实践”专辑",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -36779,8 +36989,8 @@
       "thematic_scope": [
         "Ecosystem Restoration Research and Practice in China"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Ecosystem Restoration Research and Practice in China",
+      "title_zh": "中国生态系统恢复研究与实践专刊",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -36860,8 +37070,8 @@
       "thematic_scope": [
         "Human-Wildlife Conflict and Coexistence Governance"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Human-Wildlife Conflict and Coexistence Governance",
+      "title_zh": "人兽冲突与共存治理专题",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -36941,8 +37151,8 @@
       "thematic_scope": [
         "Natural Hybridization and Biodiversity Evolution"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Natural Hybridization and Biodiversity Evolution",
+      "title_zh": "自然杂交与生物多样性演化专题",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -37022,8 +37232,8 @@
       "thematic_scope": [
         "Phylogenetics and Species Inventory of Major Plant Clades in China"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Phylogenetics and Species Inventory of Major Plant Clades in China",
+      "title_zh": "中国植物大类群系统发育与物种编目专辑",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -37103,8 +37313,8 @@
       "thematic_scope": [
         "Advances in Biodiversity Spatial Mapping"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Advances in Biodiversity Spatial Mapping",
+      "title_zh": "生物多样性空间制图（遥感/eDNA/AI）",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -37184,8 +37394,8 @@
       "thematic_scope": [
         "Social & Governance Dimensions of Nature-Based Solutions"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Social & Governance Dimensions of Nature-Based Solutions",
+      "title_zh": "基于自然的解决方案（NbS）社会治理",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -37265,8 +37475,8 @@
       "thematic_scope": [
         "Integrating Biologging & Macroecology Across Scales"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Integrating Biologging & Macroecology Across Scales",
+      "title_zh": "野生动物生物记录与宏生态跨尺度整合",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -37346,8 +37556,8 @@
       "thematic_scope": [
         "Coral Biology Under Climate Stress"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Coral Biology Under Climate Stress",
+      "title_zh": "气候胁迫下的珊瑚生物学",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -37427,8 +37637,8 @@
       "thematic_scope": [
         "Biodiversity & Ecosystem Functioning of Global Peatlands"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Biodiversity & Ecosystem Functioning of Global Peatlands",
+      "title_zh": "全球泥炭地生物多样性与生态功能",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -37508,8 +37718,8 @@
       "thematic_scope": [
         "Species Redistributions Under Global Climate Change"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Species Redistributions Under Global Climate Change",
+      "title_zh": "全球气候变化下的物种分布迁移",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -37589,8 +37799,8 @@
       "thematic_scope": [
         "Biodiversity & Habitats After Disasters (Datasets)"
       ],
-      "title_en": "unknown",
-      "title_zh": "unknown",
+      "title_en": "Biodiversity & Habitats After Disasters (Datasets)",
+      "title_zh": "灾后生物多样性与生境恢复数据集",
       "verified_at": "2027-01-01",
       "version": "v2027.1.2-candidate"
     },
@@ -39594,7 +39804,7 @@
         "unknown"
       ],
       "title_en": "Strategies for ensuring identifiability in hierarchical Bayesian models",
-      "title_zh": "unknown",
+      "title_zh": "EFI × ESA 生态统计与预测方法系列讲座 — Strategies for ensuring identifiability in hierarchical Bayesian models",
       "verified_at": "2026-12-04",
       "version": "v2027.1.2-candidate"
     },
@@ -39678,7 +39888,7 @@
         "unknown"
       ],
       "title_en": "Integrated population models (IPM)",
-      "title_zh": "unknown",
+      "title_zh": "EFI × ESA 生态统计与预测方法系列讲座 — Integrated population models (IPM)",
       "verified_at": "2026-12-04",
       "version": "v2027.1.2-candidate"
     },
@@ -39762,7 +39972,7 @@
         "unknown"
       ],
       "title_en": "Integrated community models",
-      "title_zh": "unknown",
+      "title_zh": "EFI × ESA 生态统计与预测方法系列讲座 — Integrated community models",
       "verified_at": "2026-12-04",
       "version": "v2027.1.2-candidate"
     },
@@ -39846,7 +40056,7 @@
         "unknown"
       ],
       "title_en": "The {ecodist} R package for dissimilarity-based analysis of ecological data",
-      "title_zh": "unknown",
+      "title_zh": "EFI × ESA 生态统计与预测方法系列讲座 — The {ecodist} R package for dissimilarity-based analysis of ecological data",
       "verified_at": "2026-12-04",
       "version": "v2027.1.2-candidate"
     },
@@ -40042,7 +40252,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1371/journal.pbio.3000410",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "5d06b3080b7ca619fa1321fa5183340ec42de9069b108df56b560534eb93a753",
       "country_or_region": [
@@ -40137,7 +40350,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1093/jmammal/gyw078",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "c1289dd887d096f2e861a561de76ebca38fab9f3bef5fec30e211caf1caa8547",
       "country_or_region": [
@@ -40232,7 +40448,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.5281/zenodo.16421732",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "b7f46a1b106fcb17f1c15b7ac2eb6c1d12faecbfb76f365e206739af94fac7ad",
       "country_or_region": [
@@ -40327,7 +40546,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/2041-210X.13593",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "7ed75175703169a5e34d853b66b6c84f1f3939daf2771f6e4acf1dc29e73e929",
       "country_or_region": [
@@ -40422,7 +40644,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1002/rse2.374",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "b47604aba2546370246e3708f0c81c5110f2fc69b0de0b14ff2cdd21f71cbaba",
       "country_or_region": [
@@ -40517,7 +40742,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.5334/dsj-2020-043",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "7b7910c42ed019d81835c7d0839d2b630a7db1d5f3161c1acd3988886fd13d84",
       "country_or_region": [
@@ -40612,7 +40840,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1186/s13750-026-00394-9",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "6bc656022d8662388cdc95eec134e8cd06d5b197cd3a7c82b6c5999e1ba1f21a",
       "country_or_region": [
@@ -40802,7 +41033,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1016/j.biocon.2019.108199",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "dc479f1945e7cfcd3131fd1676cbf244e2aae7df9a88d0e9f7436d0d47c24936",
       "country_or_region": [
@@ -40897,7 +41131,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/cobi.12895",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "f3841b8a28a013cc47e5d6c0836ecd47b67384eafbe4ae8536412cd2d330da94",
       "country_or_region": [
@@ -40992,7 +41229,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1002/leap.1210",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "4cece5313e30af092a3cd664b1c449c787dd93bee6c2a3f86f322d678b514b81",
       "country_or_region": [
@@ -41087,7 +41327,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1371/journal.pone.0029715",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "d297db0febf2fd67bbf60874443af10cf3a2fb9ff6403900419c8d3959968d24",
       "country_or_region": [
@@ -41182,7 +41425,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1126/science.1229931",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "f92d141250e95bac6accb8c94f76f0b745ed2b14307c53d5125e4dbd4c78ac4d",
       "country_or_region": [
@@ -41277,7 +41523,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.5063/F11834T2",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "bd8e69ec7a34680324d3faccb9937bcecfefa7c66fa27822e3b7887708f3c071",
       "country_or_region": [
@@ -41372,7 +41621,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1038/sdata.2016.18",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "ef0a81e5139cd78ea8b92e315d3792b35efd1aa328c0230273ae66aae5b77fe8",
       "country_or_region": [
@@ -41467,7 +41719,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1038/s41597-022-01710-x",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "f119019bd30d443219e068d797e6262ad216b3c141aaa338843634f6ededd4bb",
       "country_or_region": [
@@ -41562,7 +41817,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1002/edn3.70100",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "3e12b38db0928af69117385e5088420a5f0a6b8ba213b90cd3b913cad44aa26a",
       "country_or_region": [
@@ -41847,7 +42105,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/2041-210X.12758",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "3e3e869ad0b9b8c842df2bb1789e4e5883a837f8b69c2f19045e95ba53782b36",
       "country_or_region": [
@@ -42037,7 +42298,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/ecog.02942",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "51d4d987ea55ed541587167ca19eb0c95645e2c2ed124acd554c3c089caa202f",
       "country_or_region": [
@@ -42227,7 +42491,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1038/s41586-022-05318-4",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "868c505d0300be63d22644b0fd163c56c6201fdee720423b4baeaa5a3389f1f0",
       "country_or_region": [
@@ -42322,7 +42589,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1073/pnas.2103238118",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "f955a355f6fbb2b3d55059e545959b74fd9ec9a267b71a40e8f1b5aeffe91545",
       "country_or_region": [
@@ -42512,7 +42782,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1093/clinchem/hvaf043",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "ced8cc0036f70d0c0c9a308388ecf287a4e1184d34dbf49339993d334b1b96ca",
       "country_or_region": [
@@ -42607,7 +42880,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1073/pnas.2107934118",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "da7969011e361775ecad31106b045d8ebe71ccd1f1c7af43afade0db11183b9f",
       "country_or_region": [
@@ -42702,7 +42978,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.18564/jasss.4259",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "4eb39f06400966416e8341f9aa7c9747dc8d8bb5594f415ff64be2fffaa7d22e",
       "country_or_region": [
@@ -42797,7 +43076,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/ecog.04960",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "353cedfd59c37e1dcf113b9a4bc9b9eb3cd3ed973812463c2a68f2a65301ebc9",
       "country_or_region": [
@@ -42892,7 +43174,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/csp2.70097",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "2ade246325fec2ff7792c0a0fc88ad2fa063dbaba0d95850b10271f381be2038",
       "country_or_region": [
@@ -42987,7 +43272,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1016/j.rse.2014.02.015",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "3ce6d6dc698da2f3f13a191f6ce012ef47697646d75954befca5b007279a9852",
       "country_or_region": [
@@ -43082,7 +43370,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1071/BT12225",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "9135e049cef186c0ab8536dac2bb72a66a0552fc9c2e0e77b39faf80d8e637e3",
       "country_or_region": [
@@ -43272,7 +43563,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1177/0023677217724823",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "bd2e0b337a939104668e5a1e0ba2482b92c5b81c945b88b6a557f070779708dd",
       "country_or_region": [
@@ -43462,7 +43756,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/brv.12721",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "2dfb58e3309eb6d2e2fd5efb627d39119080228af067cf33b2792479b42e2744",
       "country_or_region": [
@@ -43557,7 +43854,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1186/s13643-020-01542-z",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "f9caddaca8c63ba4af3795efe58ca2a0307711a91fcaa42aa150aefe3def0cd3",
       "country_or_region": [
@@ -43652,7 +43952,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.7326/M18-0850",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "a4ccdb497d01421164cb0c87e76ffd25e2a53087685b7d34585f2cf9298c006e",
       "country_or_region": [
@@ -43747,7 +44050,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1136/bmj.n71",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "054a0602fff24c98763d52dbd639959a07fbb0b69db67490036620834376fc55",
       "country_or_region": [
@@ -43842,7 +44148,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1126/sciadv.adk3452",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "62598a9ecf97960322f2b6b9698c900795055eae643ae1231037851673b4a54a",
       "country_or_region": [
@@ -43937,7 +44246,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.3233/DS-210053",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "234993bc158390d18a07d0675d7822d685585e7d98343a6e8f0aa66759418ac7",
       "country_or_region": [
@@ -44032,7 +44344,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/ecog.02881",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "36915a7695b77972f1d8e27cf1eca43fc2753ca130388441cc18936023c4a4f8",
       "country_or_region": [
@@ -44127,7 +44442,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1186/s13750-018-0121-7",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "b258d0af66575437f6de0d95e164e7565cf9a6c89f2e054740e3378c418b73bc",
       "country_or_region": [
@@ -44222,7 +44540,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.15468/doc-5jp4-5g10",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "71f47e93d78080a7fd6425864a4350e68f4888bb5f6d99d12e9e9741c413df13",
       "country_or_region": [
@@ -44317,7 +44638,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.24072/pcjournal.687",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "933466daedb825362f73e73c4be26a2de53b1fb3fb3321cc7e310806c4e43725",
       "country_or_region": [
@@ -44507,7 +44831,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1038/s41591-021-01552-x",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "dc887eabb598bf5711f412494e218d611e480dbb7acfc1afa4f90d963f28dc7d",
       "country_or_region": [
@@ -44602,7 +44929,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1038/d41586-020-01751-5",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "1a791abb6e132e15f6668a6388cb4d49c150763fa38450e2284bfcb6adde15eb",
       "country_or_region": [
@@ -44697,7 +45027,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1016/j.ecolmodel.2014.01.018",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "df59b8b8f780eb857df1645647340be4b2f8204209882efbff943ca3f90592dc",
       "country_or_region": [
@@ -44792,7 +45125,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1038/s41597-020-0486-7",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "53694f5133f54ecac22c0bc27f0378bd0b7d0ef436486ecfd8e490f87d3af59e",
       "country_or_region": [
@@ -44887,7 +45223,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/j.1654-1103.2010.01245.x",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "e19efd0d848e0576efc51d3fecdc325d7314b3f5a97b1b27d3b639816d964762",
       "country_or_region": [
@@ -44982,7 +45321,10 @@
     },
     {
       "accessed_at": "unknown",
-      "citation": "unknown",
+      "citation": {
+        "identifier": "10.1111/2041-210X.12828",
+        "identifier_type": "doi"
+      },
       "confidence": "unknown",
       "content_hash": "02f2f50fe24fbc312f7b008ee60e05cce6bf311af353f2bd7dc13345a56f4ca5",
       "country_or_region": [

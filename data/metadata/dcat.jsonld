@@ -103,7 +103,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "901ac3c8c52151e45f3293100ea9021c230fcaadee0f44920c10d11ee706105e"
+        "spdx:checksumValue": "dc8504b163a38d8be9b09dff3b4906f61cd2ee5f42618dcdcb050d43cabd9e72"
       }
     },
     {
@@ -127,7 +127,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "c67a9ca0ed3a2b91132de1fd5acb282134f45acbf41c4795b27d3297431eaa30"
+        "spdx:checksumValue": "0405287a853f60dea778560bfd0b8d1e8afe244149cca5cdbfda74597740a56a"
       }
     },
     {
@@ -179,6 +179,78 @@
       }
     },
     {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2-candidate/distribution/data/exports/citation-export.json",
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/d0c703e1953636c9ea5ed1713d33e246705e908e/data/exports/citation-export.json"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
+      "dct:format": {
+        "@value": "application/json"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "data/exports/citation-export.json"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "830e62683487419466bdf1f84fa9c57740c43e9e2735814fd50402554c289572"
+      }
+    },
+    {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2-candidate/distribution/data/exports/citations.bib",
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/d0c703e1953636c9ea5ed1713d33e246705e908e/data/exports/citations.bib"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
+      "dct:format": {
+        "@value": "application/octet-stream"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "data/exports/citations.bib"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "bd7323a52e0dad77f3d2dd302e87754bac86d3ef83839231a805f759a1f8a79a"
+      }
+    },
+    {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2-candidate/distribution/data/exports/citations.ris",
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/d0c703e1953636c9ea5ed1713d33e246705e908e/data/exports/citations.ris"
+      },
+      "dct:accessRights": {
+        "@value": "source_commit"
+      },
+      "dct:format": {
+        "@value": "application/x-Research-Info-Systems"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "data/exports/citations.ris"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "c7be7e376745ca544e282b1d9169590d35449c1aa0f526e80dbcbd552125e74e"
+      }
+    },
+    {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2-candidate/distribution/data/glossary/README.md",
       "@type": "dcat:Distribution",
       "dcat:downloadURL": {
@@ -199,7 +271,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "553c56dc9538d31ee72be7f078e196afe6aae91ba04f0928d49409a1b07ebc66"
+        "spdx:checksumValue": "00f514098859f53b9905e74ab4c23a8103aa8a4e36ab0271dac96d22d5b45d9a"
       }
     },
     {
@@ -223,7 +295,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "1ba20b8c47530a4e04798ccef250134f2670467b3df8ac3e7645aa0398589c37"
+        "spdx:checksumValue": "16a11c80b7ed86d4e7e6444149de4034e56648196ca50c28bdf151706c8585d2"
       }
     },
     {
@@ -271,7 +343,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "cb92905d0501d8db4d946192931acb4b1a257503b3f1a7c287a781d49e2e4104"
+        "spdx:checksumValue": "e421fa84d723725c24e0b691ccc30b2dc5367a1b905b32a8c28a53ac7bd5b186"
       }
     },
     {

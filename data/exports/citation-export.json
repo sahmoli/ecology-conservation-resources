@@ -1,0 +1,2341 @@
+{
+  "included": [
+    {
+      "id": "journal:acta-ecologica-sinica",
+      "identifier": "1000-0933",
+      "identifier_type": "issn",
+      "key": "journal-acta-ecologica-sinica"
+    },
+    {
+      "id": "journal:animal-conservation",
+      "identifier": "1367-9430",
+      "identifier_type": "issn",
+      "key": "journal-animal-conservation"
+    },
+    {
+      "id": "journal:annual-review-of-ecology-evolution-and-systematics",
+      "identifier": "1543-592X",
+      "identifier_type": "issn",
+      "key": "journal-annual-review-of-ecology-evolution-and-systematics"
+    },
+    {
+      "id": "journal:avian-research",
+      "identifier": "2053-7166",
+      "identifier_type": "issn",
+      "key": "journal-avian-research"
+    },
+    {
+      "id": "journal:biodiversity-and-conservation",
+      "identifier": "0960-3115",
+      "identifier_type": "issn",
+      "key": "journal-biodiversity-and-conservation"
+    },
+    {
+      "id": "journal:biodiversity-science",
+      "identifier": "1005-0094",
+      "identifier_type": "issn",
+      "key": "journal-biodiversity-science"
+    },
+    {
+      "id": "journal:biological-conservation",
+      "identifier": "0006-3207",
+      "identifier_type": "issn",
+      "key": "journal-biological-conservation"
+    },
+    {
+      "id": "journal:biological-invasions",
+      "identifier": "1387-3547",
+      "identifier_type": "issn",
+      "key": "journal-biological-invasions"
+    },
+    {
+      "id": "journal:biological-reviews",
+      "identifier": "1464-7931",
+      "identifier_type": "issn",
+      "key": "journal-biological-reviews"
+    },
+    {
+      "id": "journal:conservation-biology",
+      "identifier": "0888-8892",
+      "identifier_type": "issn",
+      "key": "journal-conservation-biology"
+    },
+    {
+      "id": "journal:conservation-letters",
+      "identifier": "1755-263X",
+      "identifier_type": "issn",
+      "key": "journal-conservation-letters"
+    },
+    {
+      "id": "journal:conservation-science-and-practice",
+      "identifier": "2578-4854",
+      "identifier_type": "issn",
+      "key": "journal-conservation-science-and-practice"
+    },
+    {
+      "id": "journal:current-biology",
+      "identifier": "0960-9822",
+      "identifier_type": "issn",
+      "key": "journal-current-biology"
+    },
+    {
+      "id": "journal:diversity-and-distributions",
+      "identifier": "1366-9516",
+      "identifier_type": "issn",
+      "key": "journal-diversity-and-distributions"
+    },
+    {
+      "id": "journal:earth-system-science-data",
+      "identifier": "1866-3508",
+      "identifier_type": "issn",
+      "key": "journal-earth-system-science-data"
+    },
+    {
+      "id": "journal:ecography",
+      "identifier": "0906-7590",
+      "identifier_type": "issn",
+      "key": "journal-ecography"
+    },
+    {
+      "id": "journal:ecological-applications",
+      "identifier": "1051-0761",
+      "identifier_type": "issn",
+      "key": "journal-ecological-applications"
+    },
+    {
+      "id": "journal:ecological-monographs",
+      "identifier": "0012-9615",
+      "identifier_type": "issn",
+      "key": "journal-ecological-monographs"
+    },
+    {
+      "id": "journal:ecology",
+      "identifier": "0012-9658",
+      "identifier_type": "issn",
+      "key": "journal-ecology"
+    },
+    {
+      "id": "journal:ecology-letters",
+      "identifier": "1461-023X",
+      "identifier_type": "issn",
+      "key": "journal-ecology-letters"
+    },
+    {
+      "id": "journal:ecosphere",
+      "identifier": "2150-8925",
+      "identifier_type": "issn",
+      "key": "journal-ecosphere"
+    },
+    {
+      "id": "journal:fish-and-fisheries",
+      "identifier": "1467-2960",
+      "identifier_type": "issn",
+      "key": "journal-fish-and-fisheries"
+    },
+    {
+      "id": "journal:frontiers-in-ecology-and-the-environment",
+      "identifier": "1540-9295",
+      "identifier_type": "issn",
+      "key": "journal-frontiers-in-ecology-and-the-environment"
+    },
+    {
+      "id": "journal:functional-ecology",
+      "identifier": "0269-8463",
+      "identifier_type": "issn",
+      "key": "journal-functional-ecology"
+    },
+    {
+      "id": "journal:geography-and-sustainability",
+      "identifier": "2666-6839",
+      "identifier_type": "issn",
+      "key": "journal-geography-and-sustainability"
+    },
+    {
+      "id": "journal:global-change-biology",
+      "identifier": "1354-1013",
+      "identifier_type": "issn",
+      "key": "journal-global-change-biology"
+    },
+    {
+      "id": "journal:global-ecology-and-biogeography",
+      "identifier": "1466-822X",
+      "identifier_type": "issn",
+      "key": "journal-global-ecology-and-biogeography"
+    },
+    {
+      "id": "journal:global-ecology-and-conservation",
+      "identifier": "2351-9894",
+      "identifier_type": "issn",
+      "key": "journal-global-ecology-and-conservation"
+    },
+    {
+      "id": "journal:global-environmental-change",
+      "identifier": "0959-3780",
+      "identifier_type": "issn",
+      "key": "journal-global-environmental-change"
+    },
+    {
+      "id": "journal:integrative-zoology",
+      "identifier": "1749-4877",
+      "identifier_type": "issn",
+      "key": "journal-integrative-zoology"
+    },
+    {
+      "id": "journal:journal-of-animal-ecology",
+      "identifier": "0021-8790",
+      "identifier_type": "issn",
+      "key": "journal-journal-of-animal-ecology"
+    },
+    {
+      "id": "journal:journal-of-applied-ecology",
+      "identifier": "0021-8901",
+      "identifier_type": "issn",
+      "key": "journal-journal-of-applied-ecology"
+    },
+    {
+      "id": "journal:journal-of-biogeography",
+      "identifier": "1365-2699",
+      "identifier_type": "issn",
+      "key": "journal-journal-of-biogeography"
+    },
+    {
+      "id": "journal:journal-of-ecology",
+      "identifier": "0022-0477",
+      "identifier_type": "issn",
+      "key": "journal-journal-of-ecology"
+    },
+    {
+      "id": "journal:journal-of-plant-ecology",
+      "identifier": "1752-9921",
+      "identifier_type": "issn",
+      "key": "journal-journal-of-plant-ecology"
+    },
+    {
+      "id": "journal:journal-of-wildlife-management",
+      "identifier": "0022-541X",
+      "identifier_type": "issn",
+      "key": "journal-journal-of-wildlife-management"
+    },
+    {
+      "id": "journal:landscape-and-urban-planning",
+      "identifier": "0169-2046",
+      "identifier_type": "issn",
+      "key": "journal-landscape-and-urban-planning"
+    },
+    {
+      "id": "journal:landscape-ecology",
+      "identifier": "0921-2973",
+      "identifier_type": "issn",
+      "key": "journal-landscape-ecology"
+    },
+    {
+      "id": "journal:methods-in-ecology-and-evolution",
+      "identifier": "2041-210X",
+      "identifier_type": "issn",
+      "key": "journal-methods-in-ecology-and-evolution"
+    },
+    {
+      "id": "journal:molecular-ecology",
+      "identifier": "0962-1083",
+      "identifier_type": "issn",
+      "key": "journal-molecular-ecology"
+    },
+    {
+      "id": "journal:movement-ecology",
+      "identifier": "2051-3933",
+      "identifier_type": "issn",
+      "key": "journal-movement-ecology"
+    },
+    {
+      "id": "journal:national-science-review",
+      "identifier": "2095-5138",
+      "identifier_type": "issn",
+      "key": "journal-national-science-review"
+    },
+    {
+      "id": "journal:nature",
+      "identifier": "0028-0836",
+      "identifier_type": "issn",
+      "key": "journal-nature"
+    },
+    {
+      "id": "journal:nature-cities",
+      "identifier": "2731-9997",
+      "identifier_type": "issn",
+      "key": "journal-nature-cities"
+    },
+    {
+      "id": "journal:nature-climate-change",
+      "identifier": "1758-678X",
+      "identifier_type": "issn",
+      "key": "journal-nature-climate-change"
+    },
+    {
+      "id": "journal:nature-communications",
+      "identifier": "2041-1723",
+      "identifier_type": "issn",
+      "key": "journal-nature-communications"
+    },
+    {
+      "id": "journal:nature-ecology-and-evolution",
+      "identifier": "2397-334X",
+      "identifier_type": "issn",
+      "key": "journal-nature-ecology-and-evolution"
+    },
+    {
+      "id": "journal:nature-food",
+      "identifier": "2662-1355",
+      "identifier_type": "issn",
+      "key": "journal-nature-food"
+    },
+    {
+      "id": "journal:nature-sustainability",
+      "identifier": "2398-9629",
+      "identifier_type": "issn",
+      "key": "journal-nature-sustainability"
+    },
+    {
+      "id": "journal:nature-water",
+      "identifier": "2731-6084",
+      "identifier_type": "issn",
+      "key": "journal-nature-water"
+    },
+    {
+      "id": "journal:new-phytologist",
+      "identifier": "0028-646X",
+      "identifier_type": "issn",
+      "key": "journal-new-phytologist"
+    },
+    {
+      "id": "journal:oikos",
+      "identifier": "1600-0706",
+      "identifier_type": "issn",
+      "key": "journal-oikos"
+    },
+    {
+      "id": "journal:one-earth",
+      "identifier": "2590-3322",
+      "identifier_type": "issn",
+      "key": "journal-one-earth"
+    },
+    {
+      "id": "journal:oryx",
+      "identifier": "1365-3008",
+      "identifier_type": "issn",
+      "key": "journal-oryx"
+    },
+    {
+      "id": "journal:peer-community-journal",
+      "identifier": "2804-3871",
+      "identifier_type": "issn",
+      "key": "journal-peer-community-journal"
+    },
+    {
+      "id": "journal:people-and-nature",
+      "identifier": "2575-8314",
+      "identifier_type": "issn",
+      "key": "journal-people-and-nature"
+    },
+    {
+      "id": "journal:plant-diversity",
+      "identifier": "2468-2659",
+      "identifier_type": "issn",
+      "key": "journal-plant-diversity"
+    },
+    {
+      "id": "journal:pnas",
+      "identifier": "0027-8424",
+      "identifier_type": "issn",
+      "key": "journal-pnas"
+    },
+    {
+      "id": "journal:proceedings-of-the-royal-society-b",
+      "identifier": "1471-2954",
+      "identifier_type": "issn",
+      "key": "journal-proceedings-of-the-royal-society-b"
+    },
+    {
+      "id": "journal:remote-sensing-of-environment",
+      "identifier": "0034-4257",
+      "identifier_type": "issn",
+      "key": "journal-remote-sensing-of-environment"
+    },
+    {
+      "id": "journal:restoration-ecology",
+      "identifier": "1061-2971",
+      "identifier_type": "issn",
+      "key": "journal-restoration-ecology"
+    },
+    {
+      "id": "journal:science",
+      "identifier": "0036-8075",
+      "identifier_type": "issn",
+      "key": "journal-science"
+    },
+    {
+      "id": "journal:science-advances",
+      "identifier": "2375-2548",
+      "identifier_type": "issn",
+      "key": "journal-science-advances"
+    },
+    {
+      "id": "journal:science-bulletin",
+      "identifier": "2095-9273",
+      "identifier_type": "issn",
+      "key": "journal-science-bulletin"
+    },
+    {
+      "id": "journal:science-china-life-sciences",
+      "identifier": "1674-7305",
+      "identifier_type": "issn",
+      "key": "journal-science-china-life-sciences"
+    },
+    {
+      "id": "journal:scientific-data",
+      "identifier": "2052-4463",
+      "identifier_type": "issn",
+      "key": "journal-scientific-data"
+    },
+    {
+      "id": "journal:the-isme-journal",
+      "identifier": "1751-7362",
+      "identifier_type": "issn",
+      "key": "journal-the-isme-journal"
+    },
+    {
+      "id": "journal:trends-in-ecology-and-evolution",
+      "identifier": "0169-5347",
+      "identifier_type": "issn",
+      "key": "journal-trends-in-ecology-and-evolution"
+    },
+    {
+      "id": "journal:wildlife-society-bulletin",
+      "identifier": "2328-5540",
+      "identifier_type": "issn",
+      "key": "journal-wildlife-society-bulletin"
+    },
+    {
+      "id": "journal:zoological-research",
+      "identifier": "2095-8137",
+      "identifier_type": "issn",
+      "key": "journal-zoological-research"
+    },
+    {
+      "id": "standard:arrive2",
+      "identifier": "10.1371/journal.pbio.3000410",
+      "identifier_type": "doi",
+      "key": "standard-arrive2"
+    },
+    {
+      "id": "standard:asm-mammals-2016",
+      "identifier": "10.1093/jmammal/gyw078",
+      "identifier_type": "doi",
+      "key": "standard-asm-mammals-2016"
+    },
+    {
+      "id": "standard:bes-repro-2e",
+      "identifier": "10.5281/zenodo.16421732",
+      "identifier_type": "doi",
+      "key": "standard-bes-repro-2e"
+    },
+    {
+      "id": "standard:biologging-movebank",
+      "identifier": "10.1111/2041-210X.13593",
+      "identifier_type": "doi",
+      "key": "standard-biologging-movebank"
+    },
+    {
+      "id": "standard:camtrap-dp",
+      "identifier": "10.1002/rse2.374",
+      "identifier_type": "doi",
+      "key": "standard-camtrap-dp"
+    },
+    {
+      "id": "standard:care",
+      "identifier": "10.5334/dsj-2020-043",
+      "identifier_type": "doi",
+      "key": "standard-care"
+    },
+    {
+      "id": "standard:ceecat",
+      "identifier": "10.1186/s13750-026-00394-9",
+      "identifier_type": "doi",
+      "key": "standard-ceecat"
+    },
+    {
+      "id": "standard:conservation-evidence",
+      "identifier": "10.1016/j.biocon.2019.108199",
+      "identifier_type": "doi",
+      "key": "standard-conservation-evidence"
+    },
+    {
+      "id": "standard:cooke2017-telemetry",
+      "identifier": "10.1111/cobi.12895",
+      "identifier_type": "doi",
+      "key": "standard-cooke2017-telemetry"
+    },
+    {
+      "id": "standard:credit",
+      "identifier": "10.1002/leap.1210",
+      "identifier_type": "doi",
+      "key": "standard-credit"
+    },
+    {
+      "id": "standard:dwc",
+      "identifier": "10.1371/journal.pone.0029715",
+      "identifier_type": "doi",
+      "key": "standard-dwc"
+    },
+    {
+      "id": "standard:ebvs",
+      "identifier": "10.1126/science.1229931",
+      "identifier_type": "doi",
+      "key": "standard-ebvs"
+    },
+    {
+      "id": "standard:ets-eml",
+      "identifier": "10.5063/F11834T2",
+      "identifier_type": "doi",
+      "key": "standard-ets-eml"
+    },
+    {
+      "id": "standard:fair-data",
+      "identifier": "10.1038/sdata.2016.18",
+      "identifier_type": "doi",
+      "key": "standard-fair-data"
+    },
+    {
+      "id": "standard:fair4rs",
+      "identifier": "10.1038/s41597-022-01710-x",
+      "identifier_type": "doi",
+      "key": "standard-fair4rs"
+    },
+    {
+      "id": "standard:faire-edna",
+      "identifier": "10.1002/edn3.70100",
+      "identifier_type": "doi",
+      "key": "standard-faire-edna"
+    },
+    {
+      "id": "standard:gerstner2017",
+      "identifier": "10.1111/2041-210X.12758",
+      "identifier_type": "doi",
+      "key": "standard-gerstner2017"
+    },
+    {
+      "id": "standard:humboldt",
+      "identifier": "10.1111/ecog.02942",
+      "identifier_type": "doi",
+      "key": "standard-humboldt"
+    },
+    {
+      "id": "standard:iucn-get",
+      "identifier": "10.1038/s41586-022-05318-4",
+      "identifier_type": "doi",
+      "key": "standard-iucn-get"
+    },
+    {
+      "id": "standard:mdar",
+      "identifier": "10.1073/pnas.2103238118",
+      "identifier_type": "doi",
+      "key": "standard-mdar"
+    },
+    {
+      "id": "standard:miqe2",
+      "identifier": "10.1093/clinchem/hvaf043",
+      "identifier_type": "doi",
+      "key": "standard-miqe2"
+    },
+    {
+      "id": "standard:mixs-geome",
+      "identifier": "10.1073/pnas.2107934118",
+      "identifier_type": "doi",
+      "key": "standard-mixs-geome"
+    },
+    {
+      "id": "standard:odd",
+      "identifier": "10.18564/jasss.4259",
+      "identifier_type": "doi",
+      "key": "standard-odd"
+    },
+    {
+      "id": "standard:odmap",
+      "identifier": "10.1111/ecog.04960",
+      "identifier_type": "doi",
+      "key": "standard-odmap"
+    },
+    {
+      "id": "standard:odpscp",
+      "identifier": "10.1111/csp2.70097",
+      "identifier_type": "doi",
+      "key": "standard-odpscp"
+    },
+    {
+      "id": "standard:olofsson2014",
+      "identifier": "10.1016/j.rse.2014.02.015",
+      "identifier_type": "doi",
+      "key": "standard-olofsson2014"
+    },
+    {
+      "id": "standard:plant-traits-2013",
+      "identifier": "10.1071/BT12225",
+      "identifier_type": "doi",
+      "key": "standard-plant-traits-2013"
+    },
+    {
+      "id": "standard:prepare2018",
+      "identifier": "10.1177/0023677217724823",
+      "identifier_type": "doi",
+      "key": "standard-prepare2018"
+    },
+    {
+      "id": "standard:prisma-ecoevo",
+      "identifier": "10.1111/brv.12721",
+      "identifier_type": "doi",
+      "key": "standard-prisma-ecoevo"
+    },
+    {
+      "id": "standard:prisma-s",
+      "identifier": "10.1186/s13643-020-01542-z",
+      "identifier_type": "doi",
+      "key": "standard-prisma-s"
+    },
+    {
+      "id": "standard:prisma-scr",
+      "identifier": "10.7326/M18-0850",
+      "identifier_type": "doi",
+      "key": "standard-prisma-scr"
+    },
+    {
+      "id": "standard:prisma2020",
+      "identifier": "10.1136/bmj.n71",
+      "identifier_type": "doi",
+      "key": "standard-prisma2020"
+    },
+    {
+      "id": "standard:reforms",
+      "identifier": "10.1126/sciadv.adk3452",
+      "identifier_type": "doi",
+      "key": "standard-reforms"
+    },
+    {
+      "id": "standard:ro-crate",
+      "identifier": "10.3233/DS-210053",
+      "identifier_type": "doi",
+      "key": "standard-ro-crate"
+    },
+    {
+      "id": "standard:roberts2017",
+      "identifier": "10.1111/ecog.02881",
+      "identifier_type": "doi",
+      "key": "standard-roberts2017"
+    },
+    {
+      "id": "standard:roses",
+      "identifier": "10.1186/s13750-018-0121-7",
+      "identifier_type": "doi",
+      "key": "standard-roses"
+    },
+    {
+      "id": "standard:sensitive-tulloch-chapman",
+      "identifier": "10.15468/doc-5jp4-5g10",
+      "identifier_type": "doi",
+      "key": "standard-sensitive-tulloch-chapman"
+    },
+    {
+      "id": "standard:sortee-qc",
+      "identifier": "10.24072/pcjournal.687",
+      "identifier_type": "doi",
+      "key": "standard-sortee-qc"
+    },
+    {
+      "id": "standard:storms",
+      "identifier": "10.1038/s41591-021-01552-x",
+      "identifier_type": "doi",
+      "key": "standard-storms"
+    },
+    {
+      "id": "standard:strange",
+      "identifier": "10.1038/d41586-020-01751-5",
+      "identifier_type": "doi",
+      "key": "standard-strange"
+    },
+    {
+      "id": "standard:trace",
+      "identifier": "10.1016/j.ecolmodel.2014.01.018",
+      "identifier_type": "doi",
+      "key": "standard-trace"
+    },
+    {
+      "id": "standard:trust-repos",
+      "identifier": "10.1038/s41597-020-0486-7",
+      "identifier_type": "doi",
+      "key": "standard-trust-repos"
+    },
+    {
+      "id": "standard:veg-x",
+      "identifier": "10.1111/j.1654-1103.2010.01245.x",
+      "identifier_type": "doi",
+      "key": "standard-veg-x"
+    },
+    {
+      "id": "standard:young2018",
+      "identifier": "10.1111/2041-210X.12828",
+      "identifier_type": "doi",
+      "key": "standard-young2018"
+    }
+  ],
+  "included_count": 114,
+  "omitted": [
+    {
+      "citation": "unknown",
+      "id": "conference:conf-atbc-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-bes-annual",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-cern-ecosystem-science",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-biodiversity-symposium",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-botany-annual",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-conservation-biology",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-forestry-congress",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-marine-ecology",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-ornithology-kingfisher",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-theoretical-ecology",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-wetland-forum",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-china-wildlife-mammalogy",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-czs-annual",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-esa-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-esc-china-annual",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-eseb-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-esj74-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-iale-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-iale-china-landscape",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-ibs-2028-beijing",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-iccb-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-imc14-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-national-park-annual",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-scb-asia-eccb-cycle",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-sccs-cambridge-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-ser-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-sure-china-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-tws-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:bam.accessible_area",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:bam.occupied_area",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.disjunct_distribution",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.evolutionary_distinctiveness",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.island_biogeography",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.phylogenetic_diversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.range_contraction",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.range_expansion",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.range_shift",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.range_size",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:biogeography.species_distribution",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.alpha_diversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.assembly",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.beta_diversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.competitive_exclusion",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.dark_diversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.ecological_filtering",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.enemy_release",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.facilitation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.fitness_difference",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.flagship_species",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.food_web",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.functional_dispersion",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.functional_diversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.functional_evenness",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.functional_richness",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.functional_trait",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.gamma_diversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.interspecific_competition",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.keystone_species",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.modern_coexistence",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.mutualism",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.phylogenetic_signal",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.pollination_network",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.species_evenness",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.species_richness",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.species_turnover",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.trait_space",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.trophic_cascade",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.umbrella_species",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.assisted_migration",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.biodiversity_credit",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.conservation_biology",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.conservation_translocation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.culturomics",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.defaunation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.ecological_redline",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.effective_population_size",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.ex_situ_conservation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.genetic_rescue",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.human_wildlife_coexistence",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.in_situ_conservation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.indicator_species",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.marginalization",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.minimum_viable_population",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.novel_ecosystem",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.population_viability_analysis",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.protected_area",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.restoration_ecology",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.rewilding",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.shifting_baseline",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.strict_nature_reserve",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:conservation.surrogate_species",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.citizen_science",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.ecosystem_disservices",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.environmental_justice",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.human_wildlife_conflict",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.human_wildlife_interaction",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.local_ecological_knowledge",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.social_ecological_system",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.traditional_ecological_knowledge",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:culturomics.wildlife_trade",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:demography.population",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:detection.false_absence",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.alternative_stable_state",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.biological_invasion",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.carbon_sequestration",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.carbon_stock",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.disturbance_regime",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.ecological_restoration",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.ecological_stoichiometry",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.ecosystem_ecology",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.ecosystem_multifunctionality",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.ecosystem_respiration",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.gross_primary_production",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.invasive_alien_species",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.net_primary_production",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.nutrient_cycling",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.primary_production",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.regime_shift",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.resilience",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.resistance",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:ecosystem.tipping_point",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:evolution.drift",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:landscape.fragmentation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:methods.occupancy_modeling",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:metric.hypervolume",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:metric.niche_overlap",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:model.sdm_correlative",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:model.sdm_mechanistic",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.biotic_filtering",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.conservatism",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.ecological",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.eltonian",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.fundamental",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.grinnellian",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.hutchinson_duality",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.impact",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.limiting_similarity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.niche_breadth",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.niche_divergence",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.niche_equivalency_test",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.niche_similarity_test",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.realized",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.requirement",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.shift",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.truncation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.unfilling",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:niche.zngi",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.area_based_conservation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.biodiversity_target",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.ecosystem_integrity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.ecosystem_services",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.environmental_impact_assessment",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kunming_montreal_global_biodiversity_framework",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.nature_contribution_to_people",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.nature_positive",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.strategic_environmental_assessment",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.allee_effect",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.carrying_capacity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.extinction_debt",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.intrinsic_growth_rate",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.life_history",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.metapopulation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.pseudosink",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.rescue_effect",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.source_sink",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:range.geographic",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:scale.grain_extent",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.circuit_theory",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.core_habitat",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.edge_effect",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.fragmentation_threshold",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.functional_connectivity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.habitat_corridor",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.land_cover_classification",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.landscape_connectivity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.landscape_ecology",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.least_cost_path",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.normalized_difference_vegetation_index",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.remote_sensing",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.resistance_surface",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.species_area_relationship",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.stepping_stone",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:spatial.structural_connectivity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.causal_inference",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.conditional_autoregressive_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.counterfactual",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.credible_interval",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.detection_probability",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.directed_acyclic_graph",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.generalized_additive_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.generalized_dissimilarity_modelling",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.generalized_linear_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.hierarchical_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.hurdle_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.imperfect_detection",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.latent_variable",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.likelihood",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.moran_s_i",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.occupancy_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.posterior_predictive_check",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.prior_distribution",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.random_effect",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.species_distribution_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.structural_equation_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.temporal_autocorrelation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:statistics.zero_inflated_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:stats.autocorrelation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:stats.confounding",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:stats.hierarchical_model",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:stats.power",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:stats.pseudoreplication",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:variable.bionomic",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:variable.scenopoetic",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:apn-crrp-capable",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:bci-student-scholarship-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:belmont-forum-cra",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:bes-research-grants",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:bes-training-travel",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:cast-phd-talent-program",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:cast-yess-talent-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:cepf-climate-biodiversity-2026",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:china-most-nkrdp-youth",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:china-postdoc-fund-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:clp-future-conservationist",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:eap-british-library",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:explorers-club-grants",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:hkbws-asia-conservation-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:huatai-one-yangtze-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:idea-wild-equipment",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:intl-major-collab-routes",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:intl-taxon-society-grants",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:kncf-fy2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-0882259de7",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-0c9d86d048",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-4c5e285b85",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-504f67c642",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-62d2e9605a",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-6f276e9c63",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-8c2530ef1e",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-92aeb03064",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-a7c0d16ba0",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-bacc4c4eb0",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-c7c3292220",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-d8709fb89a",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:live-call-f2a21d276a",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:mbz-species-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:meituan-greentech-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:natgeo-society-grants",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:national-park-open-grants",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:nef-nagao-redline",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:nsfc-bilateral-collab-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:nsfc-general-youth-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:nsfc-original-exploration",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:nsfc-phd-student-grant",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:nsfc-rfis-cas-pifi",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:nsfc-sdic-international",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:nssfc-moe-humanities",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:obc-conservation-redline",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:opcfhk-conservation-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:panthera-kaplan-hiatus",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:panthera-scaf",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:pbnf-nature-fund-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:provincial-nsf-ai4s",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:rufford-small-grants",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:scb-grad-award",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:see-foundation-programs",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:sigma-xi-giar-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:sln-grants-redline",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:state-key-lab-open-grants",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:unesco-mab-young",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:vanke-foundation-grants",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:whitley-award",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:wildlabs-awards-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:wildlife-acoustics-grant",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:wwf-efn-train-redline",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:xplorer-prize-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:zhilan-duxing-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:zoo-ne-sabin-snowleopard",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "grant:zsl-edge-fellowship",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Acta Ecologica Sinica:Ecological Conservation in Hydropower Development Under New Contexts:2027-02-28",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Acta Ecologica Sinica:Ecological Utilization of Bulk Solid Waste:2026-12-31",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Acta Ecologica Sinica:Global Change and Territorial Spatial Security & Resilience:2027-06-30",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Biodiversity Science:Conservation Biology of Non-Charismatic Animal and Plant Species:2027-06-30",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Biodiversity Science:Ecosystem Restoration Research and Practice in China:2027-04-30",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Biodiversity Science:Human-Wildlife Conflict and Coexistence Governance:2027-06-30",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Biodiversity Science:Natural Hybridization and Biodiversity Evolution:2026-12-31",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Biodiversity Science:Phylogenetics and Species Inventory of Major Plant Clades in China:2027-06-30",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Comms Earth Env:Advances in Biodiversity Spatial Mapping:2027-11-02",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Comms Earth Env:Social & Governance Dimensions of Nature-Based Solutions:2027-05-26",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Global Ecol. Biogeogr.:Integrating Biologging & Macroecology Across Scales:2027-06-30",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Nat. Ecol. Evol.:Coral Biology Under Climate Stress:2027-01-27",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Nature Collection:Biodiversity & Ecosystem Functioning of Global Peatlands:2027-01-31",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Nature Collection:Species Redistributions Under Global Climate Change:2026-12-31",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "journal_cfp:Scientific Data:Biodiversity & Habitats After Disasters (Datasets):2027-05-05",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-cas-institutes",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-cas-xtbg",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-china-eco-forum",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-cn-journals",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-efi-stats",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-esa-webinars",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-fudan-eco",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-geobon",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-ifast-ou-csu",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-intl-society-hubs",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-koushare",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-nceas-eds",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-ox-lcnr",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-pku-ecology",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-researchcloud",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-researchseminars",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-scb-impact",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-sortee",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-wildlabs",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_series:sem-worldwide",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_talk:sem-efi-25f081ccac891a44@juanli.me",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_talk:sem-efi-5a955ef4025ae761@juanli.me",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_talk:sem-efi-88fdd78f8cdef4e0@juanli.me",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "seminar_talk:sem-efi-c6fcbf1e328995ec@juanli.me",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:abcd",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:ansi-pam",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:cmp-cs",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:frictionless",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:gbif-dna",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:guano",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:iso19115",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:mids",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:ppsr-core",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:prereg-pci",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "standard:stac",
+      "reason": "missing explicit citation identifier or title"
+    }
+  ],
+  "omitted_count": 329,
+  "release_id": "v2027.1.2-candidate",
+  "schema_version": "eco-citation-export/v1",
+  "source": "data/canonical_records.json",
+  "unknown_policy": "Records lacking explicit citation identifiers are omitted and listed here."
+}

@@ -5,6 +5,8 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    - cron: '17 3 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -31,6 +33,10 @@ jobs:
           python scripts/validate_metadata.py . --json --receipt metadata-validation.json
       - name: Run resource gate and retain receipt
         run: python scripts/validate_resources.py . --json --receipt resource-validation.json
+      - name: Run Wave 1 upstream hardening gate
+        run: python scripts/validate_wave1.py . --json --receipt wave1-validation.json
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
       - name: Check citation and README anchors
         run: |
           python - <<'PY'
@@ -53,3 +59,23 @@ jobs:
             canonical-validation.json
             metadata-validation.json
             resource-validation.json
+            wave1-validation.json
+
+  link-health:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect best-effort link health report
+        run: python scripts/link_health.py . > link-health.json
+      - name: Upload link health report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-health
+          path: link-health.json

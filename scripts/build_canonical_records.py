@@ -100,6 +100,15 @@ def deadline_value(record: dict[str, Any], resource_type: str) -> Any:
     return {"kind": kind, "value": text(value)}
 
 
+def citation_value(record: dict[str, Any], resource_type: str) -> Any:
+    """Retain explicit citation identifiers without inventing bibliographic facts."""
+    for field, identifier_type in (("doi", "doi"), ("issn", "issn"), ("isbn", "isbn"), ("handle", "handle")):
+        value = record.get(field)
+        if isinstance(value, str) and value.strip():
+            return {"identifier_type": identifier_type, "identifier": value.strip()}
+    return UNKNOWN
+
+
 def verified_at(record: dict[str, Any], dataset_checked_at: Any) -> str:
     # Keep source semantics. For journals, rules_verified is the policy check,
     # while fees_verified_at is a separate evidence date retained in extensions.
@@ -147,8 +156,16 @@ def canonical_record(
             text(record.get(field), default=UNKNOWN)
             for field in ("journal_en", "topic_en", "deadline")
         )
-    title_en = text(first(record, "name_en", "title_en", "en_us", "en_uk", "title", default=UNKNOWN))
-    title_zh = text(first(record, "name_zh", "title_zh", "zh_pref", default=UNKNOWN))
+    if resource_type == "journal_cfp":
+        title_en = text(record.get("topic_en"), default=UNKNOWN)
+        title_zh = text(record.get("topic_zh"), default=UNKNOWN)
+    elif resource_type == "seminar_talk":
+        title_en = text(record.get("title"), default=UNKNOWN)
+        series_zh = text(record.get("series_zh"), default=UNKNOWN)
+        title_zh = f"{series_zh} — {title_en}" if series_zh != UNKNOWN and title_en != UNKNOWN else UNKNOWN
+    else:
+        title_en = text(first(record, "name_en", "title_en", "en_us", "en_uk", "title", default=UNKNOWN))
+        title_zh = text(first(record, "name_zh", "title_zh", "zh_pref", default=UNKNOWN))
     official_url = text(first(record, "official_url", "homepage", "guidelines_url", default=UNKNOWN))
     source_url = text(source_url_override or first(record, "source_url", "rules_source", "fees_source", default=official_url))
     rights, rights_status = rights_state(record, dataset_license, source_path)
@@ -190,7 +207,7 @@ def canonical_record(
         "content_hash": digest,
         "license": rights.get("expression", UNKNOWN),
         "rights": rights,
-        "citation": UNKNOWN,
+        "citation": citation_value(record, resource_type),
         "provenance": {
             "source": "source",
             "source_record": raw_id,
