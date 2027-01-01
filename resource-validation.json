@@ -15,7 +15,7 @@
       ]
     },
     "glossary_parity": {
-      "core_senses": 142,
+      "core_senses": 185,
       "ok": true
     },
     "ics_event_counts": {
@@ -29,8 +29,8 @@
     },
     "manifest_safety": {
       "ok": true,
-      "release_id": "v2027.1.1",
-      "source_commit": "6d228e50d9ab694591995561be076f56139bb417"
+      "release_id": "v2027.1.2-candidate",
+      "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e"
     },
     "sha256": {
       "files": 28,
@@ -54,8 +54,8 @@
       "ok": true
     },
     "glossary_core": {
-      "actual": 142,
-      "expected": 142,
+      "actual": 185,
+      "expected": 185,
       "ok": true
     },
     "grants": {
@@ -110,10 +110,10 @@
     },
     "glossary": {
       "extra": [],
-      "left_count": 142,
+      "left_count": 185,
       "missing": [],
       "ok": true,
-      "right_count": 142
+      "right_count": 185
     },
     "grants": {
       "extra": [],
@@ -137,8 +137,8 @@
       "right_count": 55
     }
   },
-  "manifest_release_id": "v2027.1.1",
-  "source_commit": "6d228e50d9ab694591995561be076f56139bb417",
+  "manifest_release_id": "v2027.1.2-candidate",
+  "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e",
   "status": "passed",
   "warnings": [
     "External website parity and the observed /resources/ root redirect require the site repository gate."

@@ -1,11 +1,11 @@
 {
   "schema_version": "eco-resources-release/v1.0",
-  "source_mode": "local_git",
+  "source_mode": "local_git_candidate",
   "source_generation_id": "74d74003baacca42e561bc7f63e0b357764814575819170232294aac415f4e4d",
   "repository": "https://github.com/sahmoli/ecology-conservation-resources",
   "website": "https://juanli.me/resources/",
-  "generated_at_utc": "2026-12-28T10:00:24Z",
-  "checked_date_bjt": "2026-12-28",
+  "generated_at_utc": "2027-01-01T00:00:00Z",
+  "checked_date_bjt": "2027-01-01",
   "termbase_source_commit": "3bc1c958e83ea590c69b7b9e6642ccc75c3fddb0",
   "agrovoc_retrieved_at": "2026-12-30",
   "license_data": "CC-BY-4.0",
@@ -32,7 +32,7 @@
   "steady_state_magnitudes": {
     "grants": "60+",
     "journals": "70",
-    "glossary_core": "142",
+    "glossary_core": "185",
     "standards": "55",
     "conferences": "25+",
     "seminars_series": "20"
@@ -51,7 +51,7 @@
     "deadlines_all_ics_events": 42,
     "deadlines_grants_ics_events": 19,
     "seminars_ics_events": 4,
-    "glossary_core": 142,
+    "glossary_core": 185,
     "glossary_reference_agrovoc": 125,
     "glossary_contrastive_cards": 37,
     "glossary_red_flags": 62,
@@ -67,12 +67,14 @@
     "calendars/deadlines-all.ics": "bcc95f9b0e1cd3ee9fb6bddf016588a83ec79d3e3e3e4922219b2bd69cf0b735",
     "calendars/deadlines-grants.ics": "94f53740c09cc72cc7b4f89289e9ac9c9d00d37efe3f8faf487d733c4d376854",
     "calendars/seminars.ics": "2b59fe06a467b237884f4ebf82f6052a3dc33c0c9208ba139228f920c3ba916d",
+    "data/canonical_migration_report.json": "901ac3c8c52151e45f3293100ea9021c230fcaadee0f44920c10d11ee706105e",
+    "data/canonical_records.json": "c67a9ca0ed3a2b91132de1fd5acb282134f45acbf41c4795b27d3297431eaa30",
     "data/conferences.csv": "86c95171a0da06f79050283455a9909333ec00c8ac07bbfc99a7b4e85372e7a0",
     "data/conferences.json": "0da8976db37f628c604e323c5a8fc589d995daf286a1e1f156537369abc22dfa",
-    "data/glossary/README.md": "77fc98b1e3bc3668cd72c69cbf2ce2aca686e6eb168f3b315fab165bc858ea92",
-    "data/glossary/glossary-translate.tsv": "87a045154d72fd8a567808b3d3d589dfb5c7abb97cbff3807771c8e7d1d43661",
-    "data/glossary/glossary.csv": "c44dbd8effcb8445b1458a5a2e224ebe21b63e7bdc41ae7b64b9197262864c0c",
-    "data/glossary/glossary.json": "85325ed582100b9e4d49734a9989e923ff6f04621a55a32b2696ebe72c90c1a0",
+    "data/glossary/README.md": "553c56dc9538d31ee72be7f078e196afe6aae91ba04f0928d49409a1b07ebc66",
+    "data/glossary/glossary-translate.tsv": "1ba20b8c47530a4e04798ccef250134f2670467b3df8ac3e7645aa0398589c37",
+    "data/glossary/glossary.csv": "7968242206df9f1a7a550ef27cb67ec5018a850459c2bce47879d1f633e5fc4c",
+    "data/glossary/glossary.json": "cb92905d0501d8db4d946192931acb4b1a257503b3f1a7c287a781d49e2e4104",
     "data/glossary/pdf2zh-core.csv": "73ffb850e93bf4082236ce22bad78d27e4dc5e43d54c2739abe72ade62df4948",
     "data/glossary/termbase.json": "02395484d514a96671788abb395d0240cfe22bc6c179af0b7bfac7674c8ea537",
     "data/grants.csv": "6390477ec7ea7489dbcf21009c4c244e88f894cae18615b5c0d2f4f189421829",
@@ -82,22 +84,20 @@
     "data/journals-policy.json": "787eaf3c80081b97cd9fbbcd17e0d1cdbfb9f9397b3121ab76de586485ad15da",
     "data/journals.csv": "e7e38d229ddf2d5a669dfa0e6492bedccfcfc1ba7b9b7c2f32989f74ec500338",
     "data/journals.json": "900069a898873c522078a559778667e101a399620127ae297169215a5cb0150a",
+    "data/metadata/dcat.jsonld": "b8b4d294ee36f1d4df9621a13c7a8c3f663fa253fc8c27e6630f30810799612a",
+    "data/metadata/prov.jsonld": "1b378ce8aced49d3c8799b4c52b260fd5e96ce4c87db5f19341dc99dec6ac103",
+    "data/metadata/schemaorg.jsonld": "2e56aea816a60ce138811d094005b3368c6efea9d5a0eff49784add0d1745095",
     "data/seminars.json": "ba6c5cd8172a93bb52a9cf9aa63567feb776d3374d9f43e4fba1672d669e333b",
     "data/standards/repositories.csv": "8c2bf6cc353f6fb91703c63c3a9b230297f0ffb0a3fb8ebd080240027aa3b754",
     "data/standards/standards.csv": "71914d4bbf649fb2ec6380b0c4e8d21f7c516077c67bd9605efb713d9944b537",
     "data/standards/standards.json": "c6e03252464234e270524b2e8fd59b6914653305b53d439a6d614375b1a05b7a",
-    "data/standards/standards.schema.json": "c492a27ab21bcf46610ec1a151521fa70c17bee1684db587fb4c20f2e8c817d9",
-    "data/canonical_records.json": "b5624dbd0355e9e725ed78884d4e1ae2cb6c896b4ea528f4dc39e07303ac3a24",
-    "data/canonical_migration_report.json": "92ad1c2e990134675f20e7b611f6a07a082627305701e0381c208f77fc8d13ab",
-    "data/metadata/schemaorg.jsonld": "7ced6444a7302de7fce14cd8b7bcfa34e37532db9d4824c23cb813757477864f",
-    "data/metadata/dcat.jsonld": "15afb8fe78b809300aed5045ed916b9f72a74c16af8d2c4bb96e4086dd1144ef",
-    "data/metadata/prov.jsonld": "c6a1bee56b8fd874125a96b1e467474d4369df72c133d9c81ff7eccb8ed00302"
+    "data/standards/standards.schema.json": "c492a27ab21bcf46610ec1a151521fa70c17bee1684db587fb4c20f2e8c817d9"
   },
   "checksum_algorithm": "sha256",
   "checksum_scope": "raw delivered bytes; LF data text, CRLF iCalendar",
-  "glossary_updated_date": "2026-12-30",
-  "source_commit": "6d228e50d9ab694591995561be076f56139bb417",
-  "release_id": "v2027.1.1",
+  "glossary_updated_date": "2026-12-25",
+  "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e",
+  "release_id": "v2027.1.2-candidate",
   "canonical_schema_version": "eco-resource/v1.0",
   "file_list": [
     "calendars/deadlines-all.ics",
@@ -156,9 +156,9 @@
     ]
   },
   "validation_summary": {
-    "status": "baseline_verified",
+    "status": "candidate_verified_pending_publication",
     "validator": "scripts/verify_release.py",
-    "checked_at_utc": "2026-12-31T16:45:00Z",
+    "checked_at_utc": "2027-01-01T00:00:00Z",
     "checks": [
       "sha256",
       "manifest_safety",
@@ -172,8 +172,8 @@
       "prov_metadata"
     ],
     "canonical_record_migration": "passed",
-    "external_site_parity": "pending",
-    "canonical_records": 400,
+    "external_site_parity": "pending_owner_acceptance_and_deployment",
+    "canonical_records": 443,
     "structured_metadata": "passed"
   },
   "changelog": [
@@ -192,6 +192,23 @@
     {
       "release_id": "working-tree-machine-metadata-2026-12-31",
       "summary": "Added deterministic Schema.org Dataset, DCAT 3 and PROV JSON-LD sidecars bound to release identity and SHA-256 inventory."
+    },
+    {
+      "release_id": "v2027.1.2-candidate",
+      "summary": "Owner-approved choice B promotes the 185-entry site glossary snapshot into a candidate canonical release. v2027.1.1 remains available in Git history and publication is pending acceptance."
+    }
+  ],
+  "candidate_status": "owner_approved_candidate_pending_publication",
+  "owner_decision": "B",
+  "glossary_source_commit": "dcedce3",
+  "glossary_site_commit": "812c8b85f516c6059ea64140bb24531a144a10dd",
+  "glossary_release_policy": "Promote the site 185-entry snapshot to the candidate canonical glossary. Preserve v2027.1.1 in Git history. Do not publish until owner acceptance.",
+  "historical_archives": [
+    {
+      "release_id": "v2027.1.1",
+      "path": "data/glossary/archive/v2027.1.1/glossary.json",
+      "sha256": "85325ed582100b9e4d49734a9989e923ff6f04621a55a32b2696ebe72c90c1a0",
+      "status": "preserved_in_candidate_git"
     }
   ]
 }

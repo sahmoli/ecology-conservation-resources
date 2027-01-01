@@ -6,11 +6,11 @@
     },
     "dcat_json_syntax": {
       "ok": true,
-      "sha256": "15afb8fe78b809300aed5045ed916b9f72a74c16af8d2c4bb96e4086dd1144ef"
+      "sha256": "b8b4d294ee36f1d4df9621a13c7a8c3f663fa253fc8c27e6630f30810799612a"
     },
     "prov_json_syntax": {
       "ok": true,
-      "sha256": "c6a1bee56b8fd874125a96b1e467474d4369df72c133d9c81ff7eccb8ed00302"
+      "sha256": "1b378ce8aced49d3c8799b4c52b260fd5e96ce4c87db5f19341dc99dec6ac103"
     },
     "prov_metadata": {
       "activities": 1,
@@ -18,13 +18,13 @@
       "ok": true
     },
     "schemaorg_dataset": {
-      "canonical_records": 400,
+      "canonical_records": 443,
       "distributions": 25,
       "ok": true
     },
     "schemaorg_json_syntax": {
       "ok": true,
-      "sha256": "7ced6444a7302de7fce14cd8b7bcfa34e37532db9d4824c23cb813757477864f"
+      "sha256": "2e56aea816a60ce138811d094005b3368c6efea9d5a0eff49784add0d1745095"
     }
   },
   "metadata_files": [
@@ -32,7 +32,7 @@
     "data/metadata/dcat.jsonld",
     "data/metadata/prov.jsonld"
   ],
-  "release_id": "v2027.1.1",
-  "source_commit": "6d228e50d9ab694591995561be076f56139bb417",
+  "release_id": "v2027.1.2-candidate",
+  "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e",
   "status": "passed"
 }

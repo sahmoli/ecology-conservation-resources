@@ -2,6 +2,12 @@
 
 Run from the repository root for every candidate release.
 
+## Candidate `v2027.1.2-candidate` data and version gates
+
+- [x] Owner-approved glossary policy B promoted the site snapshot to 185 candidate senses.
+- [x] Prior `v2027.1.1` 185-sense glossary is retained for rollback and citation.
+- [x] Candidate status, source commits, unknown rights, and pending publication are explicit.
+
 ## P0 data and version gates
 
 - [x] `data/release.json` has a release ID, source commit, canonical schema version, file list, checksums, counts, changelog, and validation summary.

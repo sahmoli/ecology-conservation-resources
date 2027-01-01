@@ -1,143 +1,186 @@
 ﻿sense_id,en_us,en_uk,en_alt,zh_pref,zh_alt,forbidden_zh,domain,context,wikidata_qid,doi_count,has_contrastive_card,source_id,decision_date
-niche.ecological,ecological niche,ecological niche,niche,生态位,,生态龛; 生态利基,niche,大陆生态学界统一用生态位；港台旧译生态龛仅在引述历史文献时注明。,Q172861,1,false,ecology-core,2026-12-30
-niche.fundamental,fundamental niche,fundamental niche,fundamental ecological niche,基础生态位,基本生态位,根本生态位; 底层生态位,niche,严格定义在环境空间 E-space；不可与地理空间非生物适宜区 A 混称。,,2,false,ecology-core,2026-12-30
-niche.realized,realized niche,realised niche,realised ecological niche,现实生态位,实际生态位,实现生态位; 已实现生态位,niche,描述物种在生物互作等约束下实际利用的环境条件，须与潜在可利用条件区分。,,2,false,ecology-core,2026-12-30
-niche.shift,niche shift,niche shift,,生态位偏移,,生态位漂移; 生态位漂变; 生态位转移,niche,shift 译偏移；漂移/漂变专指随机过程 drift（遗传漂变、生态漂变）。,Q111535781,1,true,ecology-core,2026-12-30
-niche.truncation,niche truncation,niche truncation,truncated niche; climatic niche truncation,生态位截断,,生态位截肢; 生态位裁剪; 生态位削减,niche,指因历史缩减、地理障壁或采样不全导致观测/拟合生态位无法完整覆盖物种真实耐受边界。,,0,false,ecology-core,2026-12-30
-niche.conservatism,niche conservatism,niche conservatism,,生态位保守性,生态位保守,生态位守旧性; 生态位保护主义,niche,系统发育生态位保守性译为 phylogenetic niche conservatism。,Q111535774,1,false,ecology-core,2026-12-30
-niche.unfilling,niche unfilling,niche unfilling,,生态位空缺,未占据适宜区,未填满潜区; 生态位未填充,niche,生物入侵与扩散受限语境（Guisan et al. 2014），区分于 niche expansion（生态位扩张）。,,0,false,ecology-core,2026-12-30
-niche.hutchinson_duality,Hutchinson's duality,Hutchinson's duality,Hutchinsonian duality,哈钦森对偶性,Hutchinson 对偶性,哈钦森二元性; 哈钦森双重性,niche,Colwell & Rangel (2009) 形式化的地理空间 G-space 与环境空间 E-space 双向映射关系。,,0,false,ecology-core,2026-12-30
-niche.grinnellian,Grinnellian niche,Grinnellian niche,,格林奈尔生态位,Grinnell 生态位,格林内尔利基,niche,对应大尺度非消耗性背景变量（scenopoetic variables）界定的生境/气候生态位传统。,,0,false,ecology-core,2026-12-30
-niche.eltonian,Eltonian niche,Eltonian niche,,埃尔顿生态位,Elton 生态位,艾尔顿利基,niche,对应局域群落中的营养功能位与消耗性资源互作（bionomic variables）传统。,Q5367893,0,false,ecology-core,2026-12-30
-variable.scenopoetic,scenopoetic variables,scenopoetic variables,scenopoetic variable; scenopoetic axes,非消耗性背景变量,舞台环境变量,情景变量,niche,Hutchinson (1978) 词源希腊语 scene-setting；不可机械直译为情景变量（易与气候情景 scenario 混淆）。,,0,false,ecology-core,2026-12-30
-variable.bionomic,bionomic variables,bionomic variables,bionomic variable; bionomic axes,可消耗资源与生物互作变量,消耗性生物变量,生物经济变量; 生态经济变量,niche,Hutchinson (1978) / Soberón (2007) 指物种可消耗并对其产生动态反馈的资源/互作变量；严禁直译成经济学词汇生物经济变量。,,0,false,ecology-core,2026-12-30
-bam.accessible_area,accessible area,accessible area,dispersal-accessible area; M region,扩散可达区,可及区,阻隔 M; 障碍 M; 可访问区域,niche,BAM 框图中 M 本身指物种在相关时间尺度内能够到达的地理区域集合，而不是障碍物本身（边缘才是可达区 M 边界）。,,1,false,ecology-core,2026-12-30
-bam.occupied_area,occupied area of distribution,occupied area of distribution,occupied area,实际占据区,占据分布区,稳定占据区; 被占领区,niche,BAM 交集 A ∩ B ∩ M，Soberón (2005) 记作 P，Soberón (2007) 记作 J_O，中文宜译实际占据区。,,1,false,ecology-core,2026-12-30
-niche.zngi,zero net growth isocline,zero net growth isocline,ZNGI,零净增长等值线,ZNGI,零净增长边界; 零增长线,niche,Tilman (1982) / Leibold (1995) / Chase & Leibold (2003) 经典术语；首次写零净增长等值线（ZNGI），后续可直接用 ZNGI。,,0,false,ecology-core,2026-12-30
-niche.requirement,requirement niche,requirement niche,response niche,需求生态位,,要求生态位; 需要生态位,niche,Leibold (1995) / Chase & Leibold (2003) 二分框架中与影响生态位（impact niche）相对的一半。,,0,false,ecology-core,2026-12-30
-niche.impact,impact niche,impact niche,effect niche,影响生态位,,冲击生态位; 撞击生态位,niche,描述物种对资源与环境的瞬时人均效应向量（Leibold 1995）。,,0,false,ecology-core,2026-12-30
-metric.hypervolume,n-dimensional hypervolume,n-dimensional hypervolume,hypervolume,n 维超体积,超体积,超容量; 超级体积,niche,Hutchinson (1957) 与 Blonder et al. (2014) 核密度超体积方法标准译名。,,0,false,ecology-core,2026-12-30
-metric.niche_overlap,niche overlap,niche overlap,,生态位重叠,生态位重叠度,生态位重合率,niche,泛指两个生态位的共享程度时首选生态位重叠。常与生态位等价性检验和相似性检验连用（Broennimann et al. 2012）。,Q110527597,2,true,ecology-core,2026-12-30
-metric.schoener_d,Schoener's D,Schoener's D,,Schoener D 指数,,,niche,度量生态位重叠的一种具体指数。,,2,true,ecology-core,2026-12-30
-demography.population,demography,demography,population demography,种群统计学,,人口学; 人口统计学; 人口动态,population,野生动植物与一般生态学语境严禁用人口学；仅当明确讨论人类社会人口（人地耦合/保护社会科学）时允许用人口学。,,0,false,ecology-core,2026-12-30
-population.source_sink,source-sink dynamics,source-sink dynamics,,源-汇动态,源-汇种群动态,源-汇溢出; 源槽动态; 源沉动态,population,Pulliam (1988)；源种群（source population）满足 λ > 1（r > 0），汇种群（sink population）满足 λ < 1（r < 0）靠迁入维持。,,1,false,ecology-core,2026-12-30
-population.pseudosink,pseudosink,pseudosink,pseudo-sink,伪汇,,假水槽; 假汇池,population,Watkinson & Sutherland (1995) / Holt (2009)：因过度迁入导致局地密度高于承载力而表观 r < 0，但截断迁入后实际能自我维持的生境。,,0,false,ecology-core,2026-12-30
-population.allee_effect,Allee effect,Allee effect,,Allee 效应,,阿利效应; 阿里效应,population,本词库首选 Allee 效应，保留人名原拼写。中文文献中也可见音译写法。,Q2301505,0,false,ecology-core,2026-12-30
-population.metapopulation,metapopulation,metapopulation,,集合种群,异质种群,元种群; 超种群,population,大陆生态学首选集合种群（Hanski 体系），绝不按 CS 语境直译为元种群。,Q954495,1,false,ecology-core,2026-12-30
-population.extinction_debt,extinction debt,extinction debt,,灭绝债务,,灭绝欠款; 绝灭赤字,conservation,若生境退化或破碎化等不利条件持续，未来预计发生的滞后局地灭绝；及时生境修复有望缓解或避免（Tilman et al. 1994；Kuussaari et al. 2009，PMID 19665254）。,Q3024797,1,false,ecology-core,2026-12-30
-population.rescue_effect,rescue effect,rescue effect,,拯救效应,,救援效应; 营救效应,population,Brown & Kodric-Brown (1977) 集合种群中的迁入降低局域灭绝风险。,Q96401552,1,true,ecology-core,2026-12-30
-population.evolutionary_rescue,evolutionary rescue,evolutionary rescue,,演化拯救,,,population,种群通过适应性演化避免灭绝。,,2,true,ecology-core,2026-12-30
-population.carrying_capacity,carrying capacity,carrying capacity,environmental carrying capacity,环境容纳量,环境承载力,携带能力; 搬运能力,population,种群生态学参数 K 首选环境容纳量；区域可持续/政策语境可用环境承载力。,Q866283,0,false,ecology-core,2026-12-30
-population.intrinsic_growth_rate,intrinsic rate of increase,intrinsic rate of increase,intrinsic growth rate,内禀增长率,,内在生长率; 固有增长率,population,区别于局地人均净增长率（per-capita net growth rate）和有限增长率 λ（finite rate of increase）。,,0,false,ecology-core,2026-12-30
-population.life_history,life history,life history,,生活史,,生命历史; 人生史,population,生活史对策（life-history strategy）、生活史性状（life-history traits）。,,0,false,ecology-core,2026-12-30
-community.competitive_exclusion,competitive exclusion,competitive exclusion,competitive exclusion principle,竞争排斥,竞争排斥原理,竞争排除原理; 竞争驱逐,community,Gause 原理标准译名。,,0,false,ecology-core,2026-12-30
-community.modern_coexistence,modern coexistence theory,modern coexistence theory,MCT,现代共存理论,,当代并存理论; 现代共生理论,community,Chesson (2000) 框架，核心区分稳定化机制（stabilizing mechanisms，生态位分化）与均等化机制（equalizing mechanisms，适合度差异缩减）。,,1,false,ecology-core,2026-12-30
-community.fitness_difference,fitness difference,fitness difference,average fitness difference,适合度差异,平均适合度差异,适应度差异,community,演化与共存理论中 fitness 大陆规范首选适合度（非计算机遗传算法里的适应度）。,,1,false,ecology-core,2026-12-30
-community.facilitation,facilitation,facilitation,,种间促进,促进作用,便利化作用; 辅助化,community,生态学正向种间互作（至少一方获益、另一方不受损），常与互利共生（mutualism）并列。,,0,false,ecology-core,2026-12-30
-community.trophic_cascade,trophic cascade,trophic cascade,,营养级联,营养级联效应,营养瀑布; 食物链瀑布,community,顶级捕食者经中间营养级向底层传递的间接调控效应。,Q2455497,1,false,ecology-core,2026-12-30
-community.keystone_species,keystone species,keystone species,,关键种,,基石物种; 拱心石物种,community,Paine (1969) 概念，大陆生态学规范一律译关键种（区分于优势种 dominant species 与奠基种 foundation species）。,Q518808,3,false,ecology-core,2026-12-30
-community.umbrella_species,umbrella species,umbrella species,,伞护种,,保护伞物种; 雨伞物种,conservation,保护生物学代理物种核心概念之一。,Q3044032,2,false,ecology-core,2026-12-30
-community.flagship_species,flagship species,flagship species,,旗舰种,,旗帜物种; 招牌物种,conservation,用于公众动员与保护筹资的代表性物种。,Q1353106,2,false,ecology-core,2026-12-30
-community.functional_trait,functional trait,functional trait,functional traits,功能性状,,功能特征; 功能特质,community,trait 在生态学与演化生物学一律译性状（形态性状、生活史性状、功能性状）。,,1,false,ecology-core,2026-12-30
-community.dark_diversity,dark diversity,dark diversity,,暗多样性,,黑暗多样性; 黑色多样性,community,Pärtel et al. (2011) 概念，指属于区域物种库且生境适宜但局地缺失的物种集合。,Q12377383,1,false,ecology-core,2026-12-30
-community.ecological_filtering,environmental filtering,environmental filtering,abiotic filtering; ecological filtering,环境过滤,生境过滤,环境筛选器; 生态滤网,community,群落构建机制术语；注意区分纯非生物环境过滤与生物竞争过滤（Cadotte & Tucker 2017）。,,0,false,ecology-core,2026-12-30
-community.assembly,community assembly,community assembly,,群落构建,,群落组装; 群落装配; 社区组装,community,群落生态学高频核心词，严禁机翻成群落组装或社区组装。,,1,false,ecology-core,2026-12-30
-conservation.defaunation,defaunation,defaunation,anthropogenic defaunation,动物群丧失,动物区系丧失,去动物化; 脱动物化; 除动物化,conservation,Dirzo et al. (2014) 概念；中文学界统一译动物群丧失或动物区系丧失，忌生硬直译去动物化。,Q5251091,1,false,ecology-core,2026-12-30
-conservation.marginalization,ecological marginalization,ecological marginalisation,,生态边缘化,,生态边际化,conservation,Kerley et al. (2012) / Britnell et al. (2023) 概念：物种被人类干扰排挤至次优边缘生境。,,1,true,ecology-core,2026-12-30
-conservation.refugee_species,refugee species,refugee species,,难民物种,,,conservation,被人类干扰挤至次优生境的物种。,,1,true,ecology-core,2026-12-30
-conservation.shifting_baseline,shifting baseline syndrome,shifting baseline syndrome,shifting baselines,基线漂移综合征,基线漂移; 基线偏移,基准线移动症; 移动基线病,conservation,Pauly (1995) 经典概念；中文保护生物学界已约定俗成译基线漂移（属特例，不触发生态位漂移红线）。,,1,false,ecology-core,2026-12-30
-conservation.rewilding,rewilding,rewilding,,再野化,,重新野生化; 复野,conservation,大陆保护生态学界统一用再野化。,Q13878863,0,false,ecology-core,2026-12-30
-conservation.biodiversity_credit,biodiversity credits,biodiversity credits,biodiversity credit,生物多样性信用,生物多样性信用额,生物多样性学分; 生物多样性积分,conservation,金融与保护政策语境，区别于生物多样性抵消（biodiversity offset）。,,0,false,ecology-core,2026-12-30
-conservation.culturomics,conservation culturomics,conservation culturomics,,保护文化组学,,保护文化学; 保育文化基因学,conservation,Ladle et al. (2016) 概念，通过数字文本/社媒语料量化公众对自然与物种的认知关注。,,0,false,ecology-core,2026-12-30
-conservation.novel_ecosystem,novel ecosystem,novel ecosystem,,新型生态系统,,小说生态系统,conservation,Hobbs et al. (2006) 概念，指人类活动导致不可逆重组的新物种组合系统。,,0,false,ecology-core,2026-12-30
-range.geographic,geographic range,geographical range,species range,地理分布区,分布范围,地理极差; 物种射程,macroecology,多义词消歧：地理分布区（geographic range）区别于统计极差（range = max − min）和耐受幅（tolerance range）。,,2,true,ecology-core,2026-12-30
-range.size,range size,range size,,分布区大小,,,macroecology,衡量地理分布区大小的标量，需注明度量方式及单位。,Q124208424,2,true,ecology-core,2026-12-30
-landscape.fragmentation,habitat fragmentation,habitat fragmentation,,生境破碎化,栖息地破碎化,生境碎片化; 栖息地碎裂,landscape,生态学标准术语为生境破碎化（须与生境丧失 habitat loss 严格区分，Fahrig 2003）。,Q913302,2,true,ecology-core,2026-12-30
-evolution.drift,ecological drift,ecological drift,,生态漂变,,生态偏移,evolution,有限群落中物种相对丰度的随机波动。,Q123765797,1,true,ecology-core,2026-12-30
-evolution.genetic_drift,genetic drift,genetic drift,,遗传漂变,,遗传偏移,evolution,有限种群中等位基因频率的随机波动。,Q486420,0,false,ecology-core,2026-12-30
-model.sdm_correlative,correlative species distribution model,correlative species distribution model,correlative SDM,相关性物种分布模型,相关型物种分布模型,关联物种分布模型; 相关生态位模型,methods,基于出现点与环境图层统计拟合，区别于基于生理/能量方程的机制模型（mechanistic SDM）。,,0,false,ecology-core,2026-12-30
-model.sdm_mechanistic,mechanistic species distribution model,mechanistic species distribution model,process-based SDM,机制性物种分布模型,,机械物种分布模型; 机械化分布模型,methods,mechanistic 在生态学中一律译机制性/机制模型，严禁机翻为机械模型。,,0,false,ecology-core,2026-12-30
-detection.false_absence,false absence,false absence,,假缺失,,错误缺席; 虚假缺席,methods,不完全检出（imperfect detection）可导致假缺失，即物种存在却被判定为缺失。,,1,true,ecology-core,2026-12-30
-detection.probability,detection probability,detection probability,,检出概率,检出率,,methods,物种存在时，给定调查条件下观测到该物种的概率。,,2,true,ecology-core,2026-12-30
-methods.occupancy_modeling,occupancy modeling,occupancy modelling,occupancy model,占域模型,占据模型,入住率模型; 占用率模型,methods,MacKenzie et al. (2002) 框架，分离物种真实占域概率 ψ 与调查检出率 p。,,1,false,ecology-core,2026-12-30
-scale.grain_extent,spatial grain and extent,spatial grain and extent,,空间粒度与幅度,空间分辨率与研究范围,空间颗粒度与程度,landscape,仅用于同时报告基本单元大小和完整研究范围的成对表述，单列时分别用空间粒度或空间幅度。,,1,false,ecology-core,2026-12-30
-stats.power,statistical power,statistical power,,统计功效,检验效能,统计力量; 统计功率; 统计权力,methods,多义词消歧：统计功效（1 − β）区别于幂律（power law）与生态学功率/能流。,,0,false,ecology-core,2026-12-30
-stats.pseudoreplication,pseudoreplication,pseudoreplication,,伪重复,,假复制; 虚假重复,methods,Hurlbert (1984) 经典实验设计陷阱，严禁直译假复制。,Q7255489,1,false,ecology-core,2026-12-30
-stats.confounding,confounding variable,confounding variable,confounder,混杂变量,混杂因子,困惑变量; 令人困惑的变量,methods,因果推断核心术语，同时影响暴露与结果的共同原因。,,0,false,ecology-core,2026-12-30
-stats.hierarchical_model,hierarchical Bayesian model,hierarchical Bayesian model,,层次贝叶斯模型,,等级贝叶斯模型; 阶级贝叶斯模型,methods,模型在不同层次指定条件分布和先验，并根据数据进行贝叶斯推断。,,2,true,ecology-core,2026-12-30
-stats.autocorrelation,spatial autocorrelation,spatial autocorrelation,,空间自相关,,空间自动关联,methods,地理与宏生态学建模必查假设。,Q25451295,2,false,ecology-core,2026-12-30
-niche.niche_breadth,niche breadth,niche breadth,,生态位宽度,,,niche,资源利用的跨度描述单个物种的生态位宽度，比较两物种共享的部分时用重叠度。,,0,false,ecology-core,2026-12-30
-niche.niche_divergence,niche divergence,niche divergence,,生态位分化,,,niche,比较谱系在环境需求上逐渐分开的过程，单个种群随时间变化时用偏移。,,0,false,ecology-core,2026-12-30
-niche.niche_equivalency_test,niche equivalency test,niche equivalency test,,生态位等价性检验,,,niche,打乱两组记录的归属后重算重叠度，检验两组生态位能否视为相同。,,1,true,ecology-core,2026-12-30
-niche.niche_similarity_test,niche similarity test,niche similarity test,,生态位相似性检验,,,niche,以可利用的环境背景构造随机参照，判断观测到的重叠是否超出随机预期。,,1,true,ecology-core,2026-12-30
-biogeography.range_contraction,range contraction,range contraction,,分布区收缩,,,biogeography,比较两个时期的分布边界，强调物种原先占有的区域向内退缩。,Q112076650,0,false,ecology-core,2026-12-30
-biogeography.range_expansion,range expansion,range expansion,,分布区扩张,,,biogeography,物种进入原分布边界以外的区域，局部数量上升本身不算扩张。,Q111187226,0,false,ecology-core,2026-12-30
-biogeography.range_shift,range shift,range shift,,分布区偏移,,,biogeography,关注分布区在地理空间中向何处移动，面积可以保持不变。,Q115532199,0,false,ecology-core,2026-12-30
-biogeography.phylogenetic_diversity,phylogenetic diversity,phylogenetic diversity,,系统发育多样性,,,biogeography,用物种在系统发育树上所代表的演化历史描述多样性，物种数相同也可能不同。,Q7189436,1,false,ecology-core,2026-12-30
-conservation.surrogate_species,surrogate species,surrogate species,,代理种,替代物种,,conservation,以部分物种代表更广泛的保护对象时使用，需注明它们替谁提供信息。,,2,false,ecology-core,2026-12-30
-conservation.indicator_species,indicator species,indicator species,,指示种,指示物种,,conservation,根据物种的出现或数量变化推断环境状况，重点在其指示作用。,Q2217739,0,false,ecology-core,2026-12-30
-conservation.protected_area,protected area,protected area,,保护地,保护区,,conservation,指为长期保护自然划定并管理的区域。上位概念与 GB/T 45071-2024、GB/T 45072-2024 的自然保护地口径及 IUCN 的 protected area 相衔接；自然保护区（nature reserve）是下位类型。引用特定法域时保留当地的法定分类。,Q473972,0,false,ecology-core,2026-12-30
-conservation.restoration_ecology,restoration ecology,restoration ecology,,恢复生态学,,,conservation,区分研究受损生态系统如何恢复的学科与具体实施的修复行动。,,0,false,ecology-core,2026-12-30
-conservation.assisted_migration,assisted migration,assisted migration,,辅助迁移,,,conservation,人为帮助物种迁至预期更适宜的地区，以应对自然迁移跟不上环境变化的情形。,Q114964200,0,false,ecology-core,2026-12-30
-conservation.ex_situ_conservation,ex situ conservation,ex situ conservation,,迁地保护,,,conservation,在物种的自然生境之外保存种质或维持种群，须与就地保护相区别。,Q994064,2,true,ecology-core,2026-12-30
-conservation.in_situ_conservation,in situ conservation,in situ conservation,,就地保护,,,conservation,在原有自然环境中保护种群及其生态联系，保护对象仍生活在当地。,,1,true,ecology-core,2026-12-30
-conservation.genetic_rescue,genetic rescue,genetic rescue,,遗传拯救,,,conservation,引入外源基因后近交衰退减轻、适合度提高时使用，仅有个体迁入还不足以判断。,,1,false,ecology-core,2026-12-30
-conservation.minimum_viable_population,minimum viable population,minimum viable population,,最小可存活种群,最小存活种群,,conservation,指在给定期限和可接受灭绝风险下维持种群所需的最低数量，须同时报告判据。,Q1773898,0,false,ecology-core,2026-12-30
-conservation.effective_population_size,effective population size,effective population size,,有效种群大小,,,conservation,用与真实种群有相同遗传漂变或近交速率的理想种群规模衡量，不能以清点数直接替代。,Q1295959,0,false,ecology-core,2026-12-30
-conservation.population_viability_analysis,population viability analysis,population viability analysis,PVA,种群生存力分析,,,conservation,在给定情景和时间范围内评估种群持续存在的可能性，可比较不同管理方案。,Q655530,0,false,ecology-core,2026-12-30
-policy.kunming_montreal_global_biodiversity_framework,Kunming-Montreal Global Biodiversity Framework,Kunming-Montreal Global Biodiversity Framework,KMGBF,昆明-蒙特利尔全球生物多样性框架,昆蒙框架,,policy,引用《生物多样性公约》下的这项全球框架时使用，具体行动目标另标编号。,Q115780453,0,false,ecology-core,2026-12-30
-policy.ecosystem_integrity,ecosystem integrity,ecosystem integrity,,生态系统完整性,,,policy,评价生态系统组成、结构和过程保持的程度，单看保护地面积无法判断。,,0,false,ecology-core,2026-12-30
-policy.ecosystem_services,ecosystem services,ecosystem services,,生态系统服务,,,policy,从人类受益的角度描述生态系统提供的服务，区分服务与支撑服务的生态过程。,,0,false,ecology-core,2026-12-30
-policy.nature_contribution_to_people,Nature's Contributions to People,Nature's Contributions to People,NCP,自然对人类的贡献,,,policy,在强调自然与不同群体生活质量关系的语境中使用，涵盖有益和不利影响。,Q123554120,0,false,ecology-core,2026-12-30
-policy.environmental_impact_assessment,environmental impact assessment,environmental impact assessment,,环境影响评价,,,policy,针对拟议建设项目等活动评估潜在环境影响，须说明评价对象和范围。,Q320389,0,false,ecology-core,2026-12-30
-policy.strategic_environmental_assessment,strategic environmental assessment,strategic environmental assessment,,战略环境评价,,,policy,从政策、规划或计划层面比较不同方案的环境后果，关注早期决策。,Q63871,0,false,ecology-core,2026-12-30
-statistics.species_distribution_model,species distribution model,species distribution model,SDM,物种分布模型,,,statistics,统称估计物种潜在或实际分布的模型，明确建模依据后再区分相关性与机制性模型。,Q122175981,0,false,ecology-core,2026-12-30
-statistics.imperfect_detection,imperfect detection,imperfect detection,,不完全检出,,,statistics,已有物种仍可能漏检的观测过程可导致假缺失，但不能据此断言某次记录有误。,,1,false,ecology-core,2026-12-30
-statistics.hierarchical_model,hierarchical model,hierarchical model,,层级模型,多层模型,,statistics,层次结构可表示样地嵌套或多个过程层次，采用这种结构并不限定推断方法。,,2,true,ecology-core,2026-12-30
-statistics.generalized_linear_model,generalized linear model,generalised linear model,GLM,广义线性模型,,,statistics,通过连接函数将响应的条件均值与线性预测子相连，响应可以是计数或二元数据。,Q1501882,0,false,ecology-core,2026-12-30
-statistics.generalized_additive_model,generalized additive model,generalised additive model,GAM,广义加性模型,,,statistics,利用平滑函数表示预测变量的非线性效应，各项仍在预测子中相加。,Q3318054,0,false,ecology-core,2026-12-30
-statistics.zero_inflated_model,zero-inflated model,zero-inflated model,,零膨胀模型,,,statistics,将额外产生零的过程与本身也能产生零的计数分布混合，零值有两种来源。,Q966010,2,true,ecology-core,2026-12-30
-statistics.hurdle_model,hurdle model,hurdle model,,障碍模型,,,statistics,先区分零值与正值，再用截断分布拟合正值部分，所有零值来自第一步。,Q105038168,2,true,ecology-core,2026-12-30
-statistics.temporal_autocorrelation,temporal autocorrelation,temporal autocorrelation,,时间自相关,,,statistics,同一序列不同时间点的观测或残差随时间间隔呈现相关性。,,1,false,ecology-core,2026-12-30
-statistics.moran_s_i,Moran's I,Moran's I,,莫兰指数,,,statistics,用空间权重衡量邻近单元取值的相关程度，报告时注明权重与全局或局部形式。,,1,false,ecology-core,2026-12-30
-statistics.structural_equation_model,structural equation model,structural equation model,,结构方程模型,,,statistics,联立描述多个变量之间的路径关系，拟合良好本身无法确立因果方向。,,0,false,ecology-core,2026-12-30
-statistics.causal_inference,causal inference,causal inference,,因果推断,,,statistics,在明确干预、对照和识别假设后估计改变暴露会对结果产生什么影响。,Q5054566,0,false,ecology-core,2026-12-30
-statistics.directed_acyclic_graph,directed acyclic graph,directed acyclic graph,DAG,有向无环图,,,statistics,用有向边表示假设的关系，沿箭头前进不能回到起点。,,0,false,ecology-core,2026-12-30
-statistics.counterfactual,counterfactual,counterfactual,,反事实,,,statistics,针对同一对象设想其在另一种干预条件下会出现的结果。,,0,false,ecology-core,2026-12-30
-statistics.random_effect,random effect,random effect,,随机效应,,,statistics,用分布描述组间效应的变异，例如让各样地的截距有所不同。,,0,false,ecology-core,2026-12-30
-statistics.latent_variable,latent variable,latent variable,,潜变量,,,statistics,由观测指标间接推断未直接测得的量，例如样点真实的占域状态。,Q4422623,0,false,ecology-core,2026-12-30
-statistics.posterior_predictive_check,posterior predictive check,posterior predictive check,,后验预测检验,,,statistics,从后验预测分布生成重复数据，与实测数据比较以检查模型能否再现关键特征。,,0,false,ecology-core,2026-12-30
-statistics.credible_interval,credible interval,credible interval,,可信区间,,,statistics,在给定数据、先验和模型的条件下，区间包含指定的后验概率质量。,Q4439221,0,false,ecology-core,2026-12-30
-statistics.prior_distribution,prior distribution,prior distribution,,先验分布,,,statistics,描述纳入本次观测数据之前对未知参数取值的判断。,,1,false,ecology-core,2026-12-30
-statistics.likelihood,likelihood,likelihood,,似然,,,statistics,似然表示观测数据对不同参数值的相对支持程度，无须对参数积分为一。,,0,false,ecology-core,2026-12-30
-spatial.landscape_connectivity,landscape connectivity,landscape connectivity,,景观连通性,,,spatial,概括景观对个体或物质跨斑块移动的影响，须交代评估对象与尺度。,,1,false,ecology-core,2026-12-30
-spatial.functional_connectivity,functional connectivity,functional connectivity,,功能连通性,,,spatial,依据目标物种穿越景观的能力或实际移动评价斑块之间的联系。,,2,true,ecology-core,2026-12-30
-spatial.structural_connectivity,structural connectivity,structural connectivity,,结构连通性,,,spatial,依据斑块的位置、间距和相接关系评价连通程度，无须假定物种已通过。,,2,true,ecology-core,2026-12-30
-spatial.habitat_corridor,habitat corridor,habitat corridor,,生境廊道,,,spatial,连接分离生境的带状通道可为移动提供条件，其实际作用取决于目标物种。,,0,false,ecology-core,2026-12-30
-spatial.edge_effect,edge effect,edge effect,,边缘效应,,,spatial,生境边界附近的环境或种群特征相对内部发生变化，效应可正可负。,,0,false,ecology-core,2026-12-30
-spatial.least_cost_path,least-cost path,least-cost path,,最小成本路径,,,spatial,在给定阻力面上累计移动成本最低的路线未必是几何距离最短的路线。,,0,false,ecology-core,2026-12-30
-spatial.resistance_surface,resistance surface,resistance surface,,阻力面,,,spatial,用栅格值表示穿越各位置的相对困难程度，值越大通常表示移动越困难。,,0,false,ecology-core,2026-12-30
-spatial.normalized_difference_vegetation_index,normalized difference vegetation index,normalised difference vegetation index,NDVI,归一化植被指数,,,spatial,由近红外与红光反射率计算相对差值表征植被绿度，不能直接当作生物量。,Q718775,0,false,ecology-core,2026-12-30
-community.species_richness,species richness,species richness,,物种丰富度,,,community,在给定调查范围内计数不同物种，每个物种只计一次。,Q17146659,2,true,ecology-core,2026-12-30
-community.species_evenness,species evenness,species evenness,,物种均匀度,,,community,比较个体在各物种之间分配得是否均衡，即使物种数相同也可能不同。,Q256069,2,true,ecology-core,2026-12-30
-community.species_turnover,species turnover,species turnover,,物种周转,,,community,比较地点或时期之间哪些物种被其他物种替代，单向丧失需另行说明。,Q116007113,0,false,ecology-core,2026-12-30
-community.beta_diversity,beta diversity,beta diversity,,β多样性,,,community,衡量样地之间的群落组成差异，差异可来自物种替换或嵌套等成分。,Q36039,0,false,ecology-core,2026-12-30
-community.alpha_diversity,alpha diversity,alpha diversity,,α多样性,,,community,描述单个样地或局地群落内部的多样性，须交代采样单元。,Q2650881,0,false,ecology-core,2026-12-30
-community.gamma_diversity,gamma diversity,gamma diversity,,γ多样性,,,community,描述合并多个局地样本后整个区域的多样性，共有物种不能重复计数。,Q1449519,0,false,ecology-core,2026-12-30
-community.functional_diversity,functional diversity,functional diversity,,功能多样性,,,community,依据物种的功能性状差异衡量群落多样性，物种数量相同也可能表现不同。,Q113242927,1,false,ecology-core,2026-12-30
-community.phylogenetic_signal,phylogenetic signal,phylogenetic signal,,系统发育信号,,,community,描述近缘物种的性状值在多大程度上相似，关注性状与亲缘关系的对应。,Q108532579,0,false,ecology-core,2026-12-30
-ecosystem.carbon_stock,carbon stock,carbon stock,,碳储量,,,ecosystem,记录指定时点某个碳库中已有的碳量，报告时注明库的范围。,Q113009599,2,true,ecology-core,2026-12-30
-ecosystem.carbon_sequestration,carbon sequestration,carbon sequestration,,碳固存,,,ecosystem,指碳被吸收并储存的过程，量化时须给出时间跨度和储存边界。,Q15305550,2,true,ecology-core,2026-12-30
-ecosystem.ecological_restoration,ecological restoration,ecological restoration,,生态修复,,,ecosystem,通过具体干预帮助受损生态系统恢复，在项目语境中说明目标与措施。,,0,false,ecology-core,2026-12-30
-ecosystem.invasive_alien_species,invasive alien species,invasive alien species,,外来入侵物种,外来入侵种,,ecosystem,指在引入地扩散并造成危害的外来物种，外来身份本身不足以判定入侵。,,0,false,ecology-core,2026-12-30
-ecosystem.biological_invasion,biological invasion,biological invasion,,生物入侵,,,ecosystem,描述物种进入新地区、建立种群并扩散的过程，关注阶段和机制。,Q446911,0,false,ecology-core,2026-12-30
-landscape.habitat_loss,habitat loss,habitat loss,,生境丧失,栖息地丧失,,landscape,原有生境转为目标物种无法使用的区域时，关注可用生境总量的减少。,,2,true,ecology-core,2026-12-30
-population.population,population,population,biological population,种群,,,population,在规定的时间与空间范围内讨论同种个体的集合，统计抽样中的总体另译。,Q2625603,1,true,ecology-core,2026-12-30
-community.community,community,community,ecological community,群落,,,community,研究同一区域内共同生活的多个物种的种群，涉及当地居民时用社区。,,2,true,ecology-core,2026-12-30
-scale.spatial,spatial scale,spatial scale,scale,空间尺度,,,landscape,描述空间观测或过程所处的层次，解释结果时需说明粒度和幅度。,,2,true,ecology-core,2026-12-30
-scale.grain,spatial grain,spatial grain,,空间粒度,,,landscape,描述栅格或样方等基本空间单元的大小，改变粒度会改变可分辨的细节。,,2,true,ecology-core,2026-12-30
-scale.extent,spatial extent,spatial extent,,空间幅度,,,landscape,描述整个研究覆盖的空间范围，单个像元大小属于粒度。,,2,true,ecology-core,2026-12-30
-methods.occupancy,occupancy,occupancy,,占域,,,methods,针对明确的时间窗口和样点单元，描述物种是否占据样点或其占据比例。,,1,true,ecology-core,2026-12-30
-population.abundance,abundance,abundance,,多度,丰度,,population,描述一定范围内目标生物的个体数量，须说明是绝对数量还是相对多度。宏生态学首选多度，以区别于物种丰富度（richness）；丰度可在相应专业语境中使用。,,3,true,ecology-core,2026-12-30
-landscape.habitat_preference,habitat preference,habitat preference,,生境偏好,栖息地偏好,,landscape,讨论个体在可选生境之间的相对选择倾向，需说明有哪些选择机会。,Q111326830,2,true,ecology-core,2026-12-30
-landscape.habitat_quality,habitat quality,habitat quality,,生境质量,栖息地质量,,landscape,用生境对目标物种存活和繁殖等表现的支持程度评价其质量。,Q117218032,2,true,ecology-core,2026-12-30
+niche.ecological,ecological niche,ecological niche,niche,生态位,,生态龛; 生态利基,niche,大陆生态学界统一用生态位；港台旧译生态龛仅在引述历史文献时注明。,,,,site-glossary,2026-12-20
+niche.fundamental,fundamental niche,fundamental niche,fundamental ecological niche,基础生态位,基本生态位,根本生态位; 底层生态位,niche,严格定义在环境空间 E-space；不可与地理空间非生物适宜区 A 混称。,,,,site-glossary,2026-12-20
+niche.realized,realized niche,realised niche,realised ecological niche,现实生态位,实际生态位,实现生态位; 已实现生态位,niche,Seeing Ecology 主译现实生态位；英式课程课件英文拼作 realised niche。,,,,site-glossary,2026-12-20
+niche.shift,niche shift,niche shift,realized niche shift; climatic niche shift,生态位偏移,,生态位漂移; 生态位漂变; 生态位转移,niche,shift 译偏移；漂移/漂变专指随机过程 drift（遗传漂变、生态漂变）。,,,,site-glossary,2026-12-20
+niche.truncation,niche truncation,niche truncation,truncated niche; climatic niche truncation,生态位截断,,生态位截肢; 生态位裁剪; 生态位削减,niche,指因历史缩减、地理障壁或采样不全导致观测/拟合生态位无法完整覆盖物种真实耐受边界。,,,,site-glossary,2026-12-20
+niche.conservatism,niche conservatism,niche conservatism,phylogenetic niche conservatism,生态位保守性,生态位保守,生态位守旧性; 生态位保护主义,niche,系统发育生态位保守性译为 phylogenetic niche conservatism。,,,,site-glossary,2026-12-20
+niche.unfilling,niche unfilling,niche unfilling,,生态位空缺,未占据适宜区,未填满潜区; 生态位未填充,niche,生物入侵与扩散受限语境（Guisan et al. 2014），区分于 niche expansion（生态位扩张）。,,,,site-glossary,2026-12-20
+niche.hutchinson_duality,Hutchinson's duality,Hutchinson's duality,Hutchinsonian duality,哈钦森对偶性,Hutchinson 对偶性,哈钦森二元性; 哈钦森双重性,niche,Colwell & Rangel (2009) 形式化的地理空间 G-space 与环境空间 E-space 双向映射关系。,,,,site-glossary,2026-12-20
+niche.grinnellian,Grinnellian niche,Grinnellian niche,,格林奈尔生态位,Grinnell 生态位,格林内尔利基,niche,对应大尺度非消耗性背景变量（scenopoetic variables）界定的生境/气候生态位传统。,,,,site-glossary,2026-12-20
+niche.eltonian,Eltonian niche,Eltonian niche,,埃尔顿生态位,Elton 生态位,艾尔顿利基,niche,对应局域群落中的营养功能位与消耗性资源互作（bionomic variables）传统。,,,,site-glossary,2026-12-20
+variable.scenopoetic,scenopoetic variables,scenopoetic variables,scenopoetic variable; scenopoetic axes,非消耗性背景变量,舞台环境变量,情景变量; 场景诗歌变量,niche,Hutchinson (1978) 词源希腊语 scene-setting；不可机械直译为情景变量（易与气候情景 scenario 混淆）。,,,,site-glossary,2026-12-20
+variable.bionomic,bionomic variables,bionomic variables,bionomic variable; bionomic axes,可消耗资源与生物互作变量,消耗性生物变量,生物经济变量; 生态经济变量,niche,Hutchinson (1978) / Soberón (2007) 指物种可消耗并对其产生动态反馈的资源/互作变量；严禁直译成经济学词汇生物经济变量。,,,,site-glossary,2026-12-20
+bam.accessible_area,accessible area,accessible area,dispersal-accessible area; M region,扩散可达区,可及区,阻隔 M; 障碍 M; 可访问区域,niche,BAM 框图中 M 本身指物种在相关时间尺度内能够到达的地理区域集合，而不是障碍物本身（边缘才是可达区 M 边界）。,,,,site-glossary,2026-12-20
+bam.occupied_area,occupied area of distribution,occupied area of distribution,occupied area,实际占据区,占据分布区,稳定占据区; 被占领区,niche,BAM 交集 A ∩ B ∩ M，Soberón (2005) 记作 P，Soberón (2007) 记作 J_O，中文宜译实际占据区。,,,,site-glossary,2026-12-20
+niche.zngi,zero net growth isocline,zero net growth isocline,ZNGI,零净增长等值线,ZNGI,零净增长边界; 零增长线,niche,Tilman (1982) / Leibold (1995) / Chase & Leibold (2003) 经典术语；首次写零净增长等值线（ZNGI），后续可直接用 ZNGI。,,,,site-glossary,2026-12-20
+niche.requirement,requirement niche,requirement niche,response niche,需求生态位,,要求生态位; 需要生态位,niche,Leibold (1995) / Chase & Leibold (2003) 二分框架中与影响生态位（impact niche）相对的一半。,,,,site-glossary,2026-12-20
+niche.impact,impact niche,impact niche,effect niche,影响生态位,,冲击生态位; 撞击生态位,niche,描述物种对资源与环境的瞬时人均效应向量（Leibold 1995）。,,,,site-glossary,2026-12-20
+metric.hypervolume,n-dimensional hypervolume,n-dimensional hypervolume,hypervolume,n 维超体积,超体积,超容量; 超级体积,niche,Hutchinson (1957) 与 Blonder et al. (2014) 核密度超体积方法标准译名。,,,,site-glossary,2026-12-20
+metric.niche_overlap,niche overlap,niche overlap,Schoener's D,生态位重叠度,生态位重叠,生态位重合率,niche,常与生态位等价性检验（niche equivalency test）和相似性检验（niche similarity test）连用（Broennimann et al. 2012）。,,,,site-glossary,2026-12-20
+demography.population,demography,demography,population demography; demographic rates,种群统计学,种群动态; 种群参数,人口学; 人口统计学; 人口动态,population,野生动植物与一般生态学语境严禁用人口学；仅当明确讨论人类社会人口（人地耦合/保护社会科学）时允许用人口学。,,,,site-glossary,2026-12-20
+population.source_sink,source-sink dynamics,source-sink dynamics,source-sink population,源-汇动态,源-汇种群动态,源-汇溢出; 源槽动态; 源沉动态,population,Pulliam (1988)；源种群（source population）满足 λ > 1（r > 0），汇种群（sink population）满足 λ < 1（r < 0）靠迁入维持。,,,,site-glossary,2026-12-20
+population.pseudosink,pseudosink,pseudosink,pseudo-sink,伪汇,,假水槽; 假汇池,population,Watkinson & Sutherland (1995) / Holt (2009)：因过度迁入导致局地密度高于承载力而表观 r < 0，但截断迁入后实际能自我维持的生境。,,,,site-glossary,2026-12-20
+population.allee_effect,Allee effect,Allee effect,component Allee effect; demographic Allee effect,Allee 效应,,阿利效应; 阿里效应,population,国内顶尖期刊（《生物多样性》《生态学报》）高度统一保留英文姓氏作 Allee 效应，不强译阿利效应。,,,,site-glossary,2026-12-20
+population.metapopulation,metapopulation,metapopulation,,集合种群,异质种群,元种群; 超种群,population,大陆生态学首选集合种群（Hanski 体系），绝不按 CS 语境直译为元种群。,,,,site-glossary,2026-12-20
+population.extinction_debt,extinction debt,extinction debt,,灭绝债务,,灭绝欠款; 绝灭赤字,conservation,Tilman et al. (1994) 经典概念，指生境破坏后滞后发生的必然局地灭绝。,,,,site-glossary,2026-12-20
+population.rescue_effect,rescue effect,rescue effect,evolutionary rescue,拯救效应,演化拯救,救援效应; 营救效应,population,Brown & Kodric-Brown (1977) 集合种群拯救效应；evolutionary rescue 译演化拯救。,,,,site-glossary,2026-12-20
+population.carrying_capacity,carrying capacity,carrying capacity,environmental carrying capacity,环境容纳量,环境承载力,携带能力; 搬运能力,population,种群生态学参数 K 首选环境容纳量；区域可持续/政策语境可用环境承载力。,,,,site-glossary,2026-12-20
+population.intrinsic_growth_rate,intrinsic rate of increase,intrinsic rate of increase,intrinsic growth rate,内禀增长率,,内在生长率; 固有增长率,population,区别于局地人均净增长率（per-capita net growth rate）和有限增长率 λ（finite rate of increase）。,,,,site-glossary,2026-12-20
+population.life_history,life history,life history,life-history traits,生活史,,生命历史; 人生史,population,生活史对策（life-history strategy）、生活史性状（life-history traits）。,,,,site-glossary,2026-12-20
+community.competitive_exclusion,competitive exclusion,competitive exclusion,competitive exclusion principle,竞争排斥,竞争排斥原理,竞争排除原理; 竞争驱逐,community,Gause 原理标准译名。,,,,site-glossary,2026-12-20
+community.modern_coexistence,modern coexistence theory,modern coexistence theory,MCT,现代共存理论,,当代并存理论; 现代共生理论,community,Chesson (2000) 框架，核心区分稳定化机制（stabilizing mechanisms，生态位分化）与均等化机制（equalizing mechanisms，适合度差异缩减）。,,,,site-glossary,2026-12-20
+community.fitness_difference,fitness difference,fitness difference,average fitness difference,适合度差异,平均适合度差异,适应度差异; 健身差异,community,演化与共存理论中 fitness 大陆规范首选适合度（非计算机遗传算法里的适应度）。,,,,site-glossary,2026-12-20
+community.facilitation,facilitation,facilitation,positive interaction,种间促进,促进作用,便利化作用; 辅助化,community,生态学正向种间互作（至少一方获益、另一方不受损），常与互利共生（mutualism）并列。,,,,site-glossary,2026-12-20
+community.trophic_cascade,trophic cascade,trophic cascade,,营养级联,营养级联效应,营养瀑布; 食物链瀑布,community,顶级捕食者经中间营养级向底层传递的间接调控效应。,,,,site-glossary,2026-12-20
+community.keystone_species,keystone species,keystone species,,关键种,,基石物种; 拱心石物种,community,Paine (1969) 概念，大陆生态学规范一律译关键种（区分于优势种 dominant species 与奠基种 foundation species）。,,,,site-glossary,2026-12-20
+community.umbrella_species,umbrella species,umbrella species,,伞护种,,保护伞物种; 雨伞物种,conservation,保护生物学代理物种核心概念之一。,,,,site-glossary,2026-12-20
+community.flagship_species,flagship species,flagship species,,旗舰种,,旗帜物种; 招牌物种,conservation,用于公众动员与保护筹资的代表性物种。,,,,site-glossary,2026-12-20
+community.functional_trait,functional trait,functional trait,functional traits,功能性状,,功能特征; 功能特质,community,trait 在生态学与演化生物学一律译性状（形态性状、生活史性状、功能性状）。,,,,site-glossary,2026-12-20
+community.dark_diversity,dark diversity,dark diversity,,暗多样性,,黑暗多样性; 黑色多样性,community,Pärtel et al. (2011) 概念，指属于区域物种库且生境适宜但局地缺失的物种集合。,,,,site-glossary,2026-12-20
+community.ecological_filtering,environmental filtering,environmental filtering,abiotic filtering; ecological filtering,环境过滤,生境过滤,环境筛选器; 生态滤网,community,群落构建机制术语；注意区分纯非生物环境过滤与生物竞争过滤（Cadotte & Tucker 2017）。,,,,site-glossary,2026-12-20
+community.assembly,community assembly,community assembly,,群落构建,,群落组装; 群落装配; 社区组装,community,群落生态学高频核心词，严禁机翻成群落组装或社区组装。,,,,site-glossary,2026-12-20
+conservation.defaunation,defaunation,defaunation,anthropogenic defaunation,动物群丧失,动物区系丧失,去动物化; 脱动物化; 除动物化,conservation,Dirzo et al. (2014) 概念；中文学界统一译动物群丧失或动物区系丧失，忌生硬直译去动物化。,,,,site-glossary,2026-12-20
+conservation.marginalization,ecological marginalization,ecological marginalisation,refugee species,生态边缘化,难民物种,生态边际化,conservation,Kerley et al. (2012) / Britnell et al. (2023) 概念：物种被人类干扰排挤至次优边缘生境。,,,,site-glossary,2026-12-20
+conservation.shifting_baseline,shifting baseline syndrome,shifting baseline syndrome,shifting baselines,基线漂移综合征,基线漂移; 基线偏移,基准线移动症; 移动基线病,conservation,Pauly (1995) 经典概念；中文保护生物学界已约定俗成译基线漂移（属特例，不触发生态位漂移红线）。,,,,site-glossary,2026-12-20
+conservation.rewilding,rewilding,rewilding,trophic rewilding,再野化,营养级再野化,重新野生化; 复野,conservation,大陆保护生态学界统一用再野化。,,,,site-glossary,2026-12-20
+conservation.biodiversity_credit,biodiversity credits,biodiversity credits,biodiversity credit,生物多样性信用,生物多样性信用额,生物多样性学分; 生物多样性积分,conservation,金融与保护政策语境，区别于生物多样性抵消（biodiversity offset）。,,,,site-glossary,2026-12-20
+conservation.culturomics,conservation culturomics,conservation culturomics,,保护文化组学,,保护文化学; 保育文化基因学,conservation,Ladle et al. (2016) 概念，通过数字文本/社媒语料量化公众对自然与物种的认知关注。,,,,site-glossary,2026-12-20
+conservation.novel_ecosystem,novel ecosystem,novel ecosystem,,新型生态系统,,小说生态系统; 新奇生态系统,conservation,Hobbs et al. (2006) 概念，指人类活动导致不可逆重组的新物种组合系统。,,,,site-glossary,2026-12-20
+range.geographic,geographic range,geographical range,species range; range size,地理分布区,分布范围,地理极差; 物种射程,macroecology,多义词消歧：地理分布区（geographic range）区别于统计极差（range = max − min）和耐受幅（tolerance range）。,,,,site-glossary,2026-12-20
+landscape.fragmentation,habitat fragmentation,habitat fragmentation,,生境破碎化,栖息地破碎化,生境碎片化; 栖息地碎裂,landscape,生态学标准术语为生境破碎化（须与生境丧失 habitat loss 严格区分，Fahrig 2003）。,,,,site-glossary,2026-12-20
+evolution.drift,ecological drift,ecological drift,genetic drift,生态漂变,遗传漂变,生态偏移; 遗传偏移,evolution,drift 专指有限种群/群落中的随机波动过程（遗传漂变、生态漂变），与定向 shift（偏移）严格对立。,,,,site-glossary,2026-12-20
+model.sdm_correlative,correlative species distribution model,correlative species distribution model,correlative SDM; ENM,相关性物种分布模型,相关型物种分布模型,关联物种分布模型; 相关生态位模型,methods,基于出现点与环境图层统计拟合，区别于基于生理/能量方程的机制模型（mechanistic SDM）。,,,,site-glossary,2026-12-20
+model.sdm_mechanistic,mechanistic species distribution model,mechanistic species distribution model,process-based SDM,机制性物种分布模型,过程模型,机械物种分布模型; 机械化分布模型,methods,mechanistic 在生态学中一律译机制性/机制模型，严禁机翻为机械模型。,,,,site-glossary,2026-12-20
+detection.false_absence,false absence,false absence,imperfect detection; detection probability,假缺失,不完全检出; 检出率,错误缺席; 虚假缺席,methods,占域模型（occupancy modeling）核心概念：未观测到（non-detection）不等于物种真实未占域（true absence）。,,,,site-glossary,2026-12-20
+methods.occupancy_modeling,occupancy modeling,occupancy modelling,occupancy model,占域模型,占据模型,入住率模型; 占用率模型,methods,MacKenzie et al. (2002) 框架，分离物种真实占域概率 ψ 与调查检出率 p。,,,,site-glossary,2026-12-20
+scale.grain_extent,spatial grain and extent,spatial grain and extent,spatial grain; spatial extent,空间粒度与幅度,空间分辨率与研究范围,空间颗粒度与程度; 空间谷物,landscape,景观生态学尺度双要素：grain（粒度，最小观测单元）与 extent（幅度，总研究边界）。,,,,site-glossary,2026-12-20
+stats.power,statistical power,statistical power,power analysis,统计功效,检验效能,统计力量; 统计功率; 统计权力,methods,多义词消歧：统计功效（1 − β）区别于幂律（power law）与生态学功率/能流。,,,,site-glossary,2026-12-20
+stats.pseudoreplication,pseudoreplication,pseudoreplication,,伪重复,,假复制; 虚假重复,methods,Hurlbert (1984) 经典实验设计陷阱，严禁直译假复制。,,,,site-glossary,2026-12-20
+stats.confounding,confounding variable,confounding variable,confounder,混杂变量,混杂因子,困惑变量; 令人困惑的变量,methods,因果推断核心术语，同时影响暴露与结果的共同原因。,,,,site-glossary,2026-12-20
+stats.hierarchical_model,hierarchical Bayesian model,hierarchical Bayesian model,hierarchical model,层次贝叶斯模型,多层模型,等级贝叶斯模型; 阶级贝叶斯模型,methods,统计生态学标准译法，不用社会学色彩的“等级模型”。,,,,site-glossary,2026-12-20
+stats.autocorrelation,spatial autocorrelation,spatial autocorrelation,,空间自相关,,空间自动关联,methods,地理与宏生态学建模必查假设。,,,,site-glossary,2026-12-20
+niche.niche_breadth,niche breadth,niche breadth,,生态位宽度,,,niche,物种在资源或环境梯度上可利用或耐受的范围宽度，区分广生态位与狭生态位。,,,,site-glossary,2026-12-25
+niche.niche_divergence,niche divergence,niche divergence,,生态位分化,,,niche,不同物种或种群在演化或生态过程中向不同资源/环境空间分异的现象。,,,,site-glossary,2026-12-25
+niche.niche_equivalency_test,niche equivalency test,niche equivalency test,,生态位等价性检验,,生态位等同测试,niche,检验两个物种或类群在环境空间中的现实生态位是否完全等价（Warren et al. 2008）。,,,,site-glossary,2026-12-25
+niche.niche_similarity_test,niche similarity test,niche similarity test,,生态位相似性检验,,,niche,在背景环境可及性约束下，检验两物种生态位相似程度是否显著高于随机预期（Warren et al. 2008）。,,,,site-glossary,2026-12-25
+niche.biotic_filtering,biotic filtering,biotic filtering,,生物过滤,,,niche,竞争、捕食、互利等生物相互作用对局域群落物种组成的筛选过程。,,,,site-glossary,2026-12-25
+niche.limiting_similarity,limiting similarity,limiting similarity,,限制相似性,,,niche,稳定共存的竞争物种在关键生态位轴上所需保持的最小分化程度理论（MacArthur & Levins 1967）。,,,,site-glossary,2026-12-25
+biogeography.species_distribution,species distribution,species distribution,,物种分布,,,biogeography,物种在地理空间中的出现格局及其边界范围，受气候、生境与扩散历史共同制约。,,,,site-glossary,2026-12-25
+biogeography.range_size,range size,range size,,分布区大小,,,biogeography,物种地理分布区所覆盖的面积或占据栅格范围，是濒危等级评估的核心指标之一。,,,,site-glossary,2026-12-25
+biogeography.range_contraction,range contraction,range contraction,,分布区收缩,,,biogeography,因气候变化、生境丧失或人为干扰导致物种历史分布区缩小的过程。,,,,site-glossary,2026-12-25
+biogeography.range_expansion,range expansion,range expansion,,分布区扩张,,,biogeography,物种突破原有分布边界向新适宜生境扩展的地理动态过程。,,,,site-glossary,2026-12-25
+biogeography.range_shift,range shift,range shift,,分布区偏移,,,biogeography,物种分布区随气候变暖等环境变化向高纬度或高海拔整体迁移的格局。,,,,site-glossary,2026-12-25
+biogeography.disjunct_distribution,disjunct distribution,disjunct distribution,,间断分布,,,biogeography,同一分类单元分布于两个或多个被不适宜区阻隔的孤立地理区域的格局。,,,,site-glossary,2026-12-25
+biogeography.evolutionary_distinctiveness,evolutionary distinctiveness,evolutionary distinctiveness,,进化独特性,,,biogeography,衡量物种在系统发育树上所代表的独特演化历史长度的保护优先度指标（ED）。,,,,site-glossary,2026-12-25
+biogeography.phylogenetic_diversity,phylogenetic diversity,phylogenetic diversity,,系统发育多样性,,,biogeography,群落或区域内所有物种在系统发育树上所占分支长度之和（Faith 1992，PD）。,,,,site-glossary,2026-12-25
+biogeography.island_biogeography,island biogeography,island biogeography,,岛屿生物地理学,,,biogeography,研究岛屿及生境斑块面积、隔离度与物种迁入/灭绝动态平衡的经典理论（MacArthur & Wilson 1967）。,,,,site-glossary,2026-12-25
+conservation.conservation_biology,conservation biology,conservation biology,,保护生物学,,,conservation,以维护生物多样性、阻止物种灭绝和恢复生态系统功能为核心目标的交叉学科。,,,,site-glossary,2026-12-25
+conservation.surrogate_species,surrogate species,surrogate species,,替代物种,代理种,,conservation,用于代表更广泛生物群落、生态系统状态或保护目标的替代/代理物种（涵盖伞护种、关键种、旗舰种等）。,,,,site-glossary,2026-12-25
+conservation.indicator_species,indicator species,indicator species,,指示物种,,,conservation,其出现、丰度或健康状况能灵敏反映特定环境条件或生态系统变化特征的物种。,,,,site-glossary,2026-12-25
+conservation.protected_area,protected area,protected area,,保护地,,,conservation,为实现自然生态系统、野生生物及文化价值长期保护而明确划界并依法管理的地理空间（IUCN）。,,,,site-glossary,2026-12-25
+conservation.strict_nature_reserve,strict nature reserve,strict nature reserve,,严格自然保护地,,,conservation,IUCN 保护地分类 Ia 类，实行最严格人为干扰管控、以保存自然生态过程与科研监测为主的保护地。,,,,site-glossary,2026-12-25
+conservation.ecological_redline,ecological redline,ecological redline,,生态保护红线,,,conservation,中国依法划定的具有重要生态功能、必须强制严格保护的国土空间底线区域。,,,,site-glossary,2026-12-25
+conservation.restoration_ecology,restoration ecology,restoration ecology,,恢复生态学,,,conservation,研究退化、受损或被破坏生态系统恢复机制、途径与评估方法的生态学分支。,,,,site-glossary,2026-12-25
+conservation.assisted_migration,assisted migration,assisted migration,,辅助迁移,,,conservation,为应对快速气候变化，人为将物种迁移至其历史分布区外未来气候适宜区的保护干预措施。,,,,site-glossary,2026-12-25
+conservation.ex_situ_conservation,ex situ conservation,ex situ conservation,,迁地保护,,,conservation,在物种自然生境之外（如动物园、植物园、种质库）开展的濒危生物繁育与保藏措施。,,,,site-glossary,2026-12-25
+conservation.in_situ_conservation,in situ conservation,in situ conservation,,就地保护,,,conservation,在物种原生生境和自然生态系统中维持其可存活种群的根本性保护方式。,,,,site-glossary,2026-12-25
+conservation.genetic_rescue,genetic rescue,genetic rescue,,遗传救援,,,conservation,通过引入外来遗传个体增加小种群遗传多样性、缓解近交衰退并提升种群适合度的措施。,,,,site-glossary,2026-12-25
+conservation.minimum_viable_population,minimum viable population,minimum viable population,,最小可存活种群,,,conservation,在给定时间尺度内能够以较高概率抵御随机波动而持续存活的最小种群规模（MVP）。,,,,site-glossary,2026-12-25
+conservation.effective_population_size,effective population size,effective population size,,有效种群大小,,,conservation,与实际种群具有相同遗传漂变速率或近交增率的理想种群规模（Ne）。,,,,site-glossary,2026-12-25
+conservation.population_viability_analysis,population viability analysis,population viability analysis,,种群生存力分析,,,conservation,整合种群统计参数与环境随机性、定量预测物种灭绝风险与评估管理方案的建模方法（PVA）。,,,,site-glossary,2026-12-25
+conservation.conservation_translocation,conservation translocation,conservation translocation,,保护性易地,保护易地,保护搬迁,conservation,出于保护目的将生物个体人为迁移并释放至目标区域，涵盖重引入、强化补充与辅助迁移（IUCN 2013）。,,,,site-glossary,2026-12-25
+conservation.human_wildlife_coexistence,human-wildlife coexistence,human-wildlife coexistence,,人兽共存,,,conservation,人类与野生动物在同一景观中实现可持续、低冲突且社会可接受的长期共处状态。,,,,site-glossary,2026-12-25
+policy.kunming_montreal_global_biodiversity_framework,Kunming-Montreal Global Biodiversity Framework,Kunming-Montreal Global Biodiversity Framework,,昆明-蒙特利尔全球生物多样性框架,昆蒙框架,,policy,《生物多样性公约》第十五次缔约方大会（COP15）通过的 2030 年全球生物多样性行动框架（KMGBF）。,,,,site-glossary,2026-12-25
+policy.biodiversity_target,biodiversity target,biodiversity target,,生物多样性目标,,,policy,国家或国际保护政策中设定的可量化生物多样性保护与恢复行动指标（如 30×30 目标）。,,,,site-glossary,2026-12-25
+policy.area_based_conservation,area-based conservation,area-based conservation,,基于区域的保护,就地空间保护,,policy,通过划定保护地及 OECMs 等明确地理边界实施的长期就地保护措施。,,,,site-glossary,2026-12-25
+policy.nature_positive,nature-positive,nature-positive,,自然向好,,自然阳性; 自然正面,policy,指遏制并扭转生物多样性丧失、实现自然生态系统净增益的全球政策愿景。,,,,site-glossary,2026-12-25
+policy.ecosystem_integrity,ecosystem integrity,ecosystem integrity,,生态系统完整性,,生态系统诚信,policy,衡量生态系统结构、组成与生态过程保持自然演替与自维持能力的综合指标。,,,,site-glossary,2026-12-25
+policy.ecosystem_services,ecosystem services,ecosystem services,,生态系统服务,,,policy,人类直接或间接从生态系统获得的供给、调节、支持与文化惠益（MA 2005）。,,,,site-glossary,2026-12-25
+policy.nature_contribution_to_people,Nature's Contributions to People,Nature's Contributions to People,NCP; nature contribution to people,自然对人类的贡献,,,policy,IPBES 提出的广义概念框架（NCP），涵盖自然对人类生活质量的正向与负向贡献及多元文化价值。,,,,site-glossary,2026-12-25
+policy.environmental_impact_assessment,environmental impact assessment,environmental impact assessment,,环境影响评价,环评,环境冲击评估,policy,在建设项目立项实施前对其可能造成的生态环境影响进行预测、评估与减缓设计的法定程序（EIA）。,,,,site-glossary,2026-12-25
+policy.strategic_environmental_assessment,strategic environmental assessment,strategic environmental assessment,,战略环境评价,,,policy,在政策、规划与计划宏观决策阶段开展的系统性环境与生态影响评价（SEA）。,,,,site-glossary,2026-12-25
+statistics.species_distribution_model,species distribution model,species distribution model,,物种分布模型,,,statistics,利用物种出现记录与环境变量拟合生境适宜度并预测空间分布格局的统计/机器学习模型（SDM）。,,,,site-glossary,2026-12-25
+statistics.occupancy_model,occupancy model,occupancy model,,占域模型,,,statistics,显式分离生态占据过程与不完全观测探测过程的层级统计模型（MacKenzie et al. 2002）。,,,,site-glossary,2026-12-25
+statistics.detection_probability,detection probability,detection probability,,探测概率,,,statistics,在物种实际占据某位点的条件下，单次调查成功探测到该物种的条件概率。,,,,site-glossary,2026-12-25
+statistics.imperfect_detection,imperfect detection,imperfect detection,,不完全探测,,,statistics,野外调查中因物种隐蔽性、观测条件或努力量不足导致漏检（假阴性）的普遍现象。,,,,site-glossary,2026-12-25
+statistics.hierarchical_model,hierarchical model,hierarchical model,,层级模型,,,statistics,将潜在生态状态过程与观测误差过程分层耦合建模的概率统计框架。,,,,site-glossary,2026-12-25
+statistics.generalized_linear_model,generalized linear model,generalized linear model,,广义线性模型,,,statistics,通过连接函数将指数族响应变量期望与线性预测子关联的统计模型（GLM）。,,,,site-glossary,2026-12-25
+statistics.generalized_additive_model,generalized additive model,generalized additive model,,广义加性模型,,,statistics,利用平滑函数刻画响应变量与协变量之间非线性关系的广义线性扩展模型（GAM）。,,,,site-glossary,2026-12-25
+statistics.zero_inflated_model,zero-inflated model,zero-inflated model,,零膨胀模型,,,statistics,将过多零值分解为结构性零与计数过程采样零两部分的混合分布模型（ZIP/ZINB）。,,,,site-glossary,2026-12-25
+statistics.hurdle_model,hurdle model,hurdle model,,障碍模型,,,statistics,分两阶段分别建模出现/未出现（二项过程）及正值丰度（截断计数过程）的统计模型。,,,,site-glossary,2026-12-25
+statistics.temporal_autocorrelation,temporal autocorrelation,temporal autocorrelation,,时间自相关,,,statistics,时间序列生态观测值在不同时间滞后步长之间存在非独立相关的统计特征。,,,,site-glossary,2026-12-25
+statistics.moran_s_i,Moran's I,Moran's I,,莫兰指数,Moran's I 空间自相关指数,,statistics,度量空间数据全局或局部空间自相关程度与聚集格局的经典统计量。,,,,site-glossary,2026-12-25
+statistics.conditional_autoregressive_model,conditional autoregressive model,conditional autoregressive model,,条件自回归模型,CAR 模型,,statistics,用于刻画面状或栅格空间邻接依赖结构的贝叶斯与空间统计先验模型（CAR）。,,,,site-glossary,2026-12-25
+statistics.generalized_dissimilarity_modelling,generalized dissimilarity modeling,generalized dissimilarity modelling,,广义相异性模型,GDM,,statistics,分析群落物种组成相异性随环境梯度与地理距离非线性变化关系的非线性矩阵回归模型（Ferrier et al. 2007）。,,,,site-glossary,2026-12-25
+statistics.structural_equation_model,structural equation model,structural equation model,,结构方程模型,SEM,,statistics,整合路径分析与潜变量测量模型、用于检验多变量生态因果网络假设的统计框架。,,,,site-glossary,2026-12-25
+statistics.causal_inference,causal inference,causal inference,,因果推断,,,statistics,在观测或准实验数据中识别混杂偏倚并估计干预对生态结果真实因果效应的方法体系。,,,,site-glossary,2026-12-25
+statistics.directed_acyclic_graph,directed acyclic graph,directed acyclic graph,,有向无环图,,,statistics,以有向无环节点与边显式表达变量间因果假设、用于识别混杂与碰撞因子的图模型（DAG）。,,,,site-glossary,2026-12-25
+statistics.counterfactual,counterfactual,counterfactual,,反事实,,,statistics,在未施加特定保护干预或扰动的假设情景下，研究对象本应出现的潜在对照结果。,,,,site-glossary,2026-12-25
+statistics.random_effect,random effect,random effect,,随机效应,,,statistics,混合效应模型中用于刻画群组、样地或个体间随机变异与非独立结构的参数分量。,,,,site-glossary,2026-12-25
+statistics.latent_variable,latent variable,latent variable,,潜变量,,,statistics,无法直接观测、需通过多个可观测指标或层级结构间接推断的潜在生态状态变量。,,,,site-glossary,2026-12-25
+statistics.posterior_predictive_check,posterior predictive check,posterior predictive check,,后验预测检验,PPC,,statistics,通过对比贝叶斯模型后验预测分布生成的数据与真实观测数据来诊断模型拟合优度的方法。,,,,site-glossary,2026-12-25
+statistics.credible_interval,credible interval,credible interval,,可信区间,,,statistics,贝叶斯推断中基于后验分布给出参数以特定概率落入的区间估计（区分于频率学派置信区间）。,,,,site-glossary,2026-12-25
+statistics.prior_distribution,prior distribution,prior distribution,,先验分布,,,statistics,贝叶斯统计中在结合新观测数据之前对模型参数不确定性的概率先验表达。,,,,site-glossary,2026-12-25
+statistics.likelihood,likelihood,likelihood,,似然,,,statistics,给定观测数据时，将概率模型视为参数函数的似然度度量，是最大似然与贝叶斯推断的核心。,,,,site-glossary,2026-12-25
+spatial.landscape_ecology,landscape ecology,landscape ecology,,景观生态学,,,spatial,研究异质性景观空间格局与生态过程相互作用及尺度效应的生态学分支。,,,,site-glossary,2026-12-25
+spatial.landscape_connectivity,landscape connectivity,landscape connectivity,,景观连通性,,,spatial,景观格局促进或阻碍物种在资源斑块间移动与基因交流的综合程度。,,,,site-glossary,2026-12-25
+spatial.functional_connectivity,functional connectivity,functional connectivity,,功能连通性,,,spatial,结合特定物种扩散能力与行为响应所度量的景观实际连通水平。,,,,site-glossary,2026-12-25
+spatial.structural_connectivity,structural connectivity,structural connectivity,,结构连通性,,,spatial,仅依据生境斑块空间几何邻接与物理连续性而不考虑物种行为的连通度度量。,,,,site-glossary,2026-12-25
+spatial.habitat_corridor,habitat corridor,habitat corridor,,生境廊道,,,spatial,连接被基质分隔的孤立生境斑块、供野生动物迁徙与扩散的线状或带状适宜生境。,,,,site-glossary,2026-12-25
+spatial.stepping_stone,stepping stone,stepping stone,,生态踏脚石,,,spatial,散布在基质中、虽不连续但可为扩散个体提供中转停歇的小型生境斑块。,,,,site-glossary,2026-12-25
+spatial.core_habitat,core habitat,core habitat,,核心生境,,,spatial,生境斑块内部远离边缘干扰、维持典型微气候与敏感物种繁殖的关键核心区。,,,,site-glossary,2026-12-25
+spatial.edge_effect,edge effect,edge effect,,边缘效应,,,spatial,生境斑块与相邻基质交界处因微气候、捕食与干扰改变所引发的生态特征梯度变化。,,,,site-glossary,2026-12-25
+spatial.fragmentation_threshold,fragmentation threshold,fragmentation threshold,,破碎化阈值,,,spatial,生境面积缩减或斑块隔离超过某一临界比例后，种群存活率或连通性发生非线性骤降的拐点。,,,,site-glossary,2026-12-25
+spatial.least_cost_path,least-cost path,least-cost path,,最小成本路径,,,spatial,基于景观阻力面计算连接源地与目标斑块累积移动成本最低的潜在扩散路径（LCP）。,,,,site-glossary,2026-12-25
+spatial.circuit_theory,circuit theory,circuit theory,,电路理论,,,spatial,借用随机游走与电流网络类比，量化景观多路径连通性与扩散瓶颈的建模方法（McRae et al. 2008）。,,,,site-glossary,2026-12-25
+spatial.resistance_surface,resistance surface,resistance surface,,阻力面,,,spatial,以栅格像元赋值表征景观特征对特定物种移动阻碍强度的空间代价图层。,,,,site-glossary,2026-12-25
+spatial.remote_sensing,remote sensing,remote sensing,,遥感,,,spatial,利用卫星、航空或无人机传感器在不直接接触地表条件下获取生态与环境时空信息的技术。,,,,site-glossary,2026-12-25
+spatial.land_cover_classification,land-cover classification,land-cover classification,,土地覆盖分类,,,spatial,依据遥感光谱、纹理与物候特征将地表划分为森林、草地、湿地等覆被类型的解译过程。,,,,site-glossary,2026-12-25
+spatial.normalized_difference_vegetation_index,normalized difference vegetation index,normalized difference vegetation index,,归一化植被指数,,,spatial,由近红外与红光波段反射率归一化差值构建的植被绿度与生长活力指标（NDVI）。,,,,site-glossary,2026-12-25
+spatial.species_area_relationship,species-area relationship,species-area relationship,,种-面积关系,SAR,,spatial,描述物种丰富度随取样或岛屿面积增大而单调递增的经典生物地理学规律（常呈幂函数形式）。,,,,site-glossary,2026-12-25
+community.species_richness,species richness,species richness,,物种丰富度,,,community,特定群落、样方或地理区域内所包含的物种总数，是最基础的 α 多样性度量。,,,,site-glossary,2026-12-25
+community.species_evenness,species evenness,species evenness,,物种均匀度,,,community,群落中各物种个体多度或生物量分布的相对均匀程度。,,,,site-glossary,2026-12-25
+community.species_turnover,species turnover,species turnover,,物种周转,,,community,物种组成沿空间梯度或时间序列发生替换更迭的动态分量（区分于嵌套组分）。,,,,site-glossary,2026-12-25
+community.beta_diversity,beta diversity,beta diversity,,β多样性,,,community,不同生境、群落或时空样点之间物种组成的相异性或更替程度。,,,,site-glossary,2026-12-25
+community.alpha_diversity,alpha diversity,alpha diversity,,α多样性,,,community,单个群落或局域生境内部的物种多样性水平（涵盖丰富度与均匀度）。,,,,site-glossary,2026-12-25
+community.gamma_diversity,gamma diversity,gamma diversity,,γ多样性,,,community,较大地理区域或整个景观尺度上所有生境汇集的总物种多样性。,,,,site-glossary,2026-12-25
+community.functional_diversity,functional diversity,functional diversity,,功能多样性,,,community,群落内物种功能性状的数值范围、分布与变异程度，直接关联生态系统过程。,,,,site-glossary,2026-12-25
+community.functional_richness,functional richness,functional richness,,功能丰富度,,,community,群落中所有物种在多维功能性状空间内所占据的凸包体积或范围大小（FRic）。,,,,site-glossary,2026-12-25
+community.functional_evenness,functional evenness,functional evenness,,功能均匀度,,,community,物种多度在多维功能性状空间最小生成树上的分布均匀程度（FEve）。,,,,site-glossary,2026-12-25
+community.functional_dispersion,functional dispersion,functional dispersion,,功能离散度,,,community,以多度加权的各物种到群落性状空间质心的平均距离（FDis）。,,,,site-glossary,2026-12-25
+community.trait_space,trait space,trait space,,性状空间,,,community,由多个连续或分类功能性状轴共同张成的多维几何空间，用于量化群落功能结构。,,,,site-glossary,2026-12-25
+community.phylogenetic_signal,phylogenetic signal,phylogenetic signal,,系统发育信号,,,community,亲缘关系较近的物种在特定性状或生态位特征上比随机预期更相似的统计趋势。,,,,site-glossary,2026-12-25
+community.food_web,food web,food web,,食物网,,,community,刻画群落内生产者、消费者与分解者之间错综复杂营养级取食关系的网络结构。,,,,site-glossary,2026-12-25
+community.enemy_release,enemy release,enemy release,,天敌释放,,,community,外来物种引入新分布区后摆脱原产地专性天敌制约、从而获得竞争与扩张优势的假说。,,,,site-glossary,2026-12-25
+community.interspecific_competition,interspecific competition,interspecific competition,,种间竞争,,,community,不同物种个体因共同利用有限资源（食物、空间、光照等）而产生的负向相互作用。,,,,site-glossary,2026-12-25
+community.mutualism,mutualism,mutualism,,互利共生,,,community,相互作用的两个物种均能从共生或协同关系中获得适合度净收益的生态互作。,,,,site-glossary,2026-12-25
+community.pollination_network,pollination network,pollination network,,传粉网络,,,community,以植物与传粉动物为两类节点、以访花传粉关系为连边构成的二分互惠生态网络。,,,,site-glossary,2026-12-25
+ecosystem.ecosystem_ecology,ecosystem ecology,ecosystem ecology,,生态系统生态学,,,ecosystem,研究生物群落与非生物环境之间能量流动、物质循环及功能动态的生态学核心分支。,,,,site-glossary,2026-12-25
+ecosystem.primary_production,primary production,primary production,,初级生产力,,,ecosystem,自养生物通过光合或化能合成作用固定太阳能并合成有机物的生态过程与速率。,,,,site-glossary,2026-12-25
+ecosystem.net_primary_production,net primary production,net primary production,,净初级生产力,,,ecosystem,总初级生产力扣除植物自身自养呼吸消耗后，可供生长与高营养级利用的净有机碳量（NPP）。,,,,site-glossary,2026-12-25
+ecosystem.gross_primary_production,gross primary production,gross primary production,,总初级生产力,,,ecosystem,生态系统自养生物在单位时间单位面积内通过光合作用固定的总碳量（GPP）。,,,,site-glossary,2026-12-25
+ecosystem.ecosystem_respiration,ecosystem respiration,ecosystem respiration,,生态系统呼吸,,,ecosystem,生态系统内植物自养呼吸与土壤及动物异养呼吸释放二氧化碳的总和（ER/Reco）。,,,,site-glossary,2026-12-25
+ecosystem.carbon_stock,carbon stock,carbon stock,,碳储量,,,ecosystem,特定时间点生态系统植被、枯落物与土壤等碳库中储存的有机碳总量。,,,,site-glossary,2026-12-25
+ecosystem.carbon_sequestration,carbon sequestration,carbon sequestration,,碳固存,,,ecosystem,生态系统通过生物与地球化学过程从大气中持续吸收并长期封存碳的能力与通量。,,,,site-glossary,2026-12-25
+ecosystem.nutrient_cycling,nutrient cycling,nutrient cycling,,养分循环,,,ecosystem,氮、磷、钾等关键生命元素在生物群落、土壤与大气之间的吸收、归还与转化循环。,,,,site-glossary,2026-12-25
+ecosystem.ecological_stoichiometry,ecological stoichiometry,ecological stoichiometry,,生态化学计量学,,,ecosystem,研究生态系统中碳、氮、磷等多元素比例平衡及其对生物生长和物质循环调控机制的学科。,,,,site-glossary,2026-12-25
+ecosystem.disturbance_regime,disturbance regime,disturbance regime,,干扰制度,,,ecosystem,区域内火烧、放牧、洪涝等自然或人为干扰的频率、强度、季节性与空间尺度综合特征。,,,,site-glossary,2026-12-25
+ecosystem.resilience,resilience,resilience,,韧性,,,ecosystem,Holling 生态韧性指系统跨越稳态阈值前吸收扰动并维持关键结构与功能的能力，区别于扰动后恢复至原平衡态的速率或时间（工程恢复力）。,,,,site-glossary,2026-12-25
+ecosystem.resistance,resistance,resistance,,抵抗力,,,ecosystem,生态系统在面对外界扰动时保持原有状态不发生显著改变的抗干扰能力。,,,,site-glossary,2026-12-25
+ecosystem.alternative_stable_state,alternative stable state,alternative stable state,,替代稳定态,,,ecosystem,在相同外部环境条件下，生态系统因历史路径或扰动幅度不同而可稳定维持的多种截然不同状态。,,,,site-glossary,2026-12-25
+ecosystem.tipping_point,tipping point,tipping point,,临界转折点,,,ecosystem,系统受微小持续胁迫跨越临界阈值后，触发非线性加速跃迁且难以逆转的突变点。,,,,site-glossary,2026-12-25
+ecosystem.regime_shift,regime shift,regime shift,,状态转变,,,ecosystem,生态系统结构、主导物种与关键反馈机制在较短时间内发生大规模、持久性突变的稳态转换。,,,,site-glossary,2026-12-25
+ecosystem.ecological_restoration,ecological restoration,ecological restoration,,生态修复,,,ecosystem,通过人工辅助或自然恢复手段，协助受损或退化生态系统恢复健康、完整性与可持续性的实践。,,,,site-glossary,2026-12-25
+ecosystem.invasive_alien_species,invasive alien species,invasive alien species,,外来入侵种,,,ecosystem,经人为或自然途径引入非原生分布区、迅速定殖扩散并对当地生物多样性或生态功能造成危害的物种（IAS）。,,,,site-glossary,2026-12-25
+ecosystem.biological_invasion,biological invasion,biological invasion,,生物入侵,,,ecosystem,外来物种跨越地理阻隔进入新区域并完成引入、定殖、扩散及产生生态影响的全过程。,,,,site-glossary,2026-12-25
+ecosystem.ecosystem_multifunctionality,ecosystem multifunctionality,ecosystem multifunctionality,,生态系统多功能性,,,ecosystem,生态系统同时维持初级生产、碳固存、养分循环等多项生态功能与服务的综合能力（EMF）。,,,,site-glossary,2026-12-25
+culturomics.human_wildlife_conflict,human-wildlife conflict,human-wildlife conflict,,人兽冲突,人与野生动物冲突,,culturomics,野生动物活动与人类生计、财产或安全产生负向交互并引发保护管理矛盾的现象（HWC）。,,,,site-glossary,2026-12-25
+culturomics.human_wildlife_interaction,human-wildlife interaction,human-wildlife interaction,,人与野生动物互作,人兽互作,,culturomics,涵括冲突、中立共处与正向共存等全谱系的人类与野生动物空间及行为交互关系。,,,,site-glossary,2026-12-25
+culturomics.environmental_justice,environmental justice,environmental justice,,环境正义,,,culturomics,关注环境风险、保护成本与自然惠益在不同社会群体间公平分配及参与决策权的议题。,,,,site-glossary,2026-12-25
+culturomics.local_ecological_knowledge,local ecological knowledge,local ecological knowledge,,地方生态知识,,,culturomics,当地社区在长期生产生活与资源利用实践中积累的关于物种、生境与气候变化的经验性知识（LEK）。,,,,site-glossary,2026-12-25
+culturomics.traditional_ecological_knowledge,traditional ecological knowledge,traditional ecological knowledge,,传统生态知识,,,culturomics,原住民及地方社区代际传承、与文化信仰和生计紧密耦合的生态系统认知与管理知识体系（TEK）。,,,,site-glossary,2026-12-25
+culturomics.citizen_science,citizen science,citizen science,,公民科学,,,culturomics,公众志愿者参与物种观测记录、生态监测与数据采集的协同科学研究范式。,,,,site-glossary,2026-12-25
+culturomics.social_ecological_system,social-ecological system,social-ecological system,,社会—生态系统,,,culturomics,人类社会制度、经济文化与自然生态系统紧密耦合、双向反馈演化的复杂适应系统（SES）。,,,,site-glossary,2026-12-25
+culturomics.ecosystem_disservices,ecosystem disservices,ecosystem disservices,,生态系统负效应,,,culturomics,生态系统过程或野生生物给人类带来的负向影响，如农作物损毁、人畜共患病传播等。,,,,site-glossary,2026-12-25
+culturomics.wildlife_trade,wildlife trade,wildlife trade,,野生动物贸易,,,culturomics,涵盖合法监管与非法盗猎走私的野生动植物及其制品的国内与跨境交易活动。,,,,site-glossary,2026-12-25

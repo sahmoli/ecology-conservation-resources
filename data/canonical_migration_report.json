@@ -1,7 +1,7 @@
 {
   "counts": {
     "conference": 28,
-    "glossary_sense": 142,
+    "glossary_sense": 185,
     "grant": 66,
     "journal": 70,
     "journal_cfp": 15,
@@ -9,11 +9,11 @@
     "seminar_talk": 4,
     "standard": 55
   },
-  "generated_at_utc": "2026-12-28T10:00:24Z",
-  "record_count": 400,
-  "release_id": "v2027.1.1",
+  "generated_at_utc": "2027-01-01T00:00:00Z",
+  "record_count": 443,
+  "release_id": "v2027.1.2-candidate",
   "schema_version": "eco-resources-canonical-migration/v1",
-  "source_commit": "6d228e50d9ab694591995561be076f56139bb417",
+  "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e",
   "sources": [
     {
       "canonical_count": 66,
@@ -304,7 +304,7 @@
       }
     },
     {
-      "canonical_count": 142,
+      "canonical_count": 185,
       "canonical_id_prefix": "glossary_sense:",
       "field_mapping": {
         "accessed_at": "unavailable in native record -> unknown",
@@ -323,14 +323,14 @@
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "glossary_sense",
-      "source_count": 142,
+      "source_count": 185,
       "source_id_field": "sense_id",
       "source_path": "data/glossary/glossary.json#entries",
       "unknown_counts": {
-        "accessed_at": 142,
+        "accessed_at": 185,
         "content_hash": 0,
         "id": 0,
-        "official_url": 142,
+        "official_url": 185,
         "provenance": 0,
         "release_id": 0,
         "resource_type": 0,

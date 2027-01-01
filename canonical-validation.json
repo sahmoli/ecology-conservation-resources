@@ -1,0 +1,91 @@
+{
+  "checks": {
+    "content_hashes": {
+      "ok": true
+    },
+    "release_binding": {
+      "ok": true
+    },
+    "required_fields": {
+      "ok": true
+    },
+    "rights_provenance_review": {
+      "ok": true
+    },
+    "unique_ids": {
+      "ok": true
+    }
+  },
+  "counts": {
+    "conference": 28,
+    "glossary_sense": 185,
+    "grant": 66,
+    "journal": 70,
+    "journal_cfp": 15,
+    "seminar_series": 20,
+    "seminar_talk": 4,
+    "standard": 55
+  },
+  "record_count": 443,
+  "release_id": "v2027.1.2-candidate",
+  "source_id_parity": {
+    "data/conferences.json": {
+      "expected": 28,
+      "extra": [],
+      "missing": [],
+      "observed": 28,
+      "ok": true
+    },
+    "data/glossary/glossary.json#entries": {
+      "expected": 185,
+      "extra": [],
+      "missing": [],
+      "observed": 185,
+      "ok": true
+    },
+    "data/grants.json": {
+      "expected": 66,
+      "extra": [],
+      "missing": [],
+      "observed": 66,
+      "ok": true
+    },
+    "data/journal-cfps.csv": {
+      "expected": 15,
+      "extra": [],
+      "missing": [],
+      "observed": 15,
+      "ok": true
+    },
+    "data/journals.json": {
+      "expected": 70,
+      "extra": [],
+      "missing": [],
+      "observed": 70,
+      "ok": true
+    },
+    "data/seminars.json#series": {
+      "expected": 20,
+      "extra": [],
+      "missing": [],
+      "observed": 20,
+      "ok": true
+    },
+    "data/seminars.json#upcoming_talks": {
+      "expected": 4,
+      "extra": [],
+      "missing": [],
+      "observed": 4,
+      "ok": true
+    },
+    "data/standards/standards.json": {
+      "expected": 55,
+      "extra": [],
+      "missing": [],
+      "observed": 55,
+      "ok": true
+    }
+  },
+  "status": "passed",
+  "unknown_policy": "unknown/unavailable values remain explicit and are not promoted to verified facts"
+}

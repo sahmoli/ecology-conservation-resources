@@ -1,3 +1,14 @@
+## [2027.1.2-candidate] - 2027-01-01
+
+### Changed
+- Owner-approved glossary policy B promotes the 185-sense `juanli.me` site snapshot to the canonical candidate release.
+- Preserved the prior 142-sense `v2027.1.1` glossary at `data/glossary/archive/v2027.1.1/glossary.json` and in Git history.
+- Rebuilt the lossless canonical layer at 443 records and regenerated Schema.org, DCAT 3, and PROV metadata sidecars.
+
+### Governance
+- Candidate publication remains pending owner acceptance. No push or deployment was performed.
+- Rights and provenance unavailable in the site snapshot remain explicit `unknown`.
+
 ## [2026-12-31] - Baseline governance and release gate
 
 ### Added

@@ -33,6 +33,11 @@ def source_bound(path: str) -> bool:
 
 
 def format_for(path: str) -> str:
+    # Keep output stable across Python/mimetypes databases used by local and CI runners.
+    explicit = {".md": "text/markdown", ".json": "application/json", ".jsonld": "application/ld+json", ".csv": "text/csv", ".tsv": "text/tab-separated-values", ".ics": "text/calendar", ".txt": "text/plain", ".yaml": "application/yaml", ".yml": "application/yaml", ".xml": "application/xml"}
+    suffix = Path(path).suffix.lower()
+    if suffix in explicit:
+        return explicit[suffix]
     mime, _ = mimetypes.guess_type(path)
     return mime or "application/octet-stream"
 

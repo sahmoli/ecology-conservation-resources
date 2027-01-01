@@ -21,7 +21,7 @@ This repository is the public, versioned data source for the Ecology & Conservat
 
 ## Canonical migration
 
-`data/resource.schema.json` defines the target record contract. The current candidate has completed a lossless migration of 400 records into `data/canonical_records.json`, with stable IDs, source and rights states, provenance, release identity, content hashes, and a field-level migration report. Existing module files remain in their native shapes and are retained as the original inputs. No native record was overwritten. Website parity and browser-level page/download checks remain external gates.
+`data/resource.schema.json` defines the target record contract. The current `v2027.1.2-candidate` has completed a lossless migration of 443 records into `data/canonical_records.json`, with stable IDs, source and rights states, provenance, release identity, content hashes, and a field-level migration report. Existing module files remain in their native shapes and are retained as the original inputs. The 185-sense site glossary snapshot is the owner-approved choice B candidate input. The prior 142-sense `v2027.1.1` glossary is preserved under `data/glossary/archive/v2027.1.1/` and its immutable Git tag. No native record was overwritten. Website parity and browser-level page/download checks remain external gates.
 
 ## Release workflow
 
