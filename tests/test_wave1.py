@@ -33,7 +33,7 @@ class Wave1HardeningTests(unittest.TestCase):
             self.assertEqual(rights["expression"], "unknown")
 
     def test_standards_license_mappings(self):
-        for lic in ("CC_BY_4_0", "CC0_OR_CC_BY", "MIT_OR_APACHE_2", "CC_BY_SA"):
+        for lic in ("CC_BY_4_0", "CC0_OR_CC_BY", "MIT_OR_APACHE_2", "CC_BY_SA", "LicenseRef-UN-Public-Domain-Official-Decision", "UN/CBD Public Document", "UN-CBD"):
             rights, status = build_canonical_records.rights_state({"source_license": lic, "official_url": "https://example.org"}, None, "data/standards/standards.json")
             self.assertEqual(status, "known", lic)
             self.assertTrue(rights["url"].startswith("https://"), lic)
@@ -48,7 +48,19 @@ class Wave1HardeningTests(unittest.TestCase):
         receipt = validate_wave1.validate(ROOT)
         self.assertEqual(receipt["status"], "passed")
         metadata = json.loads((ROOT / "data/exports/citation-export.json").read_text(encoding="utf-8"))
-        self.assertEqual(metadata["included_count"] + metadata["omitted_count"], 400)
+        self.assertEqual(metadata["included_count"] + metadata["omitted_count"], 410)
+        glossary = json.loads((ROOT / "data/glossary/glossary.json").read_text(encoding="utf-8"))["entries"]
+        by_id = {e["sense_id"]: e for e in glossary}
+        for sid, variant in (
+            ("population.allee_effect", "阿利效应"),
+            ("niche.ecological", "生态龛"),
+            ("niche.realized", "实现生态位"),
+            ("community.flagship_species", "旗舰物种"),
+            ("landscape.fragmentation", "生境碎片化"),
+            ("stats.hierarchical_model", "等级贝叶斯模型"),
+        ):
+            self.assertIn(variant, by_id[sid]["zh_alt"])
+            self.assertNotIn(variant, by_id[sid]["pitfall_zh"])
         bib_text = (ROOT / "data/exports/citations.bib").read_text(encoding="utf-8")
         ris_text = (ROOT / "data/exports/citations.ris").read_text(encoding="utf-8")
         self.assertNotIn("@article{", bib_text)

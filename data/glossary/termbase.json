@@ -2,15 +2,6 @@
   "ecoterm_commit": "3bc1c958e83ea590c69b7b9e6642ccc75c3fddb0",
   "entries": [
     {
-      "authority_links": [
-        {
-          "en_description": "fit of a species living under specific environmental conditions.",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q172861",
-          "wikidata_qid": "Q172861",
-          "zh": "生态位"
-        }
-      ],
       "context": "大陆生态学界统一用生态位；港台旧译生态龛仅在引述历史文献时注明。",
       "domain": "niche",
       "en_alt": [
@@ -19,7 +10,6 @@
       "en_uk": "ecological niche",
       "en_us": "ecological niche",
       "forbidden_zh": [
-        "生态龛",
         "生态利基"
       ],
       "foundational_dois": [
@@ -30,22 +20,11 @@
           "year": 1957
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2024259"
-        ],
-        "style_forms": []
-      },
       "sense_id": "niche.ecological",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q172861",
-      "zh_alt": [],
+      "zh_alt": [
+        "生态龛"
+      ],
       "zh_pref": "生态位"
     },
     {
@@ -93,7 +72,6 @@
       "en_uk": "realised niche",
       "en_us": "realized niche",
       "forbidden_zh": [
-        "实现生态位",
         "已实现生态位"
       ],
       "foundational_dois": [
@@ -116,7 +94,8 @@
       "sense_id": "niche.realized",
       "source_id": "ecology-core",
       "zh_alt": [
-        "实际生态位"
+        "实际生态位",
+        "实现生态位"
       ],
       "zh_pref": "现实生态位"
     },
@@ -124,14 +103,6 @@
       "applies_when": [
         "利用的环境条件改变",
         "环境空间中的位置变化"
-      ],
-      "authority_links": [
-        {
-          "en_description": "ecological process",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q111535781",
-          "wikidata_qid": "Q111535781"
-        }
       ],
       "context": "shift 译偏移；漂移/漂变专指随机过程 drift（遗传漂变、生态漂变）。",
       "contrast_with": [
@@ -173,7 +144,6 @@
       ],
       "sense_id": "niche.shift",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q111535781",
       "zh_alt": [],
       "zh_pref": "生态位偏移"
     },
@@ -197,14 +167,6 @@
       "zh_pref": "生态位截断"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "concept in ecology",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q111535774",
-          "wikidata_qid": "Q111535774"
-        }
-      ],
       "context": "系统发育生态位保守性译为 phylogenetic niche conservatism。",
       "domain": "niche",
       "en_alt": [],
@@ -224,7 +186,6 @@
       ],
       "sense_id": "niche.conservatism",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q111535774",
       "zh_alt": [
         "生态位保守"
       ],
@@ -286,14 +247,6 @@
       "zh_pref": "格林奈尔生态位"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "Ecological niche",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q5367893",
-          "wikidata_qid": "Q5367893"
-        }
-      ],
       "context": "对应局域群落中的营养功能位与消耗性资源互作（bionomic variables）传统。",
       "domain": "niche",
       "en_alt": [],
@@ -307,7 +260,6 @@
       ],
       "sense_id": "niche.eltonian",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q5367893",
       "zh_alt": [
         "Elton 生态位"
       ],
@@ -497,14 +449,6 @@
         "两个生态位的共享程度",
         "未指定相似性指标"
       ],
-      "authority_links": [
-        {
-          "en_description": "concept in ecology",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q110527597",
-          "wikidata_qid": "Q110527597"
-        }
-      ],
       "context": "泛指两个生态位的共享程度时首选生态位重叠。常与生态位等价性检验和相似性检验连用（Broennimann et al. 2012）。",
       "contrast_with": [
         "metric.schoener_d"
@@ -542,18 +486,6 @@
           "year": 1968
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2022289"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "metric.schoener_d",
         "niche.niche_breadth",
@@ -562,7 +494,6 @@
       ],
       "sense_id": "metric.niche_overlap",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q110527597",
       "zh_alt": [
         "生态位重叠度"
       ],
@@ -681,38 +612,22 @@
       "zh_pref": "伪汇"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "phenomenon in biology",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q2301505",
-          "wikidata_qid": "Q2301505"
-        }
-      ],
       "context": "本词库首选 Allee 效应，保留人名原拼写。中文文献中也可见音译写法。",
       "domain": "population",
       "en_alt": [],
       "en_uk": "Allee effect",
       "en_us": "Allee effect",
       "forbidden_zh": [
-        "阿利效应",
         "阿里效应"
       ],
       "sense_id": "population.allee_effect",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q2301505",
-      "zh_alt": [],
+      "zh_alt": [
+        "阿利效应"
+      ],
       "zh_pref": "Allee 效应"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "group of separated yet interacting ecological populations",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q954495",
-          "wikidata_qid": "Q954495"
-        }
-      ],
       "context": "大陆生态学首选集合种群（Hanski 体系），绝不按 CS 语境直译为元种群。",
       "domain": "population",
       "en_alt": [],
@@ -732,7 +647,6 @@
       ],
       "sense_id": "population.metapopulation",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q954495",
       "zh_alt": [
         "异质种群"
       ],
@@ -743,12 +657,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9243"
-        },
-        {
-          "en_description": "future extinction of species due to events in the past",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q3024797",
-          "wikidata_qid": "Q3024797"
         }
       ],
       "context": "若生境退化或破碎化等不利条件持续，未来预计发生的滞后局地灭绝；及时生境修复有望缓解或避免（Tilman et al. 1994；Kuussaari et al. 2009，PMID 19665254）。",
@@ -770,7 +678,6 @@
       ],
       "sense_id": "population.extinction_debt",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q3024797",
       "zh_alt": [],
       "zh_pref": "灭绝债务"
     },
@@ -778,14 +685,6 @@
       "applies_when": [
         "外来个体补充",
         "局地灭绝概率下降"
-      ],
-      "authority_links": [
-        {
-          "en_description": "Ecological phenomenon",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q96401552",
-          "wikidata_qid": "Q96401552"
-        }
       ],
       "context": "Brown & Kodric-Brown (1977) 集合种群中的迁入降低局域灭绝风险。",
       "contrast_with": [
@@ -825,7 +724,6 @@
       ],
       "sense_id": "population.rescue_effect",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q96401552",
       "zh_alt": [],
       "zh_pref": "拯救效应"
     },
@@ -883,13 +781,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/8333"
-        },
-        {
-          "en_description": "maximum population size of the species that the environment can sustain indefinitely",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q866283",
-          "wikidata_qid": "Q866283",
-          "zh": "环境承载力"
         }
       ],
       "context": "种群生态学参数 K 首选环境容纳量；区域可持续/政策语境可用环境承载力。",
@@ -905,7 +796,6 @@
       ],
       "sense_id": "population.carrying_capacity",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q866283",
       "zh_alt": [
         "环境承载力"
       ],
@@ -952,13 +842,13 @@
       "en_uk": "competitive exclusion",
       "en_us": "competitive exclusion",
       "forbidden_zh": [
-        "竞争排除原理",
         "竞争驱逐"
       ],
       "sense_id": "community.competitive_exclusion",
       "source_id": "ecology-core",
       "zh_alt": [
-        "竞争排斥原理"
+        "竞争排斥原理",
+        "竞争排除原理"
       ],
       "zh_pref": "竞争排斥"
     },
@@ -995,9 +885,7 @@
       ],
       "en_uk": "fitness difference",
       "en_us": "fitness difference",
-      "forbidden_zh": [
-        "适应度差异"
-      ],
+      "forbidden_zh": [],
       "foundational_dois": [
         {
           "citation": "Chesson (2000). Mechanisms of Maintenance of Species Diversity. Annual Review of Ecology and Systematics.",
@@ -1009,7 +897,8 @@
       "sense_id": "community.fitness_difference",
       "source_id": "ecology-core",
       "zh_alt": [
-        "平均适合度差异"
+        "平均适合度差异",
+        "适应度差异"
       ],
       "zh_pref": "适合度差异"
     },
@@ -1031,14 +920,6 @@
       "zh_pref": "种间促进"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "Ecosystem event",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q2455497",
-          "wikidata_qid": "Q2455497"
-        }
-      ],
       "context": "顶级捕食者经中间营养级向底层传递的间接调控效应。",
       "domain": "community",
       "en_alt": [],
@@ -1058,7 +939,6 @@
       ],
       "sense_id": "community.trophic_cascade",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q2455497",
       "zh_alt": [
         "营养级联效应"
       ],
@@ -1069,12 +949,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9292"
-        },
-        {
-          "en_description": "species that has a disproportionately large effect on its environment relative to its abundance",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q518808",
-          "wikidata_qid": "Q518808"
         }
       ],
       "context": "Paine (1969) 概念，大陆生态学规范一律译关键种（区分于优势种 dominant species 与奠基种 foundation species）。",
@@ -1083,7 +957,6 @@
       "en_uk": "keystone species",
       "en_us": "keystone species",
       "forbidden_zh": [
-        "基石物种",
         "拱心石物种"
       ],
       "foundational_dois": [
@@ -1108,27 +981,19 @@
       ],
       "sense_id": "community.keystone_species",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q518808",
-      "zh_alt": [],
+      "zh_alt": [
+        "基石物种",
+        "关键物种"
+      ],
       "zh_pref": "关键种"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "species selected for making conservation-related decisions, typically because protecting these species indirectly protects the many other species that make up the ecological community of its habitat",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q3044032",
-          "wikidata_qid": "Q3044032",
-          "zh": "伞护种"
-        }
-      ],
       "context": "保护生物学代理物种核心概念之一。",
       "domain": "conservation",
       "en_alt": [],
       "en_uk": "umbrella species",
       "en_us": "umbrella species",
       "forbidden_zh": [
-        "保护伞物种",
         "雨伞物种"
       ],
       "foundational_dois": [
@@ -1150,8 +1015,10 @@
       ],
       "sense_id": "community.umbrella_species",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q3044032",
-      "zh_alt": [],
+      "zh_alt": [
+        "保护伞物种",
+        "伞护物种"
+      ],
       "zh_pref": "伞护种"
     },
     {
@@ -1159,13 +1026,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9248"
-        },
-        {
-          "en_description": "species chosen to raise support for biodiversity conservation in a given place or social context",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q1353106",
-          "wikidata_qid": "Q1353106",
-          "zh": "旗舰种"
         }
       ],
       "context": "用于公众动员与保护筹资的代表性物种。",
@@ -1191,23 +1051,14 @@
           "year": 2026
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 0,
-        "preferred_ratio": 0.0,
-        "sample_dois": [],
-        "style_forms": []
-      },
       "related_senses": [
         "conservation.surrogate_species"
       ],
       "sense_id": "community.flagship_species",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q1353106",
-      "zh_alt": [],
+      "zh_alt": [
+        "旗舰物种"
+      ],
       "zh_pref": "旗舰种"
     },
     {
@@ -1225,7 +1076,6 @@
       "en_uk": "functional trait",
       "en_us": "functional trait",
       "forbidden_zh": [
-        "功能特征",
         "功能特质"
       ],
       "foundational_dois": [
@@ -1241,18 +1091,12 @@
       ],
       "sense_id": "community.functional_trait",
       "source_id": "ecology-core",
-      "zh_alt": [],
+      "zh_alt": [
+        "功能特征"
+      ],
       "zh_pref": "功能性状"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "Ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q12377383",
-          "wikidata_qid": "Q12377383"
-        }
-      ],
       "context": "Pärtel et al. (2011) 概念，指属于区域物种库且生境适宜但局地缺失的物种集合。",
       "domain": "community",
       "en_alt": [],
@@ -1272,7 +1116,6 @@
       ],
       "sense_id": "community.dark_diversity",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q12377383",
       "zh_alt": [],
       "zh_pref": "暗多样性"
     },
@@ -1289,19 +1132,6 @@
         "环境筛选器",
         "生态滤网"
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 2,
-        "preferred_papers": 2,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2022029",
-          "10.17520/biods.2024285"
-        ],
-        "style_forms": []
-      },
       "sense_id": "community.ecological_filtering",
       "source_id": "ecology-core",
       "zh_alt": [
@@ -1316,7 +1146,6 @@
       "en_uk": "community assembly",
       "en_us": "community assembly",
       "forbidden_zh": [
-        "群落组装",
         "群落装配",
         "社区组装"
       ],
@@ -1350,18 +1179,12 @@
       ],
       "sense_id": "community.assembly",
       "source_id": "ecology-core",
-      "zh_alt": [],
+      "zh_alt": [
+        "群落组装"
+      ],
       "zh_pref": "群落构建"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "loss or extinctions of animals in the forests",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q5251091",
-          "wikidata_qid": "Q5251091"
-        }
-      ],
       "context": "Dirzo et al. (2014) 概念；中文学界统一译动物群丧失或动物区系丧失，忌生硬直译去动物化。",
       "domain": "conservation",
       "en_alt": [
@@ -1384,7 +1207,6 @@
       ],
       "sense_id": "conservation.defaunation",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q5251091",
       "zh_alt": [
         "动物区系丧失"
       ],
@@ -1521,12 +1343,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9066"
-        },
-        {
-          "en_description": "conservation aimed at restoring natural processes and reintroducing apex predators and keystone species",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q13878863",
-          "wikidata_qid": "Q13878863"
         }
       ],
       "context": "大陆保护生态学界统一用再野化。",
@@ -1535,13 +1351,13 @@
       "en_uk": "rewilding",
       "en_us": "rewilding",
       "forbidden_zh": [
-        "重新野生化",
-        "复野"
+        "重新野生化"
       ],
       "sense_id": "conservation.rewilding",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q13878863",
-      "zh_alt": [],
+      "zh_alt": [
+        "复野"
+      ],
       "zh_pref": "再野化"
     },
     {
@@ -1679,14 +1495,6 @@
         "面积或占据格网数",
         "分布范围的数值度量"
       ],
-      "authority_links": [
-        {
-          "en_description": "concept in ecology",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q124208424",
-          "wikidata_qid": "Q124208424"
-        }
-      ],
       "context": "衡量地理分布区大小的标量，需注明度量方式及单位。",
       "contrast_with": [
         "range.geographic"
@@ -1729,7 +1537,6 @@
       ],
       "sense_id": "range.size",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q124208424",
       "zh_alt": [],
       "zh_pref": "分布区大小"
     },
@@ -1742,13 +1549,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9543"
-        },
-        {
-          "en_description": "discontinuities in an organism's environment causing population fragmentation and ecosystem decay",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q913302",
-          "wikidata_qid": "Q913302",
-          "zh": "栖息地细碎化"
         }
       ],
       "context": "生态学标准术语为生境破碎化（须与生境丧失 habitat loss 严格区分，Fahrig 2003）。",
@@ -1772,7 +1572,6 @@
         "没有配置证据"
       ],
       "forbidden_zh": [
-        "生境碎片化",
         "栖息地碎裂"
       ],
       "foundational_dois": [
@@ -1795,9 +1594,9 @@
       ],
       "sense_id": "landscape.fragmentation",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q913302",
       "zh_alt": [
-        "栖息地破碎化"
+        "栖息地破碎化",
+        "生境碎片化"
       ],
       "zh_pref": "生境破碎化"
     },
@@ -1805,14 +1604,6 @@
       "applies_when": [
         "有限群落的随机出生和死亡",
         "相对多度随机变化"
-      ],
-      "authority_links": [
-        {
-          "en_description": "concept in ecology",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q123765797",
-          "wikidata_qid": "Q123765797"
-        }
       ],
       "context": "有限群落中物种相对丰度的随机波动。",
       "contrast_with": [
@@ -1851,20 +1642,10 @@
       ],
       "sense_id": "evolution.drift",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q123765797",
       "zh_alt": [],
       "zh_pref": "生态漂变"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "variation in the relative frequency of different genotypes in a small population",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q486420",
-          "wikidata_qid": "Q486420",
-          "zh": "遗传漂变"
-        }
-      ],
       "context": "有限种群中等位基因频率的随机波动。",
       "domain": "evolution",
       "en_alt": [],
@@ -1879,7 +1660,6 @@
       ],
       "sense_id": "evolution.genetic_drift",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q486420",
       "zh_alt": [],
       "zh_pref": "遗传漂变"
     },
@@ -2013,16 +1793,6 @@
           "year": 2004
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 0,
-        "preferred_ratio": 0.0,
-        "sample_dois": [],
-        "style_forms": []
-      },
       "related_senses": [
         "detection.false_absence",
         "methods.occupancy_modeling",
@@ -2031,7 +1801,9 @@
       "sense_id": "detection.probability",
       "source_id": "ecology-core",
       "zh_alt": [
-        "检出率"
+        "检出率",
+        "探测概率",
+        "探测率"
       ],
       "zh_pref": "检出概率"
     },
@@ -2115,14 +1887,6 @@
       "zh_pref": "统计功效"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "source of error in statistics",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q7255489",
-          "wikidata_qid": "Q7255489"
-        }
-      ],
       "context": "Hurlbert (1984) 经典实验设计陷阱，严禁直译假复制。",
       "domain": "methods",
       "en_alt": [],
@@ -2142,7 +1906,6 @@
       ],
       "sense_id": "stats.pseudoreplication",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q7255489",
       "zh_alt": [],
       "zh_pref": "伪重复"
     },
@@ -2195,7 +1958,6 @@
         "未说明推断方式"
       ],
       "forbidden_zh": [
-        "等级贝叶斯模型",
         "阶级贝叶斯模型"
       ],
       "foundational_dois": [
@@ -2217,18 +1979,13 @@
       ],
       "sense_id": "stats.hierarchical_model",
       "source_id": "ecology-core",
-      "zh_alt": [],
+      "zh_alt": [
+        "等级贝叶斯模型",
+        "分层贝叶斯模型"
+      ],
       "zh_pref": "层次贝叶斯模型"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "geostatistical concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q25451295",
-          "wikidata_qid": "Q25451295"
-        }
-      ],
       "context": "地理与宏生态学建模必查假设。",
       "domain": "methods",
       "en_alt": [],
@@ -2257,7 +2014,6 @@
       ],
       "sense_id": "stats.autocorrelation",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q25451295",
       "zh_alt": [],
       "zh_pref": "空间自相关"
     },
@@ -2376,14 +2132,6 @@
       "zh_pref": "生态位相似性检验"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q112076650",
-          "wikidata_qid": "Q112076650"
-        }
-      ],
       "context": "比较两个时期的分布边界，强调物种原先占有的区域向内退缩。",
       "domain": "biogeography",
       "en_alt": [],
@@ -2397,37 +2145,16 @@
       ],
       "sense_id": "biogeography.range_contraction",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q112076650",
       "zh_alt": [],
       "zh_pref": "分布区收缩"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "enlargement of the area inhabited by a given species",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q111187226",
-          "wikidata_qid": "Q111187226"
-        }
-      ],
       "context": "物种进入原分布边界以外的区域，局部数量上升本身不算扩张。",
       "domain": "biogeography",
       "en_alt": [],
       "en_uk": "range expansion",
       "en_us": "range expansion",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2023396"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "biogeography.range_contraction",
         "biogeography.range_shift",
@@ -2435,7 +2162,6 @@
       ],
       "sense_id": "biogeography.range_expansion",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q111187226",
       "zh_alt": [],
       "zh_pref": "分布区扩张"
     },
@@ -2444,12 +2170,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9505"
-        },
-        {
-          "en_description": "ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q115532199",
-          "wikidata_qid": "Q115532199"
         }
       ],
       "context": "关注分布区在地理空间中向何处移动，面积可以保持不变。",
@@ -2466,7 +2186,6 @@
       ],
       "sense_id": "biogeography.range_shift",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q115532199",
       "zh_alt": [],
       "zh_pref": "分布区偏移"
     },
@@ -2475,12 +2194,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/8474"
-        },
-        {
-          "en_description": "Measure of biodiversity concerned with diversity of evolutionary lineages",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q7189436",
-          "wikidata_qid": "Q7189436"
         }
       ],
       "context": "用物种在系统发育树上所代表的演化历史描述多样性，物种数相同也可能不同。",
@@ -2497,25 +2210,12 @@
           "year": 1992
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2024269"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "community.phylogenetic_signal",
         "community.functional_diversity"
       ],
       "sense_id": "biogeography.phylogenetic_diversity",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q7189436",
       "zh_alt": [],
       "zh_pref": "系统发育多样性"
     },
@@ -2540,18 +2240,6 @@
           "year": 2026
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2026078"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "conservation.indicator_species",
         "community.umbrella_species",
@@ -2565,15 +2253,6 @@
       "zh_pref": "代理种"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "species whose presence, absence or abundance reflects a specific environmental condition",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q2217739",
-          "wikidata_qid": "Q2217739",
-          "zh": "指示种"
-        }
-      ],
       "context": "根据物种的出现或数量变化推断环境状况，重点在其指示作用。",
       "domain": "conservation",
       "en_alt": [],
@@ -2585,7 +2264,6 @@
       ],
       "sense_id": "conservation.indicator_species",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q2217739",
       "zh_alt": [
         "指示物种"
       ],
@@ -2594,26 +2272,20 @@
     {
       "authority_links": [
         {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 3",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "保护区"
+        },
+        {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9371"
         },
         {
-          "section": "H Target 3",
-          "source_id": "CBD-KMGBF",
-          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
-          "zh": "保护区",
-          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9"
-        },
-        {
           "source_id": "FAO-AGROVOC",
           "uri": "http://aims.fao.org/aos/agrovoc/c_37952",
-          "zh": "保护区"
-        },
-        {
-          "en_description": "areas protected for having ecological or cultural importance",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q473972",
-          "wikidata_qid": "Q473972",
           "zh": "保护区"
         }
       ],
@@ -2623,26 +2295,13 @@
       "en_uk": "protected area",
       "en_us": "protected area",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2024086"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "conservation.in_situ_conservation"
       ],
       "sense_id": "conservation.protected_area",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q473972",
       "zh_alt": [
-        "保护区"
+        "保护区（公约中文作“保护区”）"
       ],
       "zh_pref": "保护地"
     },
@@ -2662,14 +2321,6 @@
       "zh_pref": "恢复生态学"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "relocation of an endangered species to a new environment",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q114964200",
-          "wikidata_qid": "Q114964200"
-        }
-      ],
       "context": "人为帮助物种迁至预期更适宜的地区，以应对自然迁移跟不上环境变化的情形。",
       "domain": "conservation",
       "en_alt": [],
@@ -2681,7 +2332,6 @@
       ],
       "sense_id": "conservation.assisted_migration",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q114964200",
       "zh_alt": [],
       "zh_pref": "辅助迁移"
     },
@@ -2692,11 +2342,12 @@
       ],
       "authority_links": [
         {
-          "en_description": "preservation of plants or animals outside their natural habitats",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q994064",
-          "wikidata_qid": "Q994064",
-          "zh": "迁地保护"
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 4",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "就地和移地保护"
         }
       ],
       "context": "在物种的自然生境之外保存种质或维持种群，须与就地保护相区别。",
@@ -2758,8 +2409,9 @@
       ],
       "sense_id": "conservation.ex_situ_conservation",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q994064",
-      "zh_alt": [],
+      "zh_alt": [
+        "移地保护（公约中文作“移地保护”）"
+      ],
       "zh_pref": "迁地保护"
     },
     {
@@ -2802,7 +2454,17 @@
       "sense_id": "conservation.in_situ_conservation",
       "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "就地保护"
+      "zh_pref": "就地保护",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 4",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "就地和移地保护"
+        }
+      ]
     },
     {
       "context": "引入外源基因后近交衰退减轻、适合度提高时使用，仅有个体迁入还不足以判断。",
@@ -2829,15 +2491,6 @@
       "zh_pref": "遗传拯救"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "lower bound on the population of a species, such that it can survive in the wild",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q1773898",
-          "wikidata_qid": "Q1773898",
-          "zh": "最小存活种群"
-        }
-      ],
       "context": "指在给定期限和可接受灭绝风险下维持种群所需的最低数量，须同时报告判据。",
       "domain": "conservation",
       "en_alt": [],
@@ -2850,21 +2503,12 @@
       ],
       "sense_id": "conservation.minimum_viable_population",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q1773898",
       "zh_alt": [
         "最小存活种群"
       ],
       "zh_pref": "最小可存活种群"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q1295959",
-          "wikidata_qid": "Q1295959"
-        }
-      ],
       "context": "用与真实种群有相同遗传漂变或近交速率的理想种群规模衡量，不能以清点数直接替代。",
       "domain": "conservation",
       "en_alt": [],
@@ -2878,19 +2522,10 @@
       ],
       "sense_id": "conservation.effective_population_size",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q1295959",
       "zh_alt": [],
       "zh_pref": "有效种群大小"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "ecological method to measure species extinction risk",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q655530",
-          "wikidata_qid": "Q655530"
-        }
-      ],
       "context": "在给定情景和时间范围内评估种群持续存在的可能性，可比较不同管理方案。",
       "domain": "conservation",
       "en_alt": [
@@ -2904,29 +2539,22 @@
       ],
       "sense_id": "conservation.population_viability_analysis",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q655530",
       "zh_alt": [],
       "zh_pref": "种群生存力分析"
     },
     {
       "authority_links": [
         {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "Decision title",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=1",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=1",
+          "zh": "昆明-蒙特利尔全球生物多样性框架"
+        },
+        {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9586"
-        },
-        {
-          "section": "Decision title",
-          "source_id": "CBD-KMGBF",
-          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=1",
-          "zh": "昆明-蒙特利尔全球生物多样性框架",
-          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=1"
-        },
-        {
-          "en_description": "international agreement on conservation of biodiversity",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q115780453",
-          "wikidata_qid": "Q115780453",
-          "zh": "昆明—蒙特利尔全球生物多样性框架"
         }
       ],
       "context": "引用《生物多样性公约》下的这项全球框架时使用，具体行动目标另标编号。",
@@ -2973,7 +2601,6 @@
       ],
       "sense_id": "policy.kunming_montreal_global_biodiversity_framework",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q115780453",
       "zh_alt": [
         "昆蒙框架"
       ],
@@ -3003,15 +2630,16 @@
     {
       "authority_links": [
         {
-          "source_id": "IPBES-Thesaurus",
-          "uri": "https://ibok.ipbes.net/thesaurus/9223"
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 6",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "生态系统服务"
         },
         {
-          "section": "H Target 6",
-          "source_id": "CBD-KMGBF",
-          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
-          "zh": "生态系统服务",
-          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9"
+          "source_id": "IPBES-Thesaurus",
+          "uri": "https://ibok.ipbes.net/thesaurus/9223"
         }
       ],
       "context": "从人类受益的角度描述生态系统提供的服务，区分服务与支撑服务的生态过程。",
@@ -3020,19 +2648,6 @@
       "en_uk": "ecosystem services",
       "en_us": "ecosystem services",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 2,
-        "preferred_papers": 2,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2023061",
-          "10.17520/biods.2024275"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "policy.nature_contribution_to_people"
       ],
@@ -3053,12 +2668,6 @@
           "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
           "zh": "自然对人类的贡献",
           "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=10"
-        },
-        {
-          "en_description": "socio-ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q123554120",
-          "wikidata_qid": "Q123554120"
         }
       ],
       "context": "在强调自然与不同群体生活质量关系的语境中使用，涵盖有益和不利影响。",
@@ -3074,7 +2683,6 @@
       ],
       "sense_id": "policy.nature_contribution_to_people",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q123554120",
       "zh_alt": [],
       "zh_pref": "自然对人类的贡献"
     },
@@ -3083,13 +2691,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/8756"
-        },
-        {
-          "en_description": "assessment of the environmental consequences of a plan, policy, program, or actual projects prior to the decision to move forward with the proposed action",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q320389",
-          "wikidata_qid": "Q320389",
-          "zh": "环境影响评价"
         }
       ],
       "context": "针对拟议建设项目等活动评估潜在环境影响，须说明评价对象和范围。",
@@ -3103,7 +2704,6 @@
       ],
       "sense_id": "policy.environmental_impact_assessment",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q320389",
       "zh_alt": [],
       "zh_pref": "环境影响评价"
     },
@@ -3112,12 +2712,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/8936"
-        },
-        {
-          "en_description": "process aiming to ensure that environmental aspects are considered effectively",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q63871",
-          "wikidata_qid": "Q63871"
         }
       ],
       "context": "从政策、规划或计划层面比较不同方案的环境后果，关注早期决策。",
@@ -3131,7 +2725,6 @@
       ],
       "sense_id": "policy.strategic_environmental_assessment",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q63871",
       "zh_alt": [],
       "zh_pref": "战略环境评价"
     },
@@ -3140,12 +2733,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/8511"
-        },
-        {
-          "en_description": "type of mathematical model",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q122175981",
-          "wikidata_qid": "Q122175981"
         }
       ],
       "context": "统称估计物种潜在或实际分布的模型，明确建模依据后再区分相关性与机制性模型。",
@@ -3156,26 +2743,12 @@
       "en_uk": "species distribution model",
       "en_us": "species distribution model",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 2,
-        "preferred_papers": 2,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2023453",
-          "10.17520/biods.2024288"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "model.sdm_correlative",
         "model.sdm_mechanistic"
       ],
       "sense_id": "statistics.species_distribution_model",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q122175981",
       "zh_alt": [],
       "zh_pref": "物种分布模型"
     },
@@ -3256,14 +2829,6 @@
       "zh_pref": "层级模型"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "class of statistical models",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q1501882",
-          "wikidata_qid": "Q1501882"
-        }
-      ],
       "context": "通过连接函数将响应的条件均值与线性预测子相连，响应可以是计数或二元数据。",
       "domain": "statistics",
       "en_alt": [
@@ -3277,19 +2842,10 @@
       ],
       "sense_id": "statistics.generalized_linear_model",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q1501882",
       "zh_alt": [],
       "zh_pref": "广义线性模型"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "class of statistical models",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q3318054",
-          "wikidata_qid": "Q3318054"
-        }
-      ],
       "context": "利用平滑函数表示预测变量的非线性效应，各项仍在预测子中相加。",
       "domain": "statistics",
       "en_alt": [
@@ -3303,7 +2859,6 @@
       ],
       "sense_id": "statistics.generalized_additive_model",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q3318054",
       "zh_alt": [],
       "zh_pref": "广义加性模型"
     },
@@ -3311,15 +2866,6 @@
       "applies_when": [
         "额外零值",
         "计数部分允许零"
-      ],
-      "authority_links": [
-        {
-          "en_description": "statistical model allowing for frequent zero values",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q966010",
-          "wikidata_qid": "Q966010",
-          "zh": "零膨胀"
-        }
       ],
       "context": "将额外产生零的过程与本身也能产生零的计数分布混合，零值有两种来源。",
       "contrast_with": [
@@ -3360,7 +2906,6 @@
       ],
       "sense_id": "statistics.zero_inflated_model",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q966010",
       "zh_alt": [],
       "zh_pref": "零膨胀模型"
     },
@@ -3368,14 +2913,6 @@
       "applies_when": [
         "零与正值分开",
         "正计数截断分布"
-      ],
-      "authority_links": [
-        {
-          "en_description": "class of statistical models",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q105038168",
-          "wikidata_qid": "Q105038168"
-        }
       ],
       "context": "先区分零值与正值，再用截断分布拟合正值部分，所有零值来自第一步。",
       "contrast_with": [
@@ -3416,7 +2953,6 @@
       ],
       "sense_id": "statistics.hurdle_model",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q105038168",
       "zh_alt": [],
       "zh_pref": "障碍模型"
     },
@@ -3473,18 +3009,6 @@
       "en_uk": "structural equation model",
       "en_us": "structural equation model",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2023155"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "statistics.latent_variable",
         "statistics.causal_inference"
@@ -3495,15 +3019,6 @@
       "zh_pref": "结构方程模型"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "process of drawing a conclusion about a causal connection based on the conditions of the occurrence of an effect",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q5054566",
-          "wikidata_qid": "Q5054566",
-          "zh": "因果推论"
-        }
-      ],
       "context": "在明确干预、对照和识别假设后估计改变暴露会对结果产生什么影响。",
       "domain": "statistics",
       "en_alt": [],
@@ -3518,7 +3033,6 @@
       ],
       "sense_id": "statistics.causal_inference",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q5054566",
       "zh_alt": [],
       "zh_pref": "因果推断"
     },
@@ -3571,15 +3085,6 @@
       "zh_pref": "随机效应"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "variable that is not directly observed but is rather inferred (through a mathematical model) from other variables that are observed (directly measured)",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q4422623",
-          "wikidata_qid": "Q4422623",
-          "zh": "隐藏变量"
-        }
-      ],
       "context": "由观测指标间接推断未直接测得的量，例如样点真实的占域状态。",
       "domain": "statistics",
       "en_alt": [],
@@ -3591,7 +3096,6 @@
       ],
       "sense_id": "statistics.latent_variable",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q4422623",
       "zh_alt": [],
       "zh_pref": "潜变量"
     },
@@ -3612,15 +3116,6 @@
       "zh_pref": "后验预测检验"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "in Bayesian statistics, the interval within which an unobserved parameter value falls with a particular probability",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q4439221",
-          "wikidata_qid": "Q4439221",
-          "zh": "最高后密度区间"
-        }
-      ],
       "context": "在给定数据、先验和模型的条件下，区间包含指定的后验概率质量。",
       "domain": "statistics",
       "en_alt": [],
@@ -3633,7 +3128,6 @@
       ],
       "sense_id": "statistics.credible_interval",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q4439221",
       "zh_alt": [],
       "zh_pref": "可信区间"
     },
@@ -3692,18 +3186,6 @@
           "year": 1993
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2022692"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "spatial.functional_connectivity",
         "spatial.structural_connectivity",
@@ -3840,18 +3322,6 @@
       "en_uk": "edge effect",
       "en_us": "edge effect",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 1,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2023074"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "landscape.fragmentation"
       ],
@@ -3891,15 +3361,6 @@
       "zh_pref": "阻力面"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "Graphical indicator of remotely sensed live green vegetation",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q718775",
-          "wikidata_qid": "Q718775",
-          "zh": "常态化差值植生指标"
-        }
-      ],
       "context": "由近红外与红光反射率计算相对差值表征植被绿度，不能直接当作生物量。",
       "domain": "spatial",
       "en_alt": [
@@ -3910,7 +3371,6 @@
       "forbidden_zh": [],
       "sense_id": "spatial.normalized_difference_vegetation_index",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q718775",
       "zh_alt": [],
       "zh_pref": "归一化植被指数"
     },
@@ -3923,12 +3383,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9411"
-        },
-        {
-          "en_description": "ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q17146659",
-          "wikidata_qid": "Q17146659"
         }
       ],
       "context": "在给定调查范围内计数不同物种，每个物种只计一次。",
@@ -3987,7 +3441,6 @@
       ],
       "sense_id": "community.species_richness",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q17146659",
       "zh_alt": [],
       "zh_pref": "物种丰富度"
     },
@@ -3995,14 +3448,6 @@
       "applies_when": [
         "相对多度分布",
         "优势种所占比例"
-      ],
-      "authority_links": [
-        {
-          "en_description": "Concept in ecology",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q256069",
-          "wikidata_qid": "Q256069"
-        }
       ],
       "context": "比较个体在各物种之间分配得是否均衡，即使物种数相同也可能不同。",
       "contrast_with": [
@@ -4043,74 +3488,31 @@
       ],
       "sense_id": "community.species_evenness",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q256069",
       "zh_alt": [],
       "zh_pref": "物种均匀度"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q116007113",
-          "wikidata_qid": "Q116007113"
-        }
-      ],
       "context": "比较地点或时期之间哪些物种被其他物种替代，单向丧失需另行说明。",
       "domain": "community",
       "en_alt": [],
       "en_uk": "species turnover",
       "en_us": "species turnover",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 2,
-        "preferred_papers": 2,
-        "preferred_ratio": 1.0,
-        "sample_dois": [
-          "10.17520/biods.2022029",
-          "10.17520/biods.2024285"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "community.beta_diversity"
       ],
       "sense_id": "community.species_turnover",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q116007113",
       "zh_alt": [],
       "zh_pref": "物种周转"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "ratio of regional to local species diversity in ecology",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q36039",
-          "wikidata_qid": "Q36039"
-        }
-      ],
       "context": "衡量样地之间的群落组成差异，差异可来自物种替换或嵌套等成分。",
       "domain": "community",
       "en_alt": [],
       "en_uk": "beta diversity",
       "en_us": "beta diversity",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 5,
-        "preferred_papers": 1,
-        "preferred_ratio": 0.2,
-        "sample_dois": [
-          "10.17520/biods.2022029"
-        ],
-        "style_forms": []
-      },
       "related_senses": [
         "community.species_turnover",
         "community.alpha_diversity",
@@ -4118,7 +3520,6 @@
       ],
       "sense_id": "community.beta_diversity",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q36039",
       "zh_alt": [],
       "zh_pref": "β多样性"
     },
@@ -4127,12 +3528,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/9113"
-        },
-        {
-          "en_description": "diversity of species at a local scale",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q2650881",
-          "wikidata_qid": "Q2650881"
         }
       ],
       "context": "描述单个样地或局地群落内部的多样性，须交代采样单元。",
@@ -4141,35 +3536,16 @@
       "en_uk": "alpha diversity",
       "en_us": "alpha diversity",
       "forbidden_zh": [],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 0,
-        "preferred_ratio": 0.0,
-        "sample_dois": [],
-        "style_forms": []
-      },
       "related_senses": [
         "community.beta_diversity",
         "community.gamma_diversity"
       ],
       "sense_id": "community.alpha_diversity",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q2650881",
       "zh_alt": [],
       "zh_pref": "α多样性"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "total species diversity in a landscape",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q1449519",
-          "wikidata_qid": "Q1449519"
-        }
-      ],
       "context": "描述合并多个局地样本后整个区域的多样性，共有物种不能重复计数。",
       "domain": "community",
       "en_alt": [],
@@ -4182,7 +3558,6 @@
       ],
       "sense_id": "community.gamma_diversity",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q1449519",
       "zh_alt": [],
       "zh_pref": "γ多样性"
     },
@@ -4196,12 +3571,6 @@
           "source_id": "FAO-AGROVOC",
           "uri": "http://aims.fao.org/aos/agrovoc/c_7ee18365",
           "zh": "功能多样性"
-        },
-        {
-          "en_description": "components of biodiversity that influence how an ecosystem operates or functions",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q113242927",
-          "wikidata_qid": "Q113242927"
         }
       ],
       "context": "依据物种的功能性状差异衡量群落多样性，物种数量相同也可能表现不同。",
@@ -4243,19 +3612,10 @@
       ],
       "sense_id": "community.functional_diversity",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q113242927",
       "zh_alt": [],
       "zh_pref": "功能多样性"
     },
     {
-      "authority_links": [
-        {
-          "en_description": "an evolutionary and ecological term, that describes the tendency or the pattern of related biological species to resemble each other more than any other species that is randomly picked from the same phylogenetic tree",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q108532579",
-          "wikidata_qid": "Q108532579"
-        }
-      ],
       "context": "描述近缘物种的性状值在多大程度上相似，关注性状与亲缘关系的对应。",
       "domain": "community",
       "en_alt": [],
@@ -4267,7 +3627,6 @@
       ],
       "sense_id": "community.phylogenetic_signal",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q108532579",
       "zh_alt": [],
       "zh_pref": "系统发育信号"
     },
@@ -4275,14 +3634,6 @@
       "applies_when": [
         "特定时点",
         "库中已有的碳量"
-      ],
-      "authority_links": [
-        {
-          "en_description": "amount of carbon available in a given context",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q113009599",
-          "wikidata_qid": "Q113009599"
-        }
       ],
       "context": "记录指定时点某个碳库中已有的碳量，报告时注明库的范围。",
       "contrast_with": [
@@ -4323,7 +3674,6 @@
       ],
       "sense_id": "ecosystem.carbon_stock",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q113009599",
       "zh_alt": [],
       "zh_pref": "碳储量"
     },
@@ -4336,12 +3686,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/8700"
-        },
-        {
-          "en_description": "process of long-term carbon capture",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q15305550",
-          "wikidata_qid": "Q15305550"
         }
       ],
       "context": "指碳被吸收并储存的过程，量化时须给出时间跨度和储存边界。",
@@ -4383,7 +3727,6 @@
       ],
       "sense_id": "ecosystem.carbon_sequestration",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q15305550",
       "zh_alt": [],
       "zh_pref": "碳固存"
     },
@@ -4419,15 +3762,16 @@
     {
       "authority_links": [
         {
-          "source_id": "IPBES-Thesaurus",
-          "uri": "https://ibok.ipbes.net/thesaurus/9287"
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 6",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "外来入侵物种"
         },
         {
-          "section": "H Target 6",
-          "source_id": "CBD-KMGBF",
-          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
-          "zh": "外来入侵物种",
-          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9"
+          "source_id": "IPBES-Thesaurus",
+          "uri": "https://ibok.ipbes.net/thesaurus/9287"
         },
         {
           "source_id": "FAO-AGROVOC",
@@ -4456,13 +3800,6 @@
         {
           "source_id": "IPBES-Thesaurus",
           "uri": "https://ibok.ipbes.net/thesaurus/8684"
-        },
-        {
-          "en_description": "process in which organisms become established in a region where they previously did not exist and then rapidly expand their range",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q446911",
-          "wikidata_qid": "Q446911",
-          "zh": "生物入侵"
         }
       ],
       "context": "描述物种进入新地区、建立种群并扩散的过程，关注阶段和机制。",
@@ -4491,7 +3828,6 @@
       ],
       "sense_id": "ecosystem.biological_invasion",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q446911",
       "zh_alt": [],
       "zh_pref": "生物入侵"
     },
@@ -4550,14 +3886,6 @@
         "同种个体",
         "局地繁殖和死亡"
       ],
-      "authority_links": [
-        {
-          "en_description": "ensemble of individuals of a species in an area, or their number",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q2625603",
-          "wikidata_qid": "Q2625603"
-        }
-      ],
       "context": "在规定的时间与空间范围内讨论同种个体的集合，统计抽样中的总体另译。",
       "contrast_with": [
         "community.community"
@@ -4597,7 +3925,6 @@
       ],
       "sense_id": "population.population",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q2625603",
       "zh_alt": [],
       "zh_pref": "种群"
     },
@@ -4807,16 +4134,6 @@
           "year": 1989
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [],
-        "competing_papers": 0,
-        "competing_sample_dois": [],
-        "matched_papers": 1,
-        "preferred_papers": 0,
-        "preferred_ratio": 0.0,
-        "sample_dois": [],
-        "style_forms": []
-      },
       "related_senses": [
         "scale.spatial",
         "scale.grain",
@@ -4940,14 +4257,6 @@
         "可选择的生境",
         "相对于可利用量的使用倾向"
       ],
-      "authority_links": [
-        {
-          "en_description": "ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q111326830",
-          "wikidata_qid": "Q111326830"
-        }
-      ],
       "context": "讨论个体在可选生境之间的相对选择倾向，需说明有哪些选择机会。",
       "contrast_with": [
         "landscape.habitat_quality"
@@ -4988,7 +4297,6 @@
       ],
       "sense_id": "landscape.habitat_preference",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q111326830",
       "zh_alt": [
         "栖息地偏好"
       ],
@@ -4998,14 +4306,6 @@
       "applies_when": [
         "存活率和繁殖表现",
         "生境支持种群的能力"
-      ],
-      "authority_links": [
-        {
-          "en_description": "ecological concept",
-          "source_id": "Wikidata",
-          "uri": "https://www.wikidata.org/wiki/Q117218032",
-          "wikidata_qid": "Q117218032"
-        }
       ],
       "context": "用生境对目标物种存活和繁殖等表现的支持程度评价其质量。",
       "contrast_with": [
@@ -5042,36 +4342,277 @@
           "year": 1988
         }
       ],
-      "journal_telemetry": {
-        "competing_forms": [
-          {
-            "count": 1,
-            "label": "栖息地质量",
-            "sample_dois": [
-              "10.17520/biods.2024046"
-            ]
-          }
-        ],
-        "competing_papers": 1,
-        "competing_sample_dois": [
-          "10.17520/biods.2024046"
-        ],
-        "matched_papers": 1,
-        "preferred_papers": 0,
-        "preferred_ratio": 0.0,
-        "sample_dois": [],
-        "style_forms": []
-      },
       "related_senses": [
         "landscape.habitat_preference"
       ],
       "sense_id": "landscape.habitat_quality",
       "source_id": "ecology-core",
-      "wikidata_qid": "Q117218032",
       "zh_alt": [
         "栖息地质量"
       ],
       "zh_pref": "生境质量"
+    },
+    {
+      "sense_id": "policy.kmgbf_biodiversity",
+      "domain": "policy",
+      "en_us": "biodiversity",
+      "en_uk": "biodiversity",
+      "en_alt": [
+        "biological diversity"
+      ],
+      "zh_pref": "生物多样性",
+      "zh_alt": [],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 1）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 1",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "生物多样性"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_ecological_integrity",
+      "domain": "policy",
+      "en_us": "ecological integrity",
+      "en_uk": "ecological integrity",
+      "en_alt": [],
+      "zh_pref": "生态完整性",
+      "zh_alt": [],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 2）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 2",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "生态完整性"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_connectivity",
+      "domain": "policy",
+      "en_us": "connectivity",
+      "en_uk": "connectivity",
+      "en_alt": [
+        "ecological connectivity"
+      ],
+      "zh_pref": "连通性",
+      "zh_alt": [
+        "生态连通性"
+      ],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 2）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 2",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "连通性"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_oecm",
+      "domain": "policy",
+      "en_us": "other effective area-based conservation measures",
+      "en_uk": "other effective area-based conservation measures",
+      "en_alt": [
+        "OECM",
+        "OECMs"
+      ],
+      "zh_pref": "其他有效区域保护措施",
+      "zh_alt": [
+        "OECMs"
+      ],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 3，30×30 目标核心组成部分）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 3",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "其他有效区域保护措施"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_genetic_diversity",
+      "domain": "policy",
+      "en_us": "genetic diversity",
+      "en_uk": "genetic diversity",
+      "en_alt": [],
+      "zh_pref": "遗传多样性",
+      "zh_alt": [],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 4）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 4",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=9",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=9",
+          "zh": "遗传多样性"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_nature_based_solutions",
+      "domain": "policy",
+      "en_us": "nature-based solutions",
+      "en_uk": "nature-based solutions",
+      "en_alt": [
+        "NbS"
+      ],
+      "zh_pref": "基于自然的解决方案",
+      "zh_alt": [
+        "NbS"
+      ],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 8）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 8",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=10",
+          "zh": "基于自然的解决方案"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_ocean_acidification",
+      "domain": "policy",
+      "en_us": "ocean acidification",
+      "en_uk": "ocean acidification",
+      "en_alt": [],
+      "zh_pref": "海洋酸化",
+      "zh_alt": [],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 8）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 8",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=10",
+          "zh": "海洋酸化"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_natures_contributions_to_people",
+      "domain": "policy",
+      "en_us": "nature’s contributions to people",
+      "en_uk": "nature’s contributions to people",
+      "en_alt": [
+        "nature's contributions to people",
+        "NCP"
+      ],
+      "zh_pref": "自然对人类的贡献",
+      "zh_alt": [
+        "NCP"
+      ],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 11）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 11",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=10",
+          "zh": "自然对人类的贡献"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_pollination",
+      "domain": "policy",
+      "en_us": "pollination",
+      "en_uk": "pollination",
+      "en_alt": [],
+      "zh_pref": "授粉",
+      "zh_alt": [
+        "传粉"
+      ],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 11）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 11",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=10",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=10",
+          "zh": "授粉"
+        }
+      ]
+    },
+    {
+      "sense_id": "policy.kmgbf_biosafety",
+      "domain": "policy",
+      "en_us": "biosafety",
+      "en_uk": "biosafety",
+      "en_alt": [],
+      "zh_pref": "生物安全",
+      "zh_alt": [],
+      "forbidden_zh": [],
+      "context": "联合国《昆明-蒙特利尔全球生物多样性框架》（CBD/COP/DEC/15/4 · H Target 17）官方正式双语文本。",
+      "source_id": "CBD-KMGBF",
+      "source_badge_en": "CBD 15/4 Official",
+      "source_badge_zh": "CBD 15/4 官方文本",
+      "authority_links": [
+        {
+          "source_id": "CBD-KMGBF",
+          "decision": "CBD/COP/DEC/15/4",
+          "section": "H Target 17",
+          "uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-en.pdf#page=12",
+          "zh_uri": "https://www.cbd.int/doc/decisions/cop-15/cop-15-dec-04-zh.pdf#page=11",
+          "zh": "生物安全"
+        }
+      ]
     }
   ],
   "journal_corpus": {

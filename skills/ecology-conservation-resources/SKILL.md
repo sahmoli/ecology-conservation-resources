@@ -1,6 +1,6 @@
 ---
 name: ecology-conservation-resources
-description: Read-only domain skill for querying Juan Li's Ecology & Conservation Open Resources (66 grants, 70 core journals & rolling CFPs, 55 reporting standards, 28 conferences, 20 open seminar series, and the 142-sense EN-ZH bilingual ecology glossary (`ecoterm v1.0`)). Strictly decoupled from AI4Science news and grant-writing automation.
+description: Read-only domain skill for querying Juan Li's Ecology & Conservation Open Resources (66 grants, 70 core journals & rolling CFPs, 55 reporting standards, 28 conferences, 20 open seminar series, and the 152-term EN-ZH bilingual ecology glossary (`ecoterm v1.0` G2: 142 curated senses + 10 merged UN CBD-KMGBF terms)). Strictly decoupled from AI4Science news and grant-writing automation.
 ---
 
 # Ecology & Conservation Open Resources (Read-Only Domain Skill)
@@ -11,7 +11,7 @@ Use this skill when a user asks to find, filter, or check:
 3. **Reporting standards & repository routing** (55 ecology & conservation standards + 6 repository routing categories)
 4. **Ecology & conservation conferences** (28 meetings: abstract windows, meeting dates, travel awards and participation support)
 5. **Open ecology seminar series & upcoming talks** (20 recurring channels, Beijing Time habits, replay availability, `.ics` calendars)
-6. **EN↔ZH ecology & conservation bilingual terminology** (142 core concept senses, 62 with `forbidden_zh` red-flag warnings, 37 contrastive cards, 134 polysemy-filtered `pdf2zh` CSV pairs, and 125 FAO-AGROVOC reference labels; see also `skills/ecology-term-guard/SKILL.md`)
+6. **EN↔ZH ecology & conservation bilingual terminology** (152 bilingual terms = 142 curated ecology senses + 10 merged official UN CBD-KMGBF terms; 37 literature-backed contrastive pairs, 61 translation-pitfall notes, 134 polysemy-filtered `pdf2zh` CSV pairs, TBX/SKOS exports, and 125 FAO-AGROVOC reference labels; see also `skills/ecology-term-guard/SKILL.md`)
 
 ## Hard Scope & Curation Boundaries
 
@@ -34,10 +34,11 @@ Use this skill when a user asks to find, filter, or check:
 - `data/conferences.json` / `data/conferences.csv` — 28 conferences with travel and participation support. Inspect the year, award round, status and source fields. An empty support field conveys no verified detail. Keep past awards separate from current offers.
 - `data/seminars.json` — recurring seminar series (20) & upcoming talks
 - `calendars/deadlines-all.ics`, `calendars/deadlines-grants.ics`, `calendars/seminars.ics`
-- `data/glossary/glossary.json` — 142 core ecological concept senses (`ecoterm/glossary/v1`)
-- `data/glossary/termbase.json` — sanitized `ecoterm/v1` dataset (142 core, 37 contrastive cards, 533 Darwin Core, 1,607 IPBES, 15 KMGBF, 61 Wikidata Q-IDs, 125 AGROVOC reference labels, 52 Crossref DOIs, 874 journal telemetry)
+- `data/glossary/glossary.json` — 152 bilingual terms (`ecoterm/v1-g2`: 142 curated senses + 10 merged UN CBD-KMGBF terms)
+- `data/glossary/termbase.json` — sanitized `ecoterm/v1` dataset (152 bilingual entries, 37 literature-backed contrastive pairs, 61 translation-pitfall notes, 0 Wikidata clutter, 533 Darwin Core, 1,607 IPBES, 15 KMGBF, 125 AGROVOC reference labels, 52 Crossref DOIs, 874 journal telemetry)
 - `data/glossary/pdf2zh-core.csv` — 134 polysemy-filtered `source,target,tgt_lng` pairs (8 bare polysemous headwords excluded)
-- `data/glossary/glossary.csv` & `data/glossary/glossary-translate.tsv` — 142 core senses only
+- `data/glossary/glossary.csv` & `data/glossary/glossary-translate.tsv` — 152 bilingual terms
+- `data/glossary/ecology-core.tbx` & `data/glossary/ecology-core.skos.jsonld` — 152 concepts in ISO 30042 TBX-Basic and SKOS JSON-LD
 
 ### Remote / Live Web Endpoints (when local files are absent)
 - Live release manifest: `https://juanli.me/data/eco-resources-release.json`

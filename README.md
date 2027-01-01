@@ -32,9 +32,9 @@ Open datasets, RFC 5545 deadline calendars, and an English–Chinese terminology
 
 ### Bilingual Glossary
 
-**142** core concept senses (**62** with red-flag warnings, **37** contrastive cards) · **134** polysemy-filtered `pdf2zh` CSV pairs · **125** FAO AGROVOC reference labels (`ecoterm v1.0`)
+**152** bilingual glossary terms (**142** curated ecology senses + **10** merged official UN CBD-KMGBF terms; **37** literature-backed contrastive pairs, **61** translation-pitfall notes) · **134** polysemy-filtered `pdf2zh` CSV pairs · **125** FAO AGROVOC reference labels · TBX & SKOS JSON-LD exports (`ecoterm v1.0`, G2)
 
-[Web directory](https://juanli.me/resources/glossary/) · [`pdf2zh-core.csv`](data/glossary/pdf2zh-core.csv) · [`glossary.json`](data/glossary/glossary.json) · [`termbase.json`](data/glossary/termbase.json) · [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv)
+[Web directory](https://juanli.me/resources/glossary/) · [`pdf2zh-core.csv`](data/glossary/pdf2zh-core.csv) · [`glossary.json`](data/glossary/glossary.json) · [`termbase.json`](data/glossary/termbase.json) · [`glossary.csv`](data/glossary/glossary.csv) · [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) · [`ecology-core.tbx`](data/glossary/ecology-core.tbx) · [`ecology-core.skos.jsonld`](data/glossary/ecology-core.skos.jsonld)
 
 ### Reporting Standards
 
@@ -71,7 +71,7 @@ Open datasets, RFC 5545 deadline calendars, and an English–Chinese terminology
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-all.ics`
   - **Grants & fellowships only**:
     `https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/main/calendars/deadlines-grants.ics`
-- **Download the English–Chinese glossary.** The polysemy-filtered [`pdf2zh-core.csv`](data/glossary/pdf2zh-core.csv) provides 134 `source,target,tgt_lng` pairs (omitting 8 bare polysemous English headwords; review replacements in context). The 142-sense [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) (`en / zh_pref / forbidden_zh`) and [`glossary.csv`](data/glossary/glossary.csv) contain core senses only.
+- **Download the English–Chinese glossary.** The polysemy-filtered [`pdf2zh-core.csv`](data/glossary/pdf2zh-core.csv) provides 134 `source,target,tgt_lng` pairs (omitting 8 bare polysemous English headwords; review replacements in context). The 152-term [`glossary-translate.tsv`](data/glossary/glossary-translate.tsv) (`en / zh_pref / forbidden_zh`), [`glossary.csv`](data/glossary/glossary.csv), [`ecology-core.tbx`](data/glossary/ecology-core.tbx), and [`ecology-core.skos.jsonld`](data/glossary/ecology-core.skos.jsonld) provide the full G2 bilingual set (142 curated ecology senses + 10 merged UN CBD-KMGBF official terms).
 
 ### 2. R and Python
 
@@ -97,8 +97,8 @@ This repository distributes **factual open datasets only** (and every directory 
 <details>
 <summary><strong>Bilingual Termbase (`ecoterm v1.0`): Browseable Layers, Direct Links &amp; CLI Skill</strong></summary>
 
-- **Browseable vs. direct core links:** [`data/glossary/termbase.json`](data/glossary/termbase.json) includes 142 core senses (62 with red-flag warnings, 37 contrastive cards), 533 Darwin Core term-version records, 1,607 IPBES preferred English labels, 15 bilingual KMGBF pairs, and 125 AGROVOC reference labels. Direct core links: 0 Darwin Core, 29 IPBES, 5 KMGBF, 4 AGROVOC, and 61 Wikidata Q-IDs, plus 105 literature links across 70 senses from 52 Crossref-verified DOIs (33 senses pending structured external evidence).
-- **Journal usage:** Aggregate counts and DOI pointers from 874 bilingual *Biodiversity Science* articles (displayed on 27 core senses).
+- **Browseable vs. direct core links:** [`data/glossary/termbase.json`](data/glossary/termbase.json) includes 152 bilingual glossary terms (142 curated ecology senses + 10 merged official UN CBD-KMGBF terms; 37 literature-backed contrastive pairs, 61 translation-pitfall notes, 0 Wikidata clutter), 533 Darwin Core term-version records, 1,607 IPBES preferred English labels, 15 bilingual KMGBF pairs, and 125 AGROVOC reference labels, plus 105 literature links across 70 senses from 52 Crossref-verified DOIs.
+- **Journal usage:** Aggregate counts and DOI pointers from 874 bilingual *Biodiversity Science* articles (displayed on senses meeting `matched_papers >= 3` and `preferred_papers >= 2`).
 - **Automated verification & CLI:** For context-sensitive `scan`, `pack`, `check`, and `verify`, use [`skills/ecology-term-guard/SKILL.md`](skills/ecology-term-guard/SKILL.md) with [`data/glossary/`](https://github.com/sahmoli/ecology-conservation-resources/tree/main/data/glossary) (`ecoterm v1.0`) (passes 40/40 frozen engineering cases; semantic equivalence requires independent scientific review).
 - **Validation Schema:** [`data/standards/standards.schema.json`](data/standards/standards.schema.json) validates reporting standards.
 
@@ -112,7 +112,7 @@ This repository distributes **factual open datasets only** (and every directory 
 
 Citation metadata is in [`CITATION.cff`](CITATION.cff). For the working data, cite a pinned Git commit and the manifest’s `source_generation_id`. For a historical release, cite its tag and asset.
 
-- **Dual License & Attribution:** Curated datasets and calendars (`data/`, `calendars/`) are licensed under **[CC BY 4.0](LICENSE-DATA)**; scripts, schemas, and agent skills are licensed under **[MIT](LICENSE-CODE)**. The terminology release (`ecoterm v1.0`) incorporates 8 attributed upstream sources under their respective licenses (`CC-BY-4.0`, `CC0-1.0`, and `LicenseRef-UN-Public-Domain-Official-Decision`); no upstream endorsement is implied (see [`NOTICE`](NOTICE)).
+- **Dual License & Attribution:** Curated datasets and calendars (`data/`, `calendars/`) are licensed under **[CC BY 4.0](LICENSE-DATA)**; scripts, schemas, and agent skills are licensed under **[MIT](LICENSE-CODE)**. The terminology release (`ecoterm v1.0`, G2) incorporates 7 attributed upstream sources under their respective licenses (`CC-BY-4.0`, `CC0-1.0`, and `LicenseRef-UN-Public-Domain-Official-Decision`); no upstream endorsement is implied (see [`NOTICE`](NOTICE)).
 - **Maintainer:** Maintained by Prof. Juan Li's research group at Xi'an Jiaotong-Liverpool University · [juanli.me](https://juanli.me).
 
 The [`submission_decision` field](data/journals-policy.json) lists supported costs and image rules for a standard research article. For PNAS, delayed access and immediate OA totals are shown separately by publication volume.

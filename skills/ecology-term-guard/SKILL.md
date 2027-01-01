@@ -3,7 +3,7 @@ name: ecology-term-guard
 description: Use ecoterm to translate ecology manuscripts between English and Chinese, resolve ambiguous terminology, lint drafts and guard Chinese edits against changes in scientific meaning.
 ---
 
-Run the installed `ecoterm` CLI on UTF-8 files. Keep drafts local.
+Run the installed `ecoterm` CLI on UTF-8 files against the 152-term G2 bilingual glossary (`data/glossary/`: 142 curated ecology senses + 10 merged UN CBD-KMGBF official terms, 37 literature-backed contrastive pairs). Keep drafts local.
 
 1. Scan with `ecoterm scan paper.md --out paper.terms.json`. Run `ecoterm pack paper.terms.json`. Use only this selection. Respect per-span decisions. Resolve suggestions from context and leave abstentions alone.
 2. Write `draft.md`. Run `ecoterm check draft.md`, fix errors and inspect warnings. Preserve the reviewed draft.

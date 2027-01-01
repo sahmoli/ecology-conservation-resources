@@ -103,7 +103,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "a687150d2a24019ac7ed00b204f5ce293eb0109e50bd2aa629c309be34453fcb"
+        "spdx:checksumValue": "1ecb65a15f4243ac006d2d306c46be7c15fc871a2c6e63102c20187767f7521b"
       }
     },
     {
@@ -127,7 +127,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "9155550695d4b2179b03af0a46349eea87bd7b50b3ca2438fbafdf7f4aaed97b"
+        "spdx:checksumValue": "16a59c7a73c2918d439c4aa7eee82a9e1c57eaeccb17349884bc871e0af7e987"
       }
     },
     {
@@ -199,7 +199,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "6a59667231580c9f6689e632f3a02c5f6bffff7830c85de6fd94e21ae4a4d2a0"
+        "spdx:checksumValue": "925735c78e284cc47c242f6c2526511402914ca7dfc1dc8141ebd1eed5f039f0"
       }
     },
     {
@@ -271,7 +271,55 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "77fc98b1e3bc3668cd72c69cbf2ce2aca686e6eb168f3b315fab165bc858ea92"
+        "spdx:checksumValue": "3c77a7703fa72af638f3b7b1350fac7ca044dbf2c14f2fbd2f5590e567a3ab1a"
+      }
+    },
+    {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/ecology-core.skos.jsonld",
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "unknown"
+      },
+      "dct:accessRights": {
+        "@value": "derived_artifact"
+      },
+      "dct:format": {
+        "@value": "application/ld+json"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "data/glossary/ecology-core.skos.jsonld"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "e0e86777e8d2f22ca213027122a603e5931fafa0c781eed78a061faff082a179"
+      }
+    },
+    {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/ecology-core.tbx",
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": {
+        "@id": "unknown"
+      },
+      "dct:accessRights": {
+        "@value": "derived_artifact"
+      },
+      "dct:format": {
+        "@value": "application/xml"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "data/glossary/ecology-core.tbx"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "7f53f1cfde5fa74ca90ed6e941ddd5509f6b21dfc05b76a9ff280cd8f31086b1"
       }
     },
     {
@@ -295,7 +343,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "87a045154d72fd8a567808b3d3d589dfb5c7abb97cbff3807771c8e7d1d43661"
+        "spdx:checksumValue": "732ecf90469485780af87c641c20b48a521555c50645afe030ca17a8e4bec400"
       }
     },
     {
@@ -319,7 +367,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "c44dbd8effcb8445b1458a5a2e224ebe21b63e7bdc41ae7b64b9197262864c0c"
+        "spdx:checksumValue": "03caa6ace0f67206e926cf15c2e09e334efaf4d8421c90b1224788bf83f71a03"
       }
     },
     {
@@ -343,7 +391,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "85325ed582100b9e4d49734a9989e923ff6f04621a55a32b2696ebe72c90c1a0"
+        "spdx:checksumValue": "2d7436734c6897aec6d6ff53ec5a4098f0ccd093f34f8e0aaa1dcf1c159aef17"
       }
     },
     {
@@ -391,7 +439,7 @@
         "spdx:algorithm": {
           "@id": "spdx:checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "02395484d514a96671788abb395d0240cfe22bc6c179af0b7bfac7674c8ea537"
+        "spdx:checksumValue": "c9dda250c286d49d7e3426d3619e19084ec46579e8bb5c89abed136de2a824a6"
       }
     },
     {
@@ -727,7 +775,7 @@
   ],
   "dct:description": {
     "@language": "en",
-    "@value": "Open ecology and conservation research resources compiled via AI-assisted curation from official sources with deterministic release identity, including 66 grants, 70 journals, 55 reporting standards, 28 conferences, 142 bilingual glossary senses and RFC 5545 calendars. Automated validation does not replace user verification against official URLs."
+    "@value": "Open ecology and conservation research resources compiled via AI-assisted curation from official sources with deterministic release identity, including 66 grants, 70 journals, 55 reporting standards, 28 conferences, 152 bilingual glossary senses and RFC 5545 calendars. Automated validation does not replace user verification against official URLs."
   },
   "dct:identifier": "v2027.1.2",
   "dct:issued": "2027-01-01T00:00:00Z",

@@ -18,7 +18,7 @@ from typing import Any
 UNKNOWN = "unknown"
 VALID_RIGHTS = {"known", "unknown", "restricted", "unavailable"}
 VALID_DEADLINE_KINDS = {"unknown", "official", "closed", "rolling", "estimated"}
-EXPECTED_GLOSSARY_SENSES = 142
+EXPECTED_GLOSSARY_SENSES = 152
 HEX40 = re.compile(r"^[0-9a-f]{40}$")
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -126,6 +126,8 @@ def glossary_cleanliness(root: Path) -> dict[str, Any]:
         raise ValueError(
             f"glossary/termbase sense count mismatch: glossary={len(entries)}, termbase={len(termbase_entries)}, expected={EXPECTED_GLOSSARY_SENSES}"
         )
+    if any(row.get("wikidata_qid") for row in termbase_entries):
+        raise ValueError("termbase entries must not retain Wikidata clutter")
     for row in entries:
         for field in ("sense_id", "en_us", "zh_pref"):
             value = row.get(field)
@@ -133,9 +135,9 @@ def glossary_cleanliness(root: Path) -> dict[str, Any]:
                 raise ValueError(f"glossary {field} is empty/unknown: {row.get('sense_id')}")
             if any(ord(ch) < 32 and ch not in "\t" for ch in value):
                 raise ValueError(f"glossary {field} contains control characters: {row.get('sense_id')}")
-        forbidden = row.get("forbidden_zh") or []
-        if row["zh_pref"] in forbidden:
-            raise ValueError(f"glossary preferred translation is forbidden: {row.get('sense_id')}")
+        pitfalls = row.get("pitfall_zh") or row.get("forbidden_zh") or []
+        if row["zh_pref"] in pitfalls:
+            raise ValueError(f"glossary preferred translation is listed as pitfall: {row.get('sense_id')}")
     tsv_lines = (root / "data/glossary/glossary-translate.tsv").read_text(encoding="utf-8-sig").splitlines()
     if len(tsv_lines) - 1 != EXPECTED_GLOSSARY_SENSES:
         raise ValueError(f"glossary-translate.tsv row count mismatch: expected {EXPECTED_GLOSSARY_SENSES}, got {len(tsv_lines) - 1}")
@@ -143,16 +145,43 @@ def glossary_cleanliness(root: Path) -> dict[str, Any]:
         cells = line.split("\t")
         if any(cell.strip().lower() == UNKNOWN for cell in cells):
             raise ValueError(f"glossary-translate.tsv contains literal unknown cell at line {idx}")
+    tbx_text = (root / "data/glossary/ecology-core.tbx").read_text(encoding="utf-8-sig")
+    tbx_count = tbx_text.count("<conceptEntry")
+    if tbx_count != EXPECTED_GLOSSARY_SENSES:
+        raise ValueError(f"ecology-core.tbx conceptEntry count mismatch: expected {EXPECTED_GLOSSARY_SENSES}, got {tbx_count}")
+    skos_doc = read_json(root, "data/glossary/ecology-core.skos.jsonld")
+    skos_concepts = [
+        node for node in skos_doc.get("@graph", [])
+        if "skos:Concept" in (node.get("@type") if isinstance(node.get("@type"), list) else [node.get("@type")])
+    ]
+    if len(skos_concepts) != EXPECTED_GLOSSARY_SENSES:
+        raise ValueError(f"ecology-core.skos.jsonld Concept count mismatch: expected {EXPECTED_GLOSSARY_SENSES}, got {len(skos_concepts)}")
     expected_str = str(EXPECTED_GLOSSARY_SENSES)
     for rel in GLOSSARY_COUNT_DOCS:
         doc_text = (root / rel).read_text(encoding="utf-8-sig")
         if expected_str not in doc_text:
             raise ValueError(f"{rel} does not agree on {EXPECTED_GLOSSARY_SENSES} glossary senses")
-    return {"entries": len(entries), "termbase_entries": len(termbase_entries), "tsv_unknown_cells": 0, "docs_aligned": list(GLOSSARY_COUNT_DOCS), "ok": True}
+    return {
+        "entries": len(entries),
+        "termbase_entries": len(termbase_entries),
+        "tbx_concepts": tbx_count,
+        "skos_concepts": len(skos_concepts),
+        "tsv_unknown_cells": 0,
+        "docs_aligned": list(GLOSSARY_COUNT_DOCS),
+        "ok": True,
+    }
 
 
 def _is_derived_artifact(name: str) -> bool:
-    return name in {"data/canonical_records.json", "data/canonical_migration_report.json"} or name.startswith("data/exports/")
+    return (
+        name in {
+            "data/canonical_records.json",
+            "data/canonical_migration_report.json",
+            "data/glossary/ecology-core.tbx",
+            "data/glossary/ecology-core.skos.jsonld",
+        }
+        or name.startswith("data/exports/")
+    )
 
 
 def sidecars(root: Path) -> dict[str, Any]:
@@ -185,7 +214,7 @@ def sidecars(root: Path) -> dict[str, Any]:
         raise ValueError("PROV sidecar lacks release entity/activity")
     for used in activities[0].get("prov:used", []):
         used_id = str(used.get("@id", ""))
-        if "/data/canonical_" in used_id or "/data/exports/" in used_id:
+        if any(marker in used_id for marker in ("/data/canonical_", "/data/exports/", "/ecology-core.tbx", "/ecology-core.skos.jsonld")):
             raise ValueError(f"PROV activity lists derived artifact as source input: {used_id}")
     for name in expected:
         entity = entities.get(f"{base}/distribution/{name}")

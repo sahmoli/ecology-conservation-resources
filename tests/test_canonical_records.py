@@ -17,7 +17,7 @@ class CanonicalRecordsTests(unittest.TestCase):
 
     def test_expected_counts_and_unique_ids(self):
         records = self.doc["records"]
-        self.assertEqual(self.doc["record_count"], 400)
+        self.assertEqual(self.doc["record_count"], 410)
         self.assertEqual(len({row["id"] for row in records}), len(records))
         self.assertEqual(self.doc["counts"]["grant"], 66)
         self.assertEqual(self.doc["counts"]["journal"], 70)
@@ -26,7 +26,7 @@ class CanonicalRecordsTests(unittest.TestCase):
         self.assertEqual(self.doc["counts"]["conference"], 28)
         self.assertEqual(self.doc["counts"]["seminar_series"], 20)
         self.assertEqual(self.doc["counts"]["seminar_talk"], 4)
-        self.assertEqual(self.doc["counts"]["glossary_sense"], 142)
+        self.assertEqual(self.doc["counts"]["glossary_sense"], 152)
 
     def test_source_record_and_unknown_policy_are_lossless(self):
         row = self.doc["records"][0]
@@ -71,10 +71,17 @@ class CanonicalRecordsTests(unittest.TestCase):
         standards = [r for r in records if r["resource_type"] == "standard"]
         self.assertTrue(all(r["provenance"]["source"] == r["extensions"]["raw_record"]["provenance"] for r in standards))
 
+        glossary_recs = [r for r in records if r["resource_type"] == "glossary_sense"]
+        self.assertEqual(len(glossary_recs), 152)
+        self.assertTrue(all(r["rights"]["status"] == "known" for r in glossary_recs))
+        kmgbf_recs = [r for r in glossary_recs if r["extensions"]["raw_record"].get("source_id") == "CBD-KMGBF"]
+        self.assertEqual(len(kmgbf_recs), 10)
+        self.assertTrue(all(r["rights"]["expression"] == "LicenseRef-UN-Public-Domain-Official-Decision" for r in kmgbf_recs))
+
     def test_validator_receipt_passes(self):
         receipt = validate_canonical.audit(ROOT)
         self.assertEqual(receipt["status"], "passed")
-        self.assertEqual(receipt["record_count"], 400)
+        self.assertEqual(receipt["record_count"], 410)
         self.assertTrue(all(item["ok"] for item in receipt["source_id_parity"].values()))
 
 

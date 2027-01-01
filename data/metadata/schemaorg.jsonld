@@ -2,14 +2,14 @@
   "@context": "https://schema.org",
   "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2",
   "@type": "Dataset",
-  "canonicalRecordCount": 400,
+  "canonicalRecordCount": 410,
   "creator": {
     "@type": "Person",
     "name": "Juan Li",
     "url": "https://juanli.me/"
   },
   "dateModified": "2027-01-01T00:00:00Z",
-  "description": "Open ecology and conservation research resources compiled via AI-assisted curation from official sources with deterministic release identity, including 66 grants, 70 journals, 55 reporting standards, 28 conferences, 142 bilingual glossary senses and RFC 5545 calendars. Automated validation does not replace user verification against official URLs.",
+  "description": "Open ecology and conservation research resources compiled via AI-assisted curation from official sources with deterministic release identity, including 66 grants, 70 journals, 55 reporting standards, 28 conferences, 152 bilingual glossary senses and RFC 5545 calendars. Automated validation does not replace user verification against official URLs.",
   "distribution": [
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/calendars/deadlines-all.ics",
@@ -45,7 +45,7 @@
       "contentUrl": "unknown",
       "encodingFormat": "application/json",
       "name": "data/canonical_migration_report.json",
-      "sha256": "a687150d2a24019ac7ed00b204f5ce293eb0109e50bd2aa629c309be34453fcb"
+      "sha256": "1ecb65a15f4243ac006d2d306c46be7c15fc871a2c6e63102c20187767f7521b"
     },
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/canonical_records.json",
@@ -54,7 +54,7 @@
       "contentUrl": "unknown",
       "encodingFormat": "application/json",
       "name": "data/canonical_records.json",
-      "sha256": "9155550695d4b2179b03af0a46349eea87bd7b50b3ca2438fbafdf7f4aaed97b"
+      "sha256": "16a59c7a73c2918d439c4aa7eee82a9e1c57eaeccb17349884bc871e0af7e987"
     },
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/conferences.csv",
@@ -81,7 +81,7 @@
       "contentUrl": "unknown",
       "encodingFormat": "application/json",
       "name": "data/exports/citation-export.json",
-      "sha256": "6a59667231580c9f6689e632f3a02c5f6bffff7830c85de6fd94e21ae4a4d2a0"
+      "sha256": "925735c78e284cc47c242f6c2526511402914ca7dfc1dc8141ebd1eed5f039f0"
     },
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/exports/citations.bib",
@@ -108,7 +108,25 @@
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/ef1b925a0e16570de03366f143f90af98927a12c/data/glossary/README.md",
       "encodingFormat": "text/markdown",
       "name": "data/glossary/README.md",
-      "sha256": "77fc98b1e3bc3668cd72c69cbf2ce2aca686e6eb168f3b315fab165bc858ea92"
+      "sha256": "3c77a7703fa72af638f3b7b1350fac7ca044dbf2c14f2fbd2f5590e567a3ab1a"
+    },
+    {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/ecology-core.skos.jsonld",
+      "@type": "DataDownload",
+      "availability": "derived_artifact",
+      "contentUrl": "unknown",
+      "encodingFormat": "application/ld+json",
+      "name": "data/glossary/ecology-core.skos.jsonld",
+      "sha256": "e0e86777e8d2f22ca213027122a603e5931fafa0c781eed78a061faff082a179"
+    },
+    {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/ecology-core.tbx",
+      "@type": "DataDownload",
+      "availability": "derived_artifact",
+      "contentUrl": "unknown",
+      "encodingFormat": "application/xml",
+      "name": "data/glossary/ecology-core.tbx",
+      "sha256": "7f53f1cfde5fa74ca90ed6e941ddd5509f6b21dfc05b76a9ff280cd8f31086b1"
     },
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary-translate.tsv",
@@ -117,7 +135,7 @@
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/ef1b925a0e16570de03366f143f90af98927a12c/data/glossary/glossary-translate.tsv",
       "encodingFormat": "text/tab-separated-values",
       "name": "data/glossary/glossary-translate.tsv",
-      "sha256": "87a045154d72fd8a567808b3d3d589dfb5c7abb97cbff3807771c8e7d1d43661"
+      "sha256": "732ecf90469485780af87c641c20b48a521555c50645afe030ca17a8e4bec400"
     },
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary.csv",
@@ -126,7 +144,7 @@
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/ef1b925a0e16570de03366f143f90af98927a12c/data/glossary/glossary.csv",
       "encodingFormat": "text/csv",
       "name": "data/glossary/glossary.csv",
-      "sha256": "c44dbd8effcb8445b1458a5a2e224ebe21b63e7bdc41ae7b64b9197262864c0c"
+      "sha256": "03caa6ace0f67206e926cf15c2e09e334efaf4d8421c90b1224788bf83f71a03"
     },
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary.json",
@@ -135,7 +153,7 @@
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/ef1b925a0e16570de03366f143f90af98927a12c/data/glossary/glossary.json",
       "encodingFormat": "application/json",
       "name": "data/glossary/glossary.json",
-      "sha256": "85325ed582100b9e4d49734a9989e923ff6f04621a55a32b2696ebe72c90c1a0"
+      "sha256": "2d7436734c6897aec6d6ff53ec5a4098f0ccd093f34f8e0aaa1dcf1c159aef17"
     },
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/pdf2zh-core.csv",
@@ -153,7 +171,7 @@
       "contentUrl": "https://raw.githubusercontent.com/sahmoli/ecology-conservation-resources/ef1b925a0e16570de03366f143f90af98927a12c/data/glossary/termbase.json",
       "encodingFormat": "application/json",
       "name": "data/glossary/termbase.json",
-      "sha256": "02395484d514a96671788abb395d0240cfe22bc6c179af0b7bfac7674c8ea537"
+      "sha256": "c9dda250c286d49d7e3426d3619e19084ec46579e8bb5c89abed136de2a824a6"
     },
     {
       "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/grants.csv",

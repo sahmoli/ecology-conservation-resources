@@ -15,7 +15,7 @@
       ]
     },
     "glossary_parity": {
-      "core_senses": 142,
+      "core_senses": 152,
       "ok": true
     },
     "ics_event_counts": {
@@ -33,7 +33,7 @@
       "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c"
     },
     "sha256": {
-      "files": 31,
+      "files": 33,
       "ok": true
     }
   },
@@ -54,8 +54,8 @@
       "ok": true
     },
     "glossary_core": {
-      "actual": 142,
-      "expected": 142,
+      "actual": 152,
+      "expected": 152,
       "ok": true
     },
     "grants": {
@@ -110,10 +110,17 @@
     },
     "glossary": {
       "extra": [],
-      "left_count": 142,
+      "left_count": 152,
       "missing": [],
       "ok": true,
-      "right_count": 142
+      "right_count": 152
+    },
+    "glossary_termbase": {
+      "extra": [],
+      "left_count": 152,
+      "missing": [],
+      "ok": true,
+      "right_count": 152
     },
     "grants": {
       "extra": [],

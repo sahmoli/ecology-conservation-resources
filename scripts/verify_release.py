@@ -123,6 +123,9 @@ def audit(read_bytes):
     _compare_count(receipt, "seminars_upcoming", len(_items(seminars, "upcoming_talks")), counts.get("seminars_upcoming"))
     glossary_entries = _items(glossary, "entries")
     _compare_count(receipt, "glossary_core", len(glossary_entries), counts.get("glossary_core"))
+    termbase = _json(read_bytes, "data/glossary/termbase.json")
+    termbase_entries = _items(termbase, "entries")
+    _compare_ids(receipt, "glossary_termbase", {str(x.get("sense_id", "")) for x in glossary_entries}, {str(x.get("sense_id", "")) for x in termbase_entries})
 
     _compare_ids(receipt, "grants", {str(x.get("id", "")) for x in _items(grants, "items")}, _ids(_csv_rows(read_bytes, "data/grants.csv"), "id"))
     _compare_ids(receipt, "journals", {str(x.get("id", "")) for x in _items(journals, "items")}, _ids(_csv_rows(read_bytes, "data/journals.csv"), "id"))

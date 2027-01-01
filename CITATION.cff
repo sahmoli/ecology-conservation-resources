@@ -23,4 +23,4 @@ keywords:
   - bilingual terminology
   - open science
   - ics calendar
-abstract: "Open, allowlist-filtered datasets (66 grants, 70 core journals & rolling CFPs, 55 reporting standards & 6 repository routes, 28 conferences, 20 seminar series), RFC 5545 deadline calendars, and a deterministic EN-ZH bilingual terminology standard (142 core concept senses with 62 red-flag warnings, 37 contrastive cards, 134 polysemy-filtered CSV pairs, and 125 attributed FAO AGROVOC reference labels) for ecology and conservation biology researchers."
+abstract: "Open, allowlist-filtered datasets compiled via AI-assisted curation from official sources (66 grants, 70 core journals & rolling CFPs, 55 reporting standards & 6 repository routes, 28 conferences, 20 seminar series), RFC 5545 deadline calendars, and a deterministic EN-ZH bilingual terminology dataset (152 bilingual glossary terms: 142 curated ecology senses + 10 merged official UN CBD-KMGBF terms, 37 literature-backed contrastive pairs, 61 translation-pitfall notes, 134 polysemy-filtered CSV pairs, TBX/SKOS exports, and 125 attributed FAO AGROVOC reference labels) for ecology and conservation biology researchers."

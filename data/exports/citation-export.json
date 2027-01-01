@@ -1264,6 +1264,56 @@
     },
     {
       "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_biodiversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_biosafety",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_connectivity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_ecological_integrity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_genetic_diversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_nature_based_solutions",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_natures_contributions_to_people",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_ocean_acidification",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_oecm",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:policy.kmgbf_pollination",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
       "id": "glossary_sense:policy.kunming_montreal_global_biodiversity_framework",
       "reason": "missing explicit citation identifier or title"
     },
@@ -2118,7 +2168,7 @@
       "reason": "missing explicit citation identifier or title"
     }
   ],
-  "omitted_count": 286,
+  "omitted_count": 296,
   "release_id": "v2027.1.2",
   "schema_version": "eco-citation-export/v1",
   "source": "data/canonical_records.json",

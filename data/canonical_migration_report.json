@@ -1,7 +1,7 @@
 {
   "counts": {
     "conference": 28,
-    "glossary_sense": 142,
+    "glossary_sense": 152,
     "grant": 66,
     "journal": 70,
     "journal_cfp": 15,
@@ -10,7 +10,7 @@
     "standard": 55
   },
   "generated_at_utc": "2027-01-01T00:00:00Z",
-  "record_count": 400,
+  "record_count": 410,
   "release_id": "v2027.1.2",
   "schema_version": "eco-resources-canonical-migration/v1",
   "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c",
@@ -304,7 +304,7 @@
       }
     },
     {
-      "canonical_count": 142,
+      "canonical_count": 152,
       "canonical_id_prefix": "glossary_sense:",
       "field_mapping": {
         "accessed_at": "unavailable in native record -> unknown",
@@ -314,23 +314,23 @@
         "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
-        "rights": "glossary.sources[].license_expression",
+        "rights": "glossary.sources[] license matched by entry source_id (CC-BY-4.0 / LicenseRef-UN-Public-Domain-Official-Decision)",
         "slug": "deterministic slug from resource_type and id",
-        "source_url": "glossary.sources[].source_url",
+        "source_url": "glossary.sources[] matched by entry source_id",
         "title_en": "en_us/en_uk",
         "title_zh": "zh_pref",
         "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "glossary_sense",
-      "source_count": 142,
+      "source_count": 152,
       "source_id_field": "sense_id",
       "source_path": "data/glossary/glossary.json#entries",
       "unknown_counts": {
-        "accessed_at": 142,
+        "accessed_at": 152,
         "content_hash": 0,
         "id": 0,
-        "official_url": 142,
+        "official_url": 152,
         "provenance": 0,
         "release_id": 0,
         "resource_type": 0,

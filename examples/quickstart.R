@@ -20,7 +20,7 @@ db_zero <- subset(journals, review_model == "double" & zero_fee_path == "true",
                   select = c("name_en", "oa_mode", "guidelines_url"))
 print(head(db_zero, 10))
 
-# Example 2: Look up red-flag EN->ZH mistranslations in the canonical glossary
-rf_hits <- subset(glossary, grepl("基石物种|实现生态位|生态利基", forbidden_zh),
-                  select = c("sense_id", "en_us", "zh_pref", "forbidden_zh"))
+# Example 2: Look up EN->ZH translation pitfalls in the canonical glossary
+rf_hits <- subset(glossary, grepl("拱心石物种|已实现生态位|生态利基", pitfall_zh),
+                  select = c("sense_id", "en_us", "zh_pref", "pitfall_zh"))
 print(rf_hits)

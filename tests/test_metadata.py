@@ -34,17 +34,20 @@ class MetadataContractTests(unittest.TestCase):
         derived = [
             item for item in schema["distribution"]
             if item["name"].startswith(("data/canonical_", "data/exports/"))
+            or item["name"] in {"data/glossary/ecology-core.tbx", "data/glossary/ecology-core.skos.jsonld"}
         ]
-        self.assertEqual(len(derived), 5)
+        self.assertEqual(len(derived), 7)
         self.assertTrue(all(item["contentUrl"] == "unknown" and item["availability"] == "derived_artifact" for item in derived))
         by_name = {item["name"]: item for item in schema["distribution"]}
         self.assertEqual(by_name["data/exports/citations.bib"]["encodingFormat"], "application/x-bibtex")
         self.assertEqual(by_name["data/exports/citations.ris"]["encodingFormat"], "application/x-research-info-systems")
+        self.assertEqual(by_name["data/glossary/ecology-core.tbx"]["encodingFormat"], "application/xml")
+        self.assertEqual(by_name["data/glossary/ecology-core.skos.jsonld"]["encodingFormat"], "application/ld+json")
 
         prov = json.loads((ROOT / "data/metadata/prov.jsonld").read_text(encoding="utf-8"))
         activity = next(item for item in prov["@graph"] if item.get("@type") == "prov:Activity")
         used_ids = [item.get("@id", "") for item in activity.get("prov:used", [])]
-        self.assertFalse(any("/data/canonical_" in u or "/data/exports/" in u for u in used_ids))
+        self.assertFalse(any(m in u for u in used_ids for m in ("/data/canonical_", "/data/exports/", "/ecology-core.tbx", "/ecology-core.skos.jsonld")))
 
     def test_generation_is_deterministic(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -37,6 +37,9 @@ LICENSE_MAP: dict[str, tuple[str, str, str]] = {
     "CC-BY-NC": ("restricted", "CC-BY-NC", "https://creativecommons.org/licenses/by-nc/4.0/"),
     "PUBLISHER_TERMS_LINK_ONLY": ("restricted", "PUBLISHER_TERMS_LINK_ONLY", UNKNOWN),
     "PROPRIETARY_STANDARD_LINK_ONLY": ("restricted", "PROPRIETARY_STANDARD_LINK_ONLY", UNKNOWN),
+    "LICENSEREF-UN-PUBLIC-DOMAIN-OFFICIAL-DECISION": ("known", "LicenseRef-UN-Public-Domain-Official-Decision", "https://digitallibrary.un.org/record/4080812"),
+    "UN/CBD PUBLIC DOCUMENT": ("known", "LicenseRef-UN-Public-Domain-Official-Decision", "https://www.cbd.int/terms"),
+    "UN-CBD": ("known", "LicenseRef-UN-Public-Domain-Official-Decision", "https://www.cbd.int/terms"),
 }
 
 
@@ -190,7 +193,7 @@ def field_mapping(resource_type: str) -> dict[str, str]:
         "journal_cfp": {"id": "journal_en + topic_en + deadline", "title_en": "topic_en", "title_zh": "topic_zh", "official_url": "official_url"},
         "standard": {"title_en": "title_en", "title_zh": "title_zh", "official_url": "official_url", "rights": "source_license when it is an explicit SPDX-like expression"},
         "seminar_talk": {"id": "uid", "title_en": "title", "title_zh": "series_zh + title (no inferred translation)", "official_url": "official_url", "deadline": "not applicable -> unknown"},
-        "glossary_sense": {"id": "sense_id", "title_en": "en_us/en_uk", "title_zh": "zh_pref", "source_url": "glossary.sources[].source_url", "rights": "glossary.sources[].license_expression"},
+        "glossary_sense": {"id": "sense_id", "title_en": "en_us/en_uk", "title_zh": "zh_pref", "source_url": "glossary.sources[] matched by entry source_id", "rights": "glossary.sources[] license matched by entry source_id (CC-BY-4.0 / LicenseRef-UN-Public-Domain-Official-Decision)"},
     }
     return {**common, **overrides.get(resource_type, {})}
 
@@ -312,19 +315,28 @@ def source_bundle(root: Path) -> tuple[list[dict[str, Any]], list[dict[str, Any]
     records: list[dict[str, Any]] = []
     reports: list[dict[str, Any]] = []
 
-    def add_source(source_path: str, resource_type: str, items: Iterable[dict[str, Any]], *, dataset_license: str | None, checked_at: Any, source_override: str | None = None, parent_map: dict[str, str] | None = None) -> None:
+    def add_source(source_path: str, resource_type: str, items: Iterable[dict[str, Any]], *, dataset_license: str | None, checked_at: Any, source_override: str | None = None, parent_map: dict[str, str] | None = None, source_meta_map: dict[str, dict[str, Any]] | None = None) -> None:
         items = list(items)
         mapped: list[dict[str, Any]] = []
         for item in items:
             parent_id = (parent_map or {}).get(text(first(item, "series_id", default="")))
+            item_license = dataset_license
+            item_checked = checked_at
+            item_source_url = source_override
+            if source_meta_map:
+                src_meta = source_meta_map.get(text(item.get("source_id"), default=""))
+                if src_meta:
+                    item_license = src_meta.get("license_expression") or src_meta.get("license") or item_license
+                    item_checked = src_meta.get("rights_checked_at") or item_checked
+                    item_source_url = src_meta.get("source_url") or item_source_url
             mapped.append(
                 canonical_record(
                     item,
                     resource_type=resource_type,
                     source_path=source_path,
-                    dataset_license=dataset_license,
-                    dataset_checked_at=checked_at,
-                    source_url_override=source_override,
+                    dataset_license=item_license,
+                    dataset_checked_at=item_checked,
+                    source_url_override=item_source_url,
                     parent_id=parent_id,
                     reference_date=reference_date,
                 )
@@ -371,8 +383,23 @@ def source_bundle(root: Path) -> tuple[list[dict[str, Any]], list[dict[str, Any]
     add_source("data/seminars.json#upcoming_talks", "seminar_talk", seminars.get("upcoming_talks", []), dataset_license=seminars.get("license"), checked_at=seminars.get("checked_at"), parent_map=series_ids)
 
     glossary = load_json(root, "data/glossary/glossary.json")
-    glossary_source = (glossary.get("sources") or [{}])[0]
-    add_source("data/glossary/glossary.json#entries", "glossary_sense", glossary.get("entries", []), dataset_license=glossary_source.get("license_expression"), checked_at=glossary_source.get("rights_checked_at"), source_override=glossary_source.get("source_url"))
+    glossary_sources = glossary.get("sources") or [{}]
+    glossary_source = glossary_sources[0]
+    glossary_source_map = {
+        str(src.get("source_id")): src
+        for src in glossary_sources
+        if isinstance(src, dict) and src.get("source_id")
+    }
+    glossary_checked = glossary_source.get("rights_checked_at") or release.get("glossary_updated_date") or release.get("checked_date_bjt")
+    add_source(
+        "data/glossary/glossary.json#entries",
+        "glossary_sense",
+        glossary.get("entries", []),
+        dataset_license=glossary_source.get("license_expression") or glossary_source.get("license"),
+        checked_at=glossary_checked,
+        source_override=glossary_source.get("source_url"),
+        source_meta_map=glossary_source_map,
+    )
     for row in records:
         row["release_id"] = release_id
         row["version"] = release_id

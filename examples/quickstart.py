@@ -37,11 +37,11 @@ def main() -> None:
     for j in db_zero[:5]:
         print(f"  - {j['name_en']} ({j['oa_mode']}) -> {j['guidelines_url']}")
 
-    # Example 2: Catch common EN->ZH red-flag mistranslations
-    probes = ("基石物种", "生态利基", "实现生态位")
-    print("\nRed-flag mistranslation checks:")
+    # Example 2: Catch common EN->ZH translation pitfalls
+    probes = ("拱心石物种", "生态利基", "已实现生态位")
+    print("\nTranslation-pitfall checks:")
     for q in probes:
-        hits = [g for g in glossary if q in g.get("forbidden_zh", "")]
+        hits = [g for g in glossary if q in (g.get("pitfall_zh") or g.get("forbidden_zh", ""))]
         for h in hits:
             print(f"  - Avoid '{q}' -> {h['zh_pref']} ({h['en_us']}) [{h['sense_id']}]")
 
