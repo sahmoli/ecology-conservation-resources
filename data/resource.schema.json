@@ -35,7 +35,7 @@
     "license": {"type": ["string", "null"]},
     "rights": {"type": "object", "required": ["status"], "additionalProperties": true, "properties": {"status": {"type": "string", "enum": ["known", "unknown", "restricted", "unavailable"]}, "expression": {"type": ["string", "null"]}, "url": {"type": ["string", "null"]}}},
     "citation": {"type": ["string", "object", "null"]},
-    "provenance": {"type": "object", "required": ["source"], "additionalProperties": true, "properties": {"source": {"type": "string", "enum": ["source", "meeting", "ai-draft", "juan-confirmed"]}, "source_record": {"type": ["string", "null"]}, "processing": {"type": ["string", "array", "null"]}}},
+    "provenance": {"type": "object", "required": ["source"], "additionalProperties": true, "properties": {"source": {"type": "string", "enum": ["source", "meeting", "ai-draft", "ai-assisted", "primary_verified", "pi_reviewed", "juan-confirmed"]}, "source_record": {"type": ["string", "null"]}, "processing": {"type": ["string", "array", "null"]}}},
     "evidence_type": {"type": ["string", "null"]},
     "evidence_grade": {"type": ["string", "null"]},
     "confidence": {"type": ["number", "string", "null"]},

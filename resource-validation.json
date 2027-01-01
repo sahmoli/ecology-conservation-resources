@@ -15,11 +15,11 @@
       ]
     },
     "glossary_parity": {
-      "core_senses": 185,
+      "core_senses": 142,
       "ok": true
     },
     "ics_event_counts": {
-      "deadlines_all_ics_events": 42,
+      "deadlines_all_ics_events": 39,
       "deadlines_grants_ics_events": 19,
       "ok": true,
       "seminars_ics_events": 4
@@ -29,11 +29,11 @@
     },
     "manifest_safety": {
       "ok": true,
-      "release_id": "v2027.1.2-candidate",
-      "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e"
+      "release_id": "v2027.1.2",
+      "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c"
     },
     "sha256": {
-      "files": 28,
+      "files": 31,
       "ok": true
     }
   },
@@ -44,8 +44,8 @@
       "ok": true
     },
     "deadlines_all_ics_events": {
-      "actual": 42,
-      "expected": 42,
+      "actual": 39,
+      "expected": 39,
       "ok": true
     },
     "deadlines_grants_ics_events": {
@@ -54,8 +54,8 @@
       "ok": true
     },
     "glossary_core": {
-      "actual": 185,
-      "expected": 185,
+      "actual": 142,
+      "expected": 142,
       "ok": true
     },
     "grants": {
@@ -110,10 +110,10 @@
     },
     "glossary": {
       "extra": [],
-      "left_count": 185,
+      "left_count": 142,
       "missing": [],
       "ok": true,
-      "right_count": 185
+      "right_count": 142
     },
     "grants": {
       "extra": [],
@@ -137,8 +137,8 @@
       "right_count": 55
     }
   },
-  "manifest_release_id": "v2027.1.2-candidate",
-  "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e",
+  "manifest_release_id": "v2027.1.2",
+  "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c",
   "status": "passed",
   "warnings": [
     "External website parity and the observed /resources/ root redirect require the site repository gate."

@@ -1,6 +1,6 @@
 {
   "schema_version": "eco-resources-release/v1.0",
-  "source_mode": "local_git_candidate",
+  "source_mode": "local_git",
   "source_generation_id": "74d74003baacca42e561bc7f63e0b357764814575819170232294aac415f4e4d",
   "repository": "https://github.com/sahmoli/ecology-conservation-resources",
   "website": "https://juanli.me/resources/",
@@ -32,7 +32,7 @@
   "steady_state_magnitudes": {
     "grants": "60+",
     "journals": "70",
-    "glossary_core": "185",
+    "glossary_core": "142",
     "standards": "55",
     "conferences": "25+",
     "seminars_series": "20"
@@ -48,10 +48,10 @@
     "conferences": 28,
     "seminars_series": 20,
     "seminars_upcoming": 4,
-    "deadlines_all_ics_events": 42,
+    "deadlines_all_ics_events": 39,
     "deadlines_grants_ics_events": 19,
     "seminars_ics_events": 4,
-    "glossary_core": 185,
+    "glossary_core": 142,
     "glossary_reference_agrovoc": 125,
     "glossary_contrastive_cards": 37,
     "glossary_red_flags": 62,
@@ -64,33 +64,33 @@
     "glossary_journal_articles": 874
   },
   "sha256": {
-    "calendars/deadlines-all.ics": "bcc95f9b0e1cd3ee9fb6bddf016588a83ec79d3e3e3e4922219b2bd69cf0b735",
-    "calendars/deadlines-grants.ics": "94f53740c09cc72cc7b4f89289e9ac9c9d00d37efe3f8faf487d733c4d376854",
+    "calendars/deadlines-all.ics": "fb5d8cad5dc4ed835da884fa2b711941a505d039d123450500114f787776e815",
+    "calendars/deadlines-grants.ics": "fae51c13288d386a0749b0a455a3e1a865c8f0989f279efe036f9c02ad535f3c",
     "calendars/seminars.ics": "2b59fe06a467b237884f4ebf82f6052a3dc33c0c9208ba139228f920c3ba916d",
-    "data/canonical_migration_report.json": "dc8504b163a38d8be9b09dff3b4906f61cd2ee5f42618dcdcb050d43cabd9e72",
-    "data/canonical_records.json": "0405287a853f60dea778560bfd0b8d1e8afe244149cca5cdbfda74597740a56a",
+    "data/canonical_migration_report.json": "a687150d2a24019ac7ed00b204f5ce293eb0109e50bd2aa629c309be34453fcb",
+    "data/canonical_records.json": "9155550695d4b2179b03af0a46349eea87bd7b50b3ca2438fbafdf7f4aaed97b",
     "data/conferences.csv": "86c95171a0da06f79050283455a9909333ec00c8ac07bbfc99a7b4e85372e7a0",
     "data/conferences.json": "0da8976db37f628c604e323c5a8fc589d995daf286a1e1f156537369abc22dfa",
-    "data/exports/citation-export.json": "830e62683487419466bdf1f84fa9c57740c43e9e2735814fd50402554c289572",
-    "data/exports/citations.bib": "bd7323a52e0dad77f3d2dd302e87754bac86d3ef83839231a805f759a1f8a79a",
-    "data/exports/citations.ris": "c7be7e376745ca544e282b1d9169590d35449c1aa0f526e80dbcbd552125e74e",
-    "data/glossary/README.md": "00f514098859f53b9905e74ab4c23a8103aa8a4e36ab0271dac96d22d5b45d9a",
-    "data/glossary/glossary-translate.tsv": "16a11c80b7ed86d4e7e6444149de4034e56648196ca50c28bdf151706c8585d2",
-    "data/glossary/glossary.csv": "7968242206df9f1a7a550ef27cb67ec5018a850459c2bce47879d1f633e5fc4c",
-    "data/glossary/glossary.json": "e421fa84d723725c24e0b691ccc30b2dc5367a1b905b32a8c28a53ac7bd5b186",
+    "data/exports/citation-export.json": "6a59667231580c9f6689e632f3a02c5f6bffff7830c85de6fd94e21ae4a4d2a0",
+    "data/exports/citations.bib": "899a57561e2992ce025e0200d0fd6bda7bc91f466c80d4da20cd759c76851257",
+    "data/exports/citations.ris": "ad4cf3932554833b8583cf85822e6ea4cf5ea744a5085c8d1b205b9148cb3da4",
+    "data/glossary/README.md": "77fc98b1e3bc3668cd72c69cbf2ce2aca686e6eb168f3b315fab165bc858ea92",
+    "data/glossary/glossary-translate.tsv": "87a045154d72fd8a567808b3d3d589dfb5c7abb97cbff3807771c8e7d1d43661",
+    "data/glossary/glossary.csv": "c44dbd8effcb8445b1458a5a2e224ebe21b63e7bdc41ae7b64b9197262864c0c",
+    "data/glossary/glossary.json": "85325ed582100b9e4d49734a9989e923ff6f04621a55a32b2696ebe72c90c1a0",
     "data/glossary/pdf2zh-core.csv": "73ffb850e93bf4082236ce22bad78d27e4dc5e43d54c2739abe72ade62df4948",
     "data/glossary/termbase.json": "02395484d514a96671788abb395d0240cfe22bc6c179af0b7bfac7674c8ea537",
-    "data/grants.csv": "6390477ec7ea7489dbcf21009c4c244e88f894cae18615b5c0d2f4f189421829",
-    "data/grants.json": "ebf4d6511cdac51ad02a3e3f29eff5507d9f3360a67aedead517071ebcd664ef",
+    "data/grants.csv": "2f04e3acf0dd8d5517ff93133676f4351cd0f31e805cba08ef0b258d98b5b4a7",
+    "data/grants.json": "21b0af435f4d344303b87e66812346321856e7d1f95bc75b4fd6b3c55e1f0906",
     "data/journal-cfps.csv": "5e279d1fc7fc729c41a3e7f24fa3922525de85e65fc8a56acbf109f9feb185f1",
     "data/journals-policy.csv": "205422e3ad0c6db3b8179902c82ce59a2c1b4844c3a67e54e38779f54d24fa93",
-    "data/journals-policy.json": "787eaf3c80081b97cd9fbbcd17e0d1cdbfb9f9397b3121ab76de586485ad15da",
+    "data/journals-policy.json": "fdc6591788b8bcd95119d9c074363e70464d1fc1bbdedc4adeb7843cd86ba5b3",
     "data/journals.csv": "e7e38d229ddf2d5a669dfa0e6492bedccfcfc1ba7b9b7c2f32989f74ec500338",
     "data/journals.json": "900069a898873c522078a559778667e101a399620127ae297169215a5cb0150a",
-    "data/metadata/dcat.jsonld": "d39307db19b75e812bbc82e1ded2b58fb906c3da85c8c777a77fcbd921574532",
-    "data/metadata/prov.jsonld": "03fcb9e0c0e5596ae5db1f82a445de370b40e11a304256eba6b1d03310a8aeb9",
-    "data/metadata/schemaorg.jsonld": "46d97cfd2a5090944b144317d6a24a343e91ebfc8254d10b217b06add880fb67",
-    "data/seminars.json": "ba6c5cd8172a93bb52a9cf9aa63567feb776d3374d9f43e4fba1672d669e333b",
+    "data/metadata/dcat.jsonld": "870cf20e5ecefe843c1de8886b48964e0cd0490ff4c6813e7d1f11039e8a03af",
+    "data/metadata/prov.jsonld": "741229e1fd5f21cc40a359625acb6cab24dc23797804318ff840af0e9127702e",
+    "data/metadata/schemaorg.jsonld": "fc043731ea91d490180c85c8aef16872fe50d758f06fa75a19ef8bc8be0f1c52",
+    "data/seminars.json": "726d42d4d02c9b185a0921adb0885e6f6a3298348d8fc1a131da0fb0a9721504",
     "data/standards/repositories.csv": "8c2bf6cc353f6fb91703c63c3a9b230297f0ffb0a3fb8ebd080240027aa3b754",
     "data/standards/standards.csv": "71914d4bbf649fb2ec6380b0c4e8d21f7c516077c67bd9605efb713d9944b537",
     "data/standards/standards.json": "c6e03252464234e270524b2e8fd59b6914653305b53d439a6d614375b1a05b7a",
@@ -98,9 +98,9 @@
   },
   "checksum_algorithm": "sha256",
   "checksum_scope": "raw delivered bytes; LF data text, CRLF iCalendar",
-  "glossary_updated_date": "2026-12-25",
-  "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e",
-  "release_id": "v2027.1.2-candidate",
+  "glossary_updated_date": "2026-12-30",
+  "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c",
+  "release_id": "v2027.1.2",
   "canonical_schema_version": "eco-resource/v1.0",
   "file_list": [
     "calendars/deadlines-all.ics",
@@ -162,7 +162,7 @@
     ]
   },
   "validation_summary": {
-    "status": "candidate_verified_pending_publication",
+    "status": "verified",
     "validator": "scripts/validate_wave1.py",
     "checked_at_utc": "2027-01-01T00:00:00Z",
     "checks": [
@@ -184,8 +184,8 @@
       "sidecar_url_hash_references"
     ],
     "canonical_record_migration": "passed",
-    "external_site_parity": "pending_owner_acceptance_and_deployment",
-    "canonical_records": 443,
+    "external_site_parity": "pending_site_repository_deployment",
+    "canonical_records": 400,
     "structured_metadata": "passed"
   },
   "changelog": [
@@ -206,21 +206,9 @@
       "summary": "Added deterministic Schema.org Dataset, DCAT 3 and PROV JSON-LD sidecars bound to release identity and SHA-256 inventory."
     },
     {
-      "release_id": "v2027.1.2-candidate",
-      "summary": "Owner-approved choice B promotes the 185-entry site glossary snapshot into a candidate canonical release. v2027.1.1 remains available in Git history and publication is pending acceptance."
+      "release_id": "v2027.1.2",
+      "summary": "Converged on clean 142-sense ecoterm v1.0 glossary (400 canonical records), removed 3 expired 2026-12-31 CFPs from upcoming deadlines-all.ics (39 events), fixed rights/deadline/provenance semantics, BibTeX/RIS syntax, and cross-platform JSON-LD sidecars."
     }
   ],
-  "candidate_status": "owner_approved_candidate_pending_publication",
-  "owner_decision": "B",
-  "glossary_source_commit": "dcedce3",
-  "glossary_site_commit": "812c8b85f516c6059ea64140bb24531a144a10dd",
-  "glossary_release_policy": "Promote the site 185-entry snapshot to the candidate canonical glossary. Preserve v2027.1.1 in Git history. Do not publish until owner acceptance.",
-  "historical_archives": [
-    {
-      "release_id": "v2027.1.1",
-      "path": "data/glossary/archive/v2027.1.1/glossary.json",
-      "sha256": "85325ed582100b9e4d49734a9989e923ff6f04621a55a32b2696ebe72c90c1a0",
-      "status": "preserved_in_candidate_git"
-    }
-  ]
+  "glossary_release_policy": "Clean 142-sense ecoterm v1.0 glossary aligned with v2027.1.1 (termbase_source_commit 3bc1c958e83ea590c69b7b9e6642ccc75c3fddb0)."
 }

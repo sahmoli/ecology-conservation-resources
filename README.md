@@ -108,7 +108,7 @@ This repository distributes **factual open datasets only** (and every directory 
 
 ## Curation Note, Citation & License
 
-> Automated processes collect and validate data. Targeted journal-policy checks compare primary sources field by field. Ordinary research costs, optional open access and page or colour charges are recorded separately where supported. Image rules carry the applicable source and scope. The policy tables record verification status and release acceptance is a separate step. Review the linked source before relying on a record.
+> Compiled via AI-assisted curation and automated extraction from official sources; entries have not been exhaustively human-audited line by line. Targeted journal-policy checks compare official pages field by field. Ordinary research costs, optional open access and page or colour charges are recorded separately where supported. Image rules carry the applicable source and scope. The policy tables record verification status and release acceptance is a separate step. Always verify final details against the linked official URL before relying on a record.
 
 Citation metadata is in [`CITATION.cff`](CITATION.cff). For the working data, cite a pinned Git commit and the manifest’s `source_generation_id`. For a historical release, cite its tag and asset.
 
@@ -123,4 +123,4 @@ Run `python scripts/verify_release.py .` at the repository root, or use the same
 
 ## Release governance
 
-The canonical record target is [`data/resource.schema.json`](data/resource.schema.json). The source-of-truth, baseline evidence, release checklist, and decision log are [`SOURCE_OF_TRUTH.md`](SOURCE_OF_TRUTH.md), [`AUDIT.md`](AUDIT.md), [`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md), [`DECISIONS.md`](DECISIONS.md), and [`REJECTED.md`](REJECTED.md). Run `python scripts/verify_release.py . --json` and `python scripts/validate_resources.py . --json` before citing a candidate release.
+The canonical record target is [`data/resource.schema.json`](data/resource.schema.json). The source-of-truth, baseline evidence, release checklist, and decision log are [`SOURCE_OF_TRUTH.md`](SOURCE_OF_TRUTH.md), [`AUDIT.md`](AUDIT.md), [`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md), [`DECISIONS.md`](DECISIONS.md), and [`REJECTED.md`](REJECTED.md). Run `python scripts/verify_release.py . --json` and `python scripts/validate_resources.py . --json` before citing a release.

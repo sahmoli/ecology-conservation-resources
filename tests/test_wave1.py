@@ -17,20 +17,48 @@ class Wave1HardeningTests(unittest.TestCase):
         canonical = build_canonical_records.canonical_record(row, resource_type="journal_cfp", source_path="data/journal-cfps.csv", dataset_license="CC-BY-4.0", dataset_checked_at="2027-01-01")
         self.assertEqual(canonical["title_en"], "Biodiversity recovery")
         self.assertEqual(canonical["title_zh"], "生物多样性恢复")
+        self.assertEqual(canonical["deadline"], {"kind": "official", "value": "2027-01-01"})
 
-    def test_rights_unknown_is_not_truthy_known(self):
-        rights, status = build_canonical_records.rights_state({}, None, "data/example.json")
-        self.assertEqual(status, "unknown")
-        self.assertEqual(rights["status"], "unknown")
-        self.assertFalse(rights["status"] == "known")
+    def test_expired_cfp_is_closed(self):
+        row = {"journal_en": "Example Journal", "topic_en": "Expired Topic", "topic_zh": "已截止专题", "deadline": "2026-12-31", "official_url": "https://example.org/cfp"}
+        canonical = build_canonical_records.canonical_record(row, resource_type="journal_cfp", source_path="data/journal-cfps.csv", dataset_license="CC-BY-4.0", dataset_checked_at="2027-01-01", reference_date="2027-01-01")
+        self.assertEqual(canonical["deadline"], {"kind": "closed", "value": "2026-12-31"})
+        self.assertEqual(canonical["status"], "closed")
 
-    def test_wave1_gate_and_export_metadata(self):
+    def test_rights_unknown_is_never_known(self):
+        for record, ds_lic in [({}, None), ({}, ""), ({}, "unknown"), ({"license": "unknown"}, "unknown")]:
+            rights, status = build_canonical_records.rights_state(record, ds_lic, "data/example.json")
+            self.assertEqual(status, "unknown")
+            self.assertEqual(rights["status"], "unknown")
+            self.assertEqual(rights["expression"], "unknown")
+
+    def test_standards_license_mappings(self):
+        for lic in ("CC_BY_4_0", "CC0_OR_CC_BY", "MIT_OR_APACHE_2", "CC_BY_SA"):
+            rights, status = build_canonical_records.rights_state({"source_license": lic, "official_url": "https://example.org"}, None, "data/standards/standards.json")
+            self.assertEqual(status, "known", lic)
+            self.assertTrue(rights["url"].startswith("https://"), lic)
+        for lic in ("PROPRIETARY_STANDARD_LINK_ONLY", "PUBLISHER_TERMS_LINK_ONLY", "CC_BY_NC"):
+            rights, status = build_canonical_records.rights_state({"source_license": lic, "official_url": "https://example.org"}, None, "data/standards/standards.json")
+            self.assertEqual(status, "restricted", lic)
+        rights, status = build_canonical_records.rights_state({"source_license": "OPEN_COMMUNITY_TERMS", "official_url": "https://example.org/terms"}, None, "data/standards/standards.json")
+        self.assertEqual(status, "known")
+        self.assertEqual(rights["url"], "https://example.org/terms")
+
+    def test_wave1_gate_and_export_syntax(self):
         receipt = validate_wave1.validate(ROOT)
         self.assertEqual(receipt["status"], "passed")
         metadata = json.loads((ROOT / "data/exports/citation-export.json").read_text(encoding="utf-8"))
-        self.assertEqual(metadata["included_count"] + metadata["omitted_count"], 443)
-        self.assertTrue((ROOT / "data/exports/citations.bib").is_file())
-        self.assertTrue((ROOT / "data/exports/citations.ris").is_file())
+        self.assertEqual(metadata["included_count"] + metadata["omitted_count"], 400)
+        bib_text = (ROOT / "data/exports/citations.bib").read_text(encoding="utf-8")
+        ris_text = (ROOT / "data/exports/citations.ris").read_text(encoding="utf-8")
+        self.assertNotIn("@article{", bib_text)
+        self.assertIn(r"Nature Ecology \& Evolution", bib_text)
+        self.assertIn(r"Trends in Ecology \& Evolution", bib_text)
+        self.assertIn("year = {", bib_text)
+        self.assertTrue(ris_text.startswith("TY  - "))
+        self.assertNotIn("\n#", "\n" + ris_text)
+        self.assertIn("TY  - SER\n", ris_text)
+        self.assertIn("PY  - ", ris_text)
         self.assertEqual(export_citations.build(ROOT)["included_count"], metadata["included_count"])
 
 

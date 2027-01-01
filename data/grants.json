@@ -256,9 +256,9 @@
       "intake_window_zh": "当前受理所有国家申请，开放期间滚动审查",
       "official_url": "https://ideawild.org/apply/",
       "last_verified": "2026-12-20",
-      "valid_until": "2026-12-31",
-      "verification_note_en": "",
-      "verification_note_zh": ""
+      "valid_until": "2027-03-31",
+      "verification_note_en": "Rolling equipment programme last checked 2026-12-20; verify current open/paused status on the official apply page before submitting.",
+      "verification_note_zh": "滚动受理器材资助项目，最近核查日期 2026-12-20；提交前请在官网申请页确认当前开放或暂停状态。"
     },
     {
       "id": "explorers-club-grants",

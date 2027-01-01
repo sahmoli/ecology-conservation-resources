@@ -108,7 +108,7 @@ npx skills add sahmoli/ecology-conservation-resources
 
 ## 整理说明、引用方式与开源协议
 
-> 期刊政策按字段核对官方原文。有证据时区分常规研究费用、可选开放获取、版面或彩印费。AI 图像规则以所列出处与适用范围为准。
+> 本目录由 AI 辅助整理与自动化脚本从官方来源提取，未逐行人工终审，不构成人工背书；期刊政策按字段比对官方原文，有证据时区分常规研究费用、可选开放获取、版面或彩印费，AI 图像规则以所列出处与适用范围为准。使用任何条目前，请务必前往所附官方链接核实最新原文。
 
 引用方式见 [`CITATION.cff`](CITATION.cff)。 引用当前数据时，请记录固定 Git 提交及清单的 `source_generation_id`。引用既有发行，请使用该发行标签及附件。
 
@@ -123,4 +123,4 @@ npx skills add sahmoli/ecology-conservation-resources
 
 ## 发布治理
 
-统一资源记录目标契约见 [`data/resource.schema.json`](data/resource.schema.json)。来源事实、基线证据、发布清单与决策记录见 [`SOURCE_OF_TRUTH.md`](SOURCE_OF_TRUTH.md)、[`AUDIT.md`](AUDIT.md)、[`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md)、[`DECISIONS.md`](DECISIONS.md) 和 [`REJECTED.md`](REJECTED.md)。引用候选版本前请运行 `python scripts/verify_release.py . --json` 与 `python scripts/validate_resources.py . --json`。
+统一资源记录目标契约见 [`data/resource.schema.json`](data/resource.schema.json)。来源事实、基线证据、发布清单与决策记录见 [`SOURCE_OF_TRUTH.md`](SOURCE_OF_TRUTH.md)、[`AUDIT.md`](AUDIT.md)、[`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md)、[`DECISIONS.md`](DECISIONS.md) 和 [`REJECTED.md`](REJECTED.md)。引用版本前请运行 `python scripts/verify_release.py . --json` 与 `python scripts/validate_resources.py . --json`。

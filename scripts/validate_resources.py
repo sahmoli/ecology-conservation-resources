@@ -27,7 +27,7 @@ def main() -> int:
     payload = json.dumps(receipt, ensure_ascii=False, sort_keys=True, indent=2) + "\n"
     if args.receipt:
         args.receipt.parent.mkdir(parents=True, exist_ok=True)
-        args.receipt.write_text(payload, encoding="utf-8")
+        args.receipt.write_text(payload, encoding="utf-8", newline="\n")
     if args.as_json:
         print(payload, end="")
     elif status:

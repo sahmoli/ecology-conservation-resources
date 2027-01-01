@@ -1,1184 +1,751 @@
 {
-  "agrovoc_retrieved_at": "2026-12-25",
-  "candidate_status": "owner_approved_candidate_pending_publication",
-  "counts": {
-    "core": 185,
-    "core_red_flag": 66,
-    "reference": 1129,
-    "taxa": 21,
-    "taxa_red_flag": 6
-  },
-  "domains": [
-    {
-      "count": 27,
-      "en": "Community",
-      "id": "community",
-      "zh": "群落生态"
-    },
-    {
-      "count": 26,
-      "en": "Conservation",
-      "id": "conservation",
-      "zh": "保护生物"
-    },
-    {
-      "count": 25,
-      "en": "Niche",
-      "id": "niche",
-      "zh": "生态位"
-    },
-    {
-      "count": 23,
-      "en": "Statistics",
-      "id": "statistics",
-      "zh": "生态统计"
-    },
-    {
-      "count": 19,
-      "en": "Ecosystem",
-      "id": "ecosystem",
-      "zh": "生态系统"
-    },
-    {
-      "count": 16,
-      "en": "Spatial",
-      "id": "spatial",
-      "zh": "空间生态"
-    },
-    {
-      "count": 9,
-      "en": "Population",
-      "id": "population",
-      "zh": "种群生态"
-    },
-    {
-      "count": 9,
-      "en": "Methods",
-      "id": "methods",
-      "zh": "研究方法"
-    },
-    {
-      "count": 9,
-      "en": "Biogeography",
-      "id": "biogeography",
-      "zh": "生物地理"
-    },
-    {
-      "count": 9,
-      "en": "Policy",
-      "id": "policy",
-      "zh": "保护政策"
-    },
-    {
-      "count": 9,
-      "en": "Culturomics",
-      "id": "culturomics",
-      "zh": "保护文化组学"
-    },
-    {
-      "count": 2,
-      "en": "Landscape",
-      "id": "landscape",
-      "zh": "景观生态"
-    },
-    {
-      "count": 1,
-      "en": "Macroecology",
-      "id": "macroecology",
-      "zh": "宏生态学"
-    },
-    {
-      "count": 1,
-      "en": "Evolution",
-      "id": "evolution",
-      "zh": "进化生态"
-    }
-  ],
   "entries": [
     {
-      "authority": "cnterm / 生物多样性",
       "context": "大陆生态学界统一用生态位；港台旧译生态龛仅在引述历史文献时注明。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "niche"
       ],
       "en_uk": "ecological niche",
       "en_us": "ecological niche",
-      "forbidden_zh": [
-        "生态龛",
-        "生态利基"
-      ],
       "sense_id": "niche.ecological",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.ecological",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态位"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "严格定义在环境空间 E-space；不可与地理空间非生物适宜区 A 混称。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "fundamental ecological niche"
       ],
       "en_uk": "fundamental niche",
       "en_us": "fundamental niche",
-      "forbidden_zh": [
-        "根本生态位",
-        "底层生态位"
-      ],
       "sense_id": "niche.fundamental",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.fundamental",
+      "source_id": "ecology-core",
       "zh_alt": [
         "基本生态位"
       ],
       "zh_pref": "基础生态位"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "Seeing Ecology 主译现实生态位；英式课程课件英文拼作 realised niche。",
-      "decision_date": "2026-12-20",
+      "context": "描述物种在生物互作等约束下实际利用的环境条件，须与潜在可利用条件区分。",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "realised ecological niche"
       ],
       "en_uk": "realised niche",
       "en_us": "realized niche",
-      "forbidden_zh": [
-        "实现生态位",
-        "已实现生态位"
-      ],
       "sense_id": "niche.realized",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.realized",
+      "source_id": "ecology-core",
       "zh_alt": [
         "实际生态位"
       ],
       "zh_pref": "现实生态位"
     },
     {
-      "authority": "juan-canonical / 生物多样性",
-      "context": "shift 译偏移；漂移/漂变专指随机过程 drift（遗传漂变、生态漂变）。",
-      "decision_date": "2026-12-20",
-      "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
-      "en_alt": [
-        "realized niche shift",
-        "climatic niche shift"
+      "applies_when": [
+        "利用的环境条件改变",
+        "环境空间中的位置变化"
       ],
+      "context": "shift 译偏移；漂移/漂变专指随机过程 drift（遗传漂变、生态漂变）。",
+      "contrast_with": [
+        "evolution.drift"
+      ],
+      "domain": "niche",
+      "en_alt": [],
       "en_uk": "niche shift",
       "en_us": "niche shift",
-      "forbidden_zh": [
-        "生态位漂移",
-        "生态位漂变",
-        "生态位转移"
+      "examples": {
+        "contrast": [
+          "即使各物种出生率相同，生态漂变也会改变小群落的组成。"
+        ],
+        "positive": [
+          "引入地种群利用了更干燥的环境，出现生态位偏移。"
+        ]
+      },
+      "exclude_when": [
+        "随机数量波动",
+        "只有地理位置变化"
       ],
       "sense_id": "niche.shift",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.shift",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态位偏移"
     },
     {
-      "authority": "juan-canonical / 生物多样性",
       "context": "指因历史缩减、地理障壁或采样不全导致观测/拟合生态位无法完整覆盖物种真实耐受边界。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "truncated niche",
         "climatic niche truncation"
       ],
       "en_uk": "niche truncation",
       "en_us": "niche truncation",
-      "forbidden_zh": [
-        "生态位截肢",
-        "生态位裁剪",
-        "生态位削减"
-      ],
       "sense_id": "niche.truncation",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.truncation",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态位截断"
     },
     {
-      "authority": "生物多样性",
       "context": "系统发育生态位保守性译为 phylogenetic niche conservatism。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
-      "en_alt": [
-        "phylogenetic niche conservatism"
-      ],
+      "en_alt": [],
       "en_uk": "niche conservatism",
       "en_us": "niche conservatism",
-      "forbidden_zh": [
-        "生态位守旧性",
-        "生态位保护主义"
-      ],
       "sense_id": "niche.conservatism",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.conservatism",
+      "source_id": "ecology-core",
       "zh_alt": [
         "生态位保守"
       ],
       "zh_pref": "生态位保守性"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
       "context": "生物入侵与扩散受限语境（Guisan et al. 2014），区分于 niche expansion（生态位扩张）。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [],
       "en_uk": "niche unfilling",
       "en_us": "niche unfilling",
-      "forbidden_zh": [
-        "未填满潜区",
-        "生态位未填充"
-      ],
       "sense_id": "niche.unfilling",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.unfilling",
+      "source_id": "ecology-core",
       "zh_alt": [
         "未占据适宜区"
       ],
       "zh_pref": "生态位空缺"
     },
     {
-      "authority": "juan-canonical / 生物多样性",
       "context": "Colwell & Rangel (2009) 形式化的地理空间 G-space 与环境空间 E-space 双向映射关系。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "Hutchinsonian duality"
       ],
       "en_uk": "Hutchinson's duality",
       "en_us": "Hutchinson's duality",
-      "forbidden_zh": [
-        "哈钦森二元性",
-        "哈钦森双重性"
-      ],
       "sense_id": "niche.hutchinson_duality",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.hutchinson_duality",
+      "source_id": "ecology-core",
       "zh_alt": [
         "Hutchinson 对偶性"
       ],
       "zh_pref": "哈钦森对偶性"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "对应大尺度非消耗性背景变量（scenopoetic variables）界定的生境/气候生态位传统。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [],
       "en_uk": "Grinnellian niche",
       "en_us": "Grinnellian niche",
-      "forbidden_zh": [
-        "格林内尔利基"
-      ],
       "sense_id": "niche.grinnellian",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.grinnellian",
+      "source_id": "ecology-core",
       "zh_alt": [
         "Grinnell 生态位"
       ],
       "zh_pref": "格林奈尔生态位"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "对应局域群落中的营养功能位与消耗性资源互作（bionomic variables）传统。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [],
       "en_uk": "Eltonian niche",
       "en_us": "Eltonian niche",
-      "forbidden_zh": [
-        "艾尔顿利基"
-      ],
       "sense_id": "niche.eltonian",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.eltonian",
+      "source_id": "ecology-core",
       "zh_alt": [
         "Elton 生态位"
       ],
       "zh_pref": "埃尔顿生态位"
     },
     {
-      "authority": "juan-canonical / 生物多样性",
       "context": "Hutchinson (1978) 词源希腊语 scene-setting；不可机械直译为情景变量（易与气候情景 scenario 混淆）。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "scenopoetic variable",
         "scenopoetic axes"
       ],
       "en_uk": "scenopoetic variables",
       "en_us": "scenopoetic variables",
-      "forbidden_zh": [
-        "情景变量",
-        "场景诗歌变量"
-      ],
       "sense_id": "variable.scenopoetic",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/variable.scenopoetic",
+      "source_id": "ecology-core",
       "zh_alt": [
         "舞台环境变量"
       ],
       "zh_pref": "非消耗性背景变量"
     },
     {
-      "authority": "juan-canonical",
       "context": "Hutchinson (1978) / Soberón (2007) 指物种可消耗并对其产生动态反馈的资源/互作变量；严禁直译成经济学词汇生物经济变量。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "bionomic variable",
         "bionomic axes"
       ],
       "en_uk": "bionomic variables",
       "en_us": "bionomic variables",
-      "forbidden_zh": [
-        "生物经济变量",
-        "生态经济变量"
-      ],
       "sense_id": "variable.bionomic",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/variable.bionomic",
+      "source_id": "ecology-core",
       "zh_alt": [
         "消耗性生物变量"
       ],
       "zh_pref": "可消耗资源与生物互作变量"
     },
     {
-      "authority": "juan-canonical",
       "context": "BAM 框图中 M 本身指物种在相关时间尺度内能够到达的地理区域集合，而不是障碍物本身（边缘才是可达区 M 边界）。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "dispersal-accessible area",
         "M region"
       ],
       "en_uk": "accessible area",
       "en_us": "accessible area",
-      "forbidden_zh": [
-        "阻隔 M",
-        "障碍 M",
-        "可访问区域"
-      ],
       "sense_id": "bam.accessible_area",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/bam.accessible_area",
+      "source_id": "ecology-core",
       "zh_alt": [
         "可及区"
       ],
       "zh_pref": "扩散可达区"
     },
     {
-      "authority": "juan-canonical",
       "context": "BAM 交集 A ∩ B ∩ M，Soberón (2005) 记作 P，Soberón (2007) 记作 J_O，中文宜译实际占据区。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "occupied area"
       ],
       "en_uk": "occupied area of distribution",
       "en_us": "occupied area of distribution",
-      "forbidden_zh": [
-        "稳定占据区",
-        "被占领区"
-      ],
       "sense_id": "bam.occupied_area",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/bam.occupied_area",
+      "source_id": "ecology-core",
       "zh_alt": [
         "占据分布区"
       ],
       "zh_pref": "实际占据区"
     },
     {
-      "authority": "cnterm / 生态学报",
       "context": "Tilman (1982) / Leibold (1995) / Chase & Leibold (2003) 经典术语；首次写零净增长等值线（ZNGI），后续可直接用 ZNGI。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "ZNGI"
       ],
       "en_uk": "zero net growth isocline",
       "en_us": "zero net growth isocline",
-      "forbidden_zh": [
-        "零净增长边界",
-        "零增长线"
-      ],
       "sense_id": "niche.zngi",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.zngi",
+      "source_id": "ecology-core",
       "zh_alt": [
         "ZNGI"
       ],
       "zh_pref": "零净增长等值线"
     },
     {
-      "authority": "生物多样性",
       "context": "Leibold (1995) / Chase & Leibold (2003) 二分框架中与影响生态位（impact niche）相对的一半。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "response niche"
       ],
       "en_uk": "requirement niche",
       "en_us": "requirement niche",
-      "forbidden_zh": [
-        "要求生态位",
-        "需要生态位"
-      ],
       "sense_id": "niche.requirement",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.requirement",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "需求生态位"
     },
     {
-      "authority": "生物多样性",
       "context": "描述物种对资源与环境的瞬时人均效应向量（Leibold 1995）。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "effect niche"
       ],
       "en_uk": "impact niche",
       "en_us": "impact niche",
-      "forbidden_zh": [
-        "冲击生态位",
-        "撞击生态位"
-      ],
       "sense_id": "niche.impact",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.impact",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "影响生态位"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "Hutchinson (1957) 与 Blonder et al. (2014) 核密度超体积方法标准译名。",
-      "decision_date": "2026-12-20",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [
         "hypervolume"
       ],
       "en_uk": "n-dimensional hypervolume",
       "en_us": "n-dimensional hypervolume",
-      "forbidden_zh": [
-        "超容量",
-        "超级体积"
-      ],
       "sense_id": "metric.hypervolume",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/metric.hypervolume",
+      "source_id": "ecology-core",
       "zh_alt": [
         "超体积"
       ],
       "zh_pref": "n 维超体积"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "常与生态位等价性检验（niche equivalency test）和相似性检验（niche similarity test）连用（Broennimann et al. 2012）。",
-      "decision_date": "2026-12-20",
-      "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
-      "en_alt": [
-        "Schoener's D"
+      "applies_when": [
+        "两个生态位的共享程度",
+        "未指定相似性指标"
       ],
+      "context": "泛指两个生态位的共享程度时首选生态位重叠。常与生态位等价性检验和相似性检验连用（Broennimann et al. 2012）。",
+      "contrast_with": [
+        "metric.schoener_d"
+      ],
+      "domain": "niche",
+      "en_alt": [],
       "en_uk": "niche overlap",
       "en_us": "niche overlap",
-      "forbidden_zh": [
-        "生态位重合率"
+      "examples": {
+        "contrast": [
+          "将两组资源利用比例逐项比较，得到 Schoener D 指数为 0.71。"
+        ],
+        "positive": [
+          "两种蜥蜴利用的食物资源相近，表明它们存在明显的生态位重叠。"
+        ]
+      },
+      "exclude_when": [
+        "特指某一计算公式",
+        "单种利用范围"
       ],
       "sense_id": "metric.niche_overlap",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/metric.niche_overlap",
+      "source_id": "ecology-core",
       "zh_alt": [
-        "生态位重叠"
+        "生态位重叠度"
       ],
-      "zh_pref": "生态位重叠度"
+      "zh_pref": "生态位重叠"
     },
     {
-      "authority": "cnterm / 生物多样性",
+      "applies_when": [
+        "指定 Schoener 指数",
+        "比较两组归一化权重"
+      ],
+      "context": "度量生态位重叠的一种具体指数。",
+      "contrast_with": [
+        "metric.niche_overlap"
+      ],
+      "domain": "niche",
+      "en_alt": [],
+      "en_uk": "Schoener's D",
+      "en_us": "Schoener's D",
+      "examples": {
+        "contrast": [
+          "两种蜥蜴利用的食物资源相近，表明它们存在明显的生态位重叠。"
+        ],
+        "positive": [
+          "将两组资源利用比例逐项比较，得到 Schoener D 指数为 0.71。"
+        ]
+      },
+      "exclude_when": [
+        "泛指资源重叠",
+        "其他相似性指数"
+      ],
+      "sense_id": "metric.schoener_d",
+      "source_id": "ecology-core",
+      "zh_alt": [],
+      "zh_pref": "Schoener D 指数"
+    },
+    {
       "context": "野生动植物与一般生态学语境严禁用人口学；仅当明确讨论人类社会人口（人地耦合/保护社会科学）时允许用人口学。",
-      "decision_date": "2026-12-20",
       "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
       "en_alt": [
-        "population demography",
-        "demographic rates"
+        "population demography"
       ],
       "en_uk": "demography",
       "en_us": "demography",
-      "forbidden_zh": [
-        "人口学",
-        "人口统计学",
-        "人口动态"
-      ],
       "sense_id": "demography.population",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/demography.population",
-      "zh_alt": [
-        "种群动态",
-        "种群参数"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "种群统计学"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "Pulliam (1988)；源种群（source population）满足 λ > 1（r > 0），汇种群（sink population）满足 λ < 1（r < 0）靠迁入维持。",
-      "decision_date": "2026-12-20",
       "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
-      "en_alt": [
-        "source-sink population"
-      ],
+      "en_alt": [],
       "en_uk": "source-sink dynamics",
       "en_us": "source-sink dynamics",
-      "forbidden_zh": [
-        "源-汇溢出",
-        "源槽动态",
-        "源沉动态"
-      ],
       "sense_id": "population.source_sink",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.source_sink",
+      "source_id": "ecology-core",
       "zh_alt": [
         "源-汇种群动态"
       ],
       "zh_pref": "源-汇动态"
     },
     {
-      "authority": "生态学报 / 生物多样性",
       "context": "Watkinson & Sutherland (1995) / Holt (2009)：因过度迁入导致局地密度高于承载力而表观 r < 0，但截断迁入后实际能自我维持的生境。",
-      "decision_date": "2026-12-20",
       "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
       "en_alt": [
         "pseudo-sink"
       ],
       "en_uk": "pseudosink",
       "en_us": "pseudosink",
-      "forbidden_zh": [
-        "假水槽",
-        "假汇池"
-      ],
       "sense_id": "population.pseudosink",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.pseudosink",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "伪汇"
     },
     {
-      "authority": "生物多样性 / 生态学报",
-      "context": "国内顶尖期刊（《生物多样性》《生态学报》）高度统一保留英文姓氏作 Allee 效应，不强译阿利效应。",
-      "decision_date": "2026-12-20",
+      "context": "本词库首选 Allee 效应，保留人名原拼写。中文文献中也可见音译写法。",
       "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
-      "en_alt": [
-        "component Allee effect",
-        "demographic Allee effect"
-      ],
+      "en_alt": [],
       "en_uk": "Allee effect",
       "en_us": "Allee effect",
-      "forbidden_zh": [
-        "阿利效应",
-        "阿里效应"
-      ],
       "sense_id": "population.allee_effect",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.allee_effect",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "Allee 效应"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "大陆生态学首选集合种群（Hanski 体系），绝不按 CS 语境直译为元种群。",
-      "decision_date": "2026-12-20",
       "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
       "en_alt": [],
       "en_uk": "metapopulation",
       "en_us": "metapopulation",
-      "forbidden_zh": [
-        "元种群",
-        "超种群"
-      ],
       "sense_id": "population.metapopulation",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.metapopulation",
+      "source_id": "ecology-core",
       "zh_alt": [
         "异质种群"
       ],
       "zh_pref": "集合种群"
     },
     {
-      "authority": "生物多样性",
-      "context": "Tilman et al. (1994) 经典概念，指生境破坏后滞后发生的必然局地灭绝。",
-      "decision_date": "2026-12-20",
+      "context": "若生境退化或破碎化等不利条件持续，未来预计发生的滞后局地灭绝；及时生境修复有望缓解或避免（Tilman et al. 1994；Kuussaari et al. 2009，PMID 19665254）。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "extinction debt",
       "en_us": "extinction debt",
-      "forbidden_zh": [
-        "灭绝欠款",
-        "绝灭赤字"
-      ],
       "sense_id": "population.extinction_debt",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.extinction_debt",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "灭绝债务"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "Brown & Kodric-Brown (1977) 集合种群拯救效应；evolutionary rescue 译演化拯救。",
-      "decision_date": "2026-12-20",
-      "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
-      "en_alt": [
-        "evolutionary rescue"
+      "applies_when": [
+        "外来个体补充",
+        "局地灭绝概率下降"
       ],
+      "context": "Brown & Kodric-Brown (1977) 集合种群中的迁入降低局域灭绝风险。",
+      "contrast_with": [
+        "population.evolutionary_rescue"
+      ],
+      "domain": "population",
+      "en_alt": [],
       "en_uk": "rescue effect",
       "en_us": "rescue effect",
-      "forbidden_zh": [
-        "救援效应",
-        "营救效应"
+      "examples": {
+        "contrast": [
+          "隔离种群中耐盐性提高使增长率重新转正，研究者据此检验演化拯救。"
+        ],
+        "positive": [
+          "邻近池塘的成蛙持续迁入，产生了降低局地灭绝风险的拯救效应。"
+        ]
+      },
+      "exclude_when": [
+        "仅由适应性改变恢复增长",
+        "个体救护"
       ],
       "sense_id": "population.rescue_effect",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.rescue_effect",
-      "zh_alt": [
-        "演化拯救"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "拯救效应"
     },
     {
-      "authority": "cnterm",
-      "context": "种群生态学参数 K 首选环境容纳量；区域可持续/政策语境可用环境承载力。",
-      "decision_date": "2026-12-20",
+      "applies_when": [
+        "可遗传的适应性变化",
+        "衰退种群恢复增长"
+      ],
+      "context": "种群通过适应性演化避免灭绝。",
+      "contrast_with": [
+        "population.rescue_effect"
+      ],
       "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
+      "en_alt": [],
+      "en_uk": "evolutionary rescue",
+      "en_us": "evolutionary rescue",
+      "examples": {
+        "contrast": [
+          "邻近池塘的成蛙持续迁入，产生了降低局地灭绝风险的拯救效应。"
+        ],
+        "positive": [
+          "隔离种群中耐盐性提高使增长率重新转正，研究者据此检验演化拯救。"
+        ]
+      },
+      "exclude_when": [
+        "单纯迁入补充",
+        "短期生理调节"
+      ],
+      "sense_id": "population.evolutionary_rescue",
+      "source_id": "ecology-core",
+      "zh_alt": [],
+      "zh_pref": "演化拯救"
+    },
+    {
+      "context": "种群生态学参数 K 首选环境容纳量；区域可持续/政策语境可用环境承载力。",
+      "domain": "population",
       "en_alt": [
         "environmental carrying capacity"
       ],
       "en_uk": "carrying capacity",
       "en_us": "carrying capacity",
-      "forbidden_zh": [
-        "携带能力",
-        "搬运能力"
-      ],
       "sense_id": "population.carrying_capacity",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.carrying_capacity",
+      "source_id": "ecology-core",
       "zh_alt": [
         "环境承载力"
       ],
       "zh_pref": "环境容纳量"
     },
     {
-      "authority": "cnterm",
       "context": "区别于局地人均净增长率（per-capita net growth rate）和有限增长率 λ（finite rate of increase）。",
-      "decision_date": "2026-12-20",
       "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
       "en_alt": [
         "intrinsic growth rate"
       ],
       "en_uk": "intrinsic rate of increase",
       "en_us": "intrinsic rate of increase",
-      "forbidden_zh": [
-        "内在生长率",
-        "固有增长率"
-      ],
       "sense_id": "population.intrinsic_growth_rate",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.intrinsic_growth_rate",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "内禀增长率"
     },
     {
-      "authority": "cnterm",
       "context": "生活史对策（life-history strategy）、生活史性状（life-history traits）。",
-      "decision_date": "2026-12-20",
       "domain": "population",
-      "domain_en": "Population",
-      "domain_zh": "种群生态",
-      "en_alt": [
-        "life-history traits"
-      ],
+      "en_alt": [],
       "en_uk": "life history",
       "en_us": "life history",
-      "forbidden_zh": [
-        "生命历史",
-        "人生史"
-      ],
       "sense_id": "population.life_history",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/population.life_history",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生活史"
     },
     {
-      "authority": "cnterm",
       "context": "Gause 原理标准译名。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [
         "competitive exclusion principle"
       ],
       "en_uk": "competitive exclusion",
       "en_us": "competitive exclusion",
-      "forbidden_zh": [
-        "竞争排除原理",
-        "竞争驱逐"
-      ],
       "sense_id": "community.competitive_exclusion",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.competitive_exclusion",
+      "source_id": "ecology-core",
       "zh_alt": [
         "竞争排斥原理"
       ],
       "zh_pref": "竞争排斥"
     },
     {
-      "authority": "生物多样性 / 植物生态学报",
       "context": "Chesson (2000) 框架，核心区分稳定化机制（stabilizing mechanisms，生态位分化）与均等化机制（equalizing mechanisms，适合度差异缩减）。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [
         "MCT"
       ],
       "en_uk": "modern coexistence theory",
       "en_us": "modern coexistence theory",
-      "forbidden_zh": [
-        "当代并存理论",
-        "现代共生理论"
-      ],
       "sense_id": "community.modern_coexistence",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.modern_coexistence",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "现代共存理论"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "演化与共存理论中 fitness 大陆规范首选适合度（非计算机遗传算法里的适应度）。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [
         "average fitness difference"
       ],
       "en_uk": "fitness difference",
       "en_us": "fitness difference",
-      "forbidden_zh": [
-        "适应度差异",
-        "健身差异"
-      ],
       "sense_id": "community.fitness_difference",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.fitness_difference",
+      "source_id": "ecology-core",
       "zh_alt": [
         "平均适合度差异"
       ],
       "zh_pref": "适合度差异"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "生态学正向种间互作（至少一方获益、另一方不受损），常与互利共生（mutualism）并列。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [
-        "positive interaction"
-      ],
+      "en_alt": [],
       "en_uk": "facilitation",
       "en_us": "facilitation",
-      "forbidden_zh": [
-        "便利化作用",
-        "辅助化"
-      ],
       "sense_id": "community.facilitation",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.facilitation",
+      "source_id": "ecology-core",
       "zh_alt": [
         "促进作用"
       ],
       "zh_pref": "种间促进"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "顶级捕食者经中间营养级向底层传递的间接调控效应。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "trophic cascade",
       "en_us": "trophic cascade",
-      "forbidden_zh": [
-        "营养瀑布",
-        "食物链瀑布"
-      ],
       "sense_id": "community.trophic_cascade",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.trophic_cascade",
+      "source_id": "ecology-core",
       "zh_alt": [
         "营养级联效应"
       ],
       "zh_pref": "营养级联"
     },
     {
-      "authority": "cnterm / juan-canonical",
       "context": "Paine (1969) 概念，大陆生态学规范一律译关键种（区分于优势种 dominant species 与奠基种 foundation species）。",
-      "crosslink": {
-        "note_en": "/notes/keystone/",
-        "note_slug": "keystone",
-        "note_title_en": "Keystone species",
-        "note_title_zh": "关键种",
-        "note_zh": "/zh/notes/keystone/",
-        "paper_en": "/publications/umbrella-keystone-flagship/",
-        "paper_label_en": "Paper: Umbrella, Keystone & Flagship",
-        "paper_label_zh": "论文：伞护、关键与旗舰种",
-        "paper_zh": "/zh/publications/umbrella-keystone-flagship/"
-      },
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "keystone species",
       "en_us": "keystone species",
-      "forbidden_zh": [
-        "基石物种",
-        "拱心石物种"
-      ],
       "sense_id": "community.keystone_species",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.keystone_species",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "关键种"
     },
     {
-      "authority": "cnterm / juan-canonical",
       "context": "保护生物学代理物种核心概念之一。",
-      "crosslink": {
-        "note_en": "/notes/umbrella/",
-        "note_slug": "umbrella",
-        "note_title_en": "Umbrella species",
-        "note_title_zh": "伞护种",
-        "note_zh": "/zh/notes/umbrella/",
-        "paper_en": "/publications/umbrella-keystone-flagship/",
-        "paper_label_en": "Paper: Umbrella, Keystone & Flagship",
-        "paper_label_zh": "论文：伞护、关键与旗舰种",
-        "paper_zh": "/zh/publications/umbrella-keystone-flagship/"
-      },
-      "decision_date": "2026-12-20",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "umbrella species",
       "en_us": "umbrella species",
-      "forbidden_zh": [
-        "保护伞物种",
-        "雨伞物种"
-      ],
       "sense_id": "community.umbrella_species",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.umbrella_species",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "伞护种"
     },
     {
-      "authority": "cnterm / juan-canonical",
       "context": "用于公众动员与保护筹资的代表性物种。",
-      "crosslink": {
-        "note_en": "/notes/flagship/",
-        "note_slug": "flagship",
-        "note_title_en": "Flagship species",
-        "note_title_zh": "旗舰种",
-        "note_zh": "/zh/notes/flagship/",
-        "paper_en": "/publications/umbrella-keystone-flagship/",
-        "paper_label_en": "Paper: Umbrella, Keystone & Flagship",
-        "paper_label_zh": "论文：伞护、关键与旗舰种",
-        "paper_zh": "/zh/publications/umbrella-keystone-flagship/"
-      },
-      "decision_date": "2026-12-20",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "flagship species",
       "en_us": "flagship species",
-      "forbidden_zh": [
-        "旗帜物种",
-        "招牌物种"
-      ],
       "sense_id": "community.flagship_species",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.flagship_species",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "旗舰种"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "trait 在生态学与演化生物学一律译性状（形态性状、生活史性状、功能性状）。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [
         "functional traits"
       ],
       "en_uk": "functional trait",
       "en_us": "functional trait",
-      "forbidden_zh": [
-        "功能特征",
-        "功能特质"
-      ],
       "sense_id": "community.functional_trait",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.functional_trait",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "功能性状"
     },
     {
-      "authority": "生物多样性",
       "context": "Pärtel et al. (2011) 概念，指属于区域物种库且生境适宜但局地缺失的物种集合。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "dark diversity",
       "en_us": "dark diversity",
-      "forbidden_zh": [
-        "黑暗多样性",
-        "黑色多样性"
-      ],
       "sense_id": "community.dark_diversity",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.dark_diversity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "暗多样性"
     },
     {
-      "authority": "生物多样性 / 植物生态学报",
       "context": "群落构建机制术语；注意区分纯非生物环境过滤与生物竞争过滤（Cadotte & Tucker 2017）。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [
         "abiotic filtering",
         "ecological filtering"
       ],
       "en_uk": "environmental filtering",
       "en_us": "environmental filtering",
-      "forbidden_zh": [
-        "环境筛选器",
-        "生态滤网"
-      ],
       "sense_id": "community.ecological_filtering",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.ecological_filtering",
+      "source_id": "ecology-core",
       "zh_alt": [
         "生境过滤"
       ],
       "zh_pref": "环境过滤"
     },
     {
-      "authority": "生物多样性",
       "context": "群落生态学高频核心词，严禁机翻成群落组装或社区组装。",
-      "decision_date": "2026-12-20",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "community assembly",
       "en_us": "community assembly",
-      "forbidden_zh": [
-        "群落组装",
-        "群落装配",
-        "社区组装"
-      ],
       "sense_id": "community.assembly",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.assembly",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "群落构建"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
       "context": "Dirzo et al. (2014) 概念；中文学界统一译动物群丧失或动物区系丧失，忌生硬直译去动物化。",
-      "decision_date": "2026-12-20",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [
         "anthropogenic defaunation"
       ],
       "en_uk": "defaunation",
       "en_us": "defaunation",
-      "forbidden_zh": [
-        "去动物化",
-        "脱动物化",
-        "除动物化"
-      ],
       "sense_id": "conservation.defaunation",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.defaunation",
+      "source_id": "ecology-core",
       "zh_alt": [
         "动物区系丧失"
       ],
       "zh_pref": "动物群丧失"
     },
     {
-      "authority": "juan-canonical / 生物多样性",
-      "context": "Kerley et al. (2012) / Britnell et al. (2023) 概念：物种被人类干扰排挤至次优边缘生境。",
-      "decision_date": "2026-12-20",
-      "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
-      "en_alt": [
-        "refugee species"
+      "applies_when": [
+        "人为压力造成空间排挤",
+        "从适宜区退向次优生境的过程"
       ],
+      "context": "Kerley et al. (2012) / Britnell et al. (2023) 概念：物种被人类干扰排挤至次优边缘生境。",
+      "contrast_with": [
+        "conservation.refugee_species"
+      ],
+      "domain": "conservation",
+      "en_alt": [],
       "en_uk": "ecological marginalisation",
       "en_us": "ecological marginalization",
-      "forbidden_zh": [
-        "生态边际化"
+      "examples": {
+        "contrast": [
+          "历史记录和繁殖数据表明，这种仅存于山顶的鸟可能是难民物种。"
+        ],
+        "positive": [
+          "持续捕猎迫使兽群从河谷退向贫瘠山坡，这一过程称为生态边缘化。"
+        ]
+      },
+      "exclude_when": [
+        "物种本身的称谓",
+        "自然边缘分布"
       ],
       "sense_id": "conservation.marginalization",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.marginalization",
-      "zh_alt": [
-        "难民物种"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "生态边缘化"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "Pauly (1995) 经典概念；中文保护生物学界已约定俗成译基线漂移（属特例，不触发生态位漂移红线）。",
-      "decision_date": "2026-12-20",
+      "applies_when": [
+        "受排挤的物种",
+        "残存分布低估适宜生境"
+      ],
+      "context": "被人类干扰挤至次优生境的物种。",
+      "contrast_with": [
+        "conservation.marginalization"
+      ],
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
+      "en_alt": [],
+      "en_uk": "refugee species",
+      "en_us": "refugee species",
+      "examples": {
+        "contrast": [
+          "持续捕猎迫使兽群从河谷退向贫瘠山坡，这一过程称为生态边缘化。"
+        ],
+        "positive": [
+          "历史记录和繁殖数据表明，这种仅存于山顶的鸟可能是难民物种。"
+        ]
+      },
+      "exclude_when": [
+        "排挤过程本身",
+        "仅凭分布稀少推断"
+      ],
+      "sense_id": "conservation.refugee_species",
+      "source_id": "ecology-core",
+      "zh_alt": [],
+      "zh_pref": "难民物种"
+    },
+    {
+      "context": "Pauly (1995) 经典概念；中文保护生物学界已约定俗成译基线漂移（属特例，不触发生态位漂移红线）。",
+      "domain": "conservation",
       "en_alt": [
         "shifting baselines"
       ],
       "en_uk": "shifting baseline syndrome",
       "en_us": "shifting baseline syndrome",
-      "forbidden_zh": [
-        "基准线移动症",
-        "移动基线病"
-      ],
       "sense_id": "conservation.shifting_baseline",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.shifting_baseline",
+      "source_id": "ecology-core",
       "zh_alt": [
         "基线漂移",
         "基线偏移"
@@ -1186,3192 +753,1710 @@
       "zh_pref": "基线漂移综合征"
     },
     {
-      "authority": "生物多样性",
       "context": "大陆保护生态学界统一用再野化。",
-      "decision_date": "2026-12-20",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
-      "en_alt": [
-        "trophic rewilding"
-      ],
+      "en_alt": [],
       "en_uk": "rewilding",
       "en_us": "rewilding",
-      "forbidden_zh": [
-        "重新野生化",
-        "复野"
-      ],
       "sense_id": "conservation.rewilding",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.rewilding",
-      "zh_alt": [
-        "营养级再野化"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "再野化"
     },
     {
-      "authority": "juan-canonical / IPBES-zh",
       "context": "金融与保护政策语境，区别于生物多样性抵消（biodiversity offset）。",
-      "crosslink": {
-        "note_en": "/notes/biodiversity-credits/",
-        "note_slug": "biodiversity-credits",
-        "note_title_en": "Biodiversity credits",
-        "note_title_zh": "生物多样性信用",
-        "note_zh": "/zh/notes/biodiversity-credits/"
-      },
-      "decision_date": "2026-12-20",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [
         "biodiversity credit"
       ],
       "en_uk": "biodiversity credits",
       "en_us": "biodiversity credits",
-      "forbidden_zh": [
-        "生物多样性学分",
-        "生物多样性积分"
-      ],
       "sense_id": "conservation.biodiversity_credit",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.biodiversity_credit",
+      "source_id": "ecology-core",
       "zh_alt": [
         "生物多样性信用额"
       ],
       "zh_pref": "生物多样性信用"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
       "context": "Ladle et al. (2016) 概念，通过数字文本/社媒语料量化公众对自然与物种的认知关注。",
-      "decision_date": "2026-12-20",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "conservation culturomics",
       "en_us": "conservation culturomics",
-      "forbidden_zh": [
-        "保护文化学",
-        "保育文化基因学"
-      ],
       "sense_id": "conservation.culturomics",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.culturomics",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "保护文化组学"
     },
     {
-      "authority": "生态学报 / 生物多样性",
       "context": "Hobbs et al. (2006) 概念，指人类活动导致不可逆重组的新物种组合系统。",
-      "decision_date": "2026-12-20",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "novel ecosystem",
       "en_us": "novel ecosystem",
-      "forbidden_zh": [
-        "小说生态系统",
-        "新奇生态系统"
-      ],
       "sense_id": "conservation.novel_ecosystem",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.novel_ecosystem",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "新型生态系统"
     },
     {
-      "authority": "cnterm / 生物多样性",
+      "applies_when": [
+        "分布边界及位置",
+        "物种出现的地理空间"
+      ],
       "context": "多义词消歧：地理分布区（geographic range）区别于统计极差（range = max − min）和耐受幅（tolerance range）。",
-      "decision_date": "2026-12-20",
+      "contrast_with": [
+        "range.size"
+      ],
       "domain": "macroecology",
-      "domain_en": "Macroecology",
-      "domain_zh": "宏生态学",
       "en_alt": [
-        "species range",
-        "range size"
+        "species range"
       ],
       "en_uk": "geographical range",
       "en_us": "geographic range",
-      "forbidden_zh": [
-        "地理极差",
-        "物种射程"
+      "examples": {
+        "contrast": [
+          "用相同分辨率的格网数来比较两种鸟的分布区大小。"
+        ],
+        "positive": [
+          "该种的地理分布区沿河谷延伸至山麓。"
+        ]
+      },
+      "exclude_when": [
+        "面积或格网数",
+        "统计极差"
       ],
       "sense_id": "range.geographic",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/range.geographic",
+      "source_id": "ecology-core",
       "zh_alt": [
         "分布范围"
       ],
       "zh_pref": "地理分布区"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "生态学标准术语为生境破碎化（须与生境丧失 habitat loss 严格区分，Fahrig 2003）。",
-      "crosslink": {
-        "note_en": "/notes/habitat-fragmentation/",
-        "note_slug": "habitat-fragmentation",
-        "note_title_en": "Habitat fragmentation",
-        "note_title_zh": "生境破碎化",
-        "note_zh": "/zh/notes/habitat-fragmentation/"
+      "applies_when": [
+        "面积或占据格网数",
+        "分布范围的数值度量"
+      ],
+      "context": "衡量地理分布区大小的标量，需注明度量方式及单位。",
+      "contrast_with": [
+        "range.geographic"
+      ],
+      "domain": "macroecology",
+      "en_alt": [],
+      "en_uk": "range size",
+      "en_us": "range size",
+      "examples": {
+        "contrast": [
+          "该种的地理分布区沿河谷延伸至山麓。"
+        ],
+        "positive": [
+          "用相同分辨率的格网数来比较两种鸟的分布区大小。"
+        ]
       },
-      "decision_date": "2026-12-20",
+      "exclude_when": [
+        "描述位置和形状",
+        "个体数量"
+      ],
+      "sense_id": "range.size",
+      "source_id": "ecology-core",
+      "zh_alt": [],
+      "zh_pref": "分布区大小"
+    },
+    {
+      "applies_when": [
+        "连续斑块被分隔",
+        "生境空间配置改变"
+      ],
+      "context": "生态学标准术语为生境破碎化（须与生境丧失 habitat loss 严格区分，Fahrig 2003）。",
+      "contrast_with": [
+        "landscape.habitat_loss"
+      ],
       "domain": "landscape",
-      "domain_en": "Landscape",
-      "domain_zh": "景观生态",
       "en_alt": [],
       "en_uk": "habitat fragmentation",
       "en_us": "habitat fragmentation",
-      "forbidden_zh": [
-        "生境碎片化",
-        "栖息地碎裂"
+      "examples": {
+        "contrast": [
+          "湿地边缘转作农田，造成十公顷生境丧失，剩余湿地仍连成一片。"
+        ],
+        "positive": [
+          "总面积相同的两处林地中，被道路切成小块的一处生境破碎化更严重。"
+        ]
+      },
+      "exclude_when": [
+        "只有总面积减少",
+        "没有配置证据"
       ],
       "sense_id": "landscape.fragmentation",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/landscape.fragmentation",
+      "source_id": "ecology-core",
       "zh_alt": [
         "栖息地破碎化"
       ],
       "zh_pref": "生境破碎化"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "drift 专指有限种群/群落中的随机波动过程（遗传漂变、生态漂变），与定向 shift（偏移）严格对立。",
-      "decision_date": "2026-12-20",
-      "domain": "evolution",
-      "domain_en": "Evolution",
-      "domain_zh": "进化生态",
-      "en_alt": [
-        "genetic drift"
+      "applies_when": [
+        "有限群落的随机出生和死亡",
+        "相对多度随机变化"
       ],
+      "context": "有限群落中物种相对丰度的随机波动。",
+      "contrast_with": [
+        "niche.shift"
+      ],
+      "domain": "evolution",
+      "en_alt": [],
       "en_uk": "ecological drift",
       "en_us": "ecological drift",
-      "forbidden_zh": [
-        "生态偏移",
-        "遗传偏移"
+      "examples": {
+        "contrast": [
+          "引入地种群利用了更干燥的环境，出现生态位偏移。"
+        ],
+        "positive": [
+          "即使各物种出生率相同，生态漂变也会改变小群落的组成。"
+        ]
+      },
+      "exclude_when": [
+        "环境偏好改变",
+        "等位基因频率波动"
       ],
       "sense_id": "evolution.drift",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/evolution.drift",
-      "zh_alt": [
-        "遗传漂变"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "生态漂变"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
+      "context": "有限种群中等位基因频率的随机波动。",
+      "domain": "evolution",
+      "en_alt": [],
+      "en_uk": "genetic drift",
+      "en_us": "genetic drift",
+      "sense_id": "evolution.genetic_drift",
+      "source_id": "ecology-core",
+      "zh_alt": [],
+      "zh_pref": "遗传漂变"
+    },
+    {
       "context": "基于出现点与环境图层统计拟合，区别于基于生理/能量方程的机制模型（mechanistic SDM）。",
-      "decision_date": "2026-12-20",
       "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
       "en_alt": [
-        "correlative SDM",
-        "ENM"
+        "correlative SDM"
       ],
       "en_uk": "correlative species distribution model",
       "en_us": "correlative species distribution model",
-      "forbidden_zh": [
-        "关联物种分布模型",
-        "相关生态位模型"
-      ],
       "sense_id": "model.sdm_correlative",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/model.sdm_correlative",
+      "source_id": "ecology-core",
       "zh_alt": [
         "相关型物种分布模型"
       ],
       "zh_pref": "相关性物种分布模型"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "mechanistic 在生态学中一律译机制性/机制模型，严禁机翻为机械模型。",
-      "decision_date": "2026-12-20",
       "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
       "en_alt": [
         "process-based SDM"
       ],
       "en_uk": "mechanistic species distribution model",
       "en_us": "mechanistic species distribution model",
-      "forbidden_zh": [
-        "机械物种分布模型",
-        "机械化分布模型"
-      ],
       "sense_id": "model.sdm_mechanistic",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/model.sdm_mechanistic",
-      "zh_alt": [
-        "过程模型"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "机制性物种分布模型"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "占域模型（occupancy modeling）核心概念：未观测到（non-detection）不等于物种真实未占域（true absence）。",
-      "decision_date": "2026-12-20",
-      "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
-      "en_alt": [
-        "imperfect detection",
-        "detection probability"
+      "applies_when": [
+        "实际存在却记为缺失",
+        "一次错误判定"
       ],
+      "context": "不完全检出（imperfect detection）可导致假缺失，即物种存在却被判定为缺失。",
+      "contrast_with": [
+        "detection.probability"
+      ],
+      "domain": "methods",
+      "en_alt": [],
       "en_uk": "false absence",
       "en_us": "false absence",
-      "forbidden_zh": [
-        "错误缺席",
-        "虚假缺席"
+      "examples": {
+        "contrast": [
+          "水獭在场时，相机每晚拍到它的检出概率为 0.6。"
+        ],
+        "positive": [
+          "相机漏拍了已确认在场的水獭，将该点记为无水獭就会造成假缺失。"
+        ]
+      },
+      "exclude_when": [
+        "检出能力的参数",
+        "确实没有个体"
       ],
       "sense_id": "detection.false_absence",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/detection.false_absence",
-      "zh_alt": [
-        "不完全检出",
-        "检出率"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "假缺失"
     },
     {
-      "authority": "生物多样性",
-      "context": "MacKenzie et al. (2002) 框架，分离物种真实占域概率 ψ 与调查检出率 p。",
-      "decision_date": "2026-12-20",
+      "applies_when": [
+        "物种在场的条件下",
+        "单次调查的概率"
+      ],
+      "context": "物种存在时，给定调查条件下观测到该物种的概率。",
+      "contrast_with": [
+        "detection.false_absence"
+      ],
       "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
+      "en_alt": [],
+      "en_uk": "detection probability",
+      "en_us": "detection probability",
+      "examples": {
+        "contrast": [
+          "相机漏拍了已确认在场的水獭，将该点记为无水獭就会造成假缺失。"
+        ],
+        "positive": [
+          "水獭在场时，相机每晚拍到它的检出概率为 0.6。"
+        ]
+      },
+      "exclude_when": [
+        "地点被占据的概率",
+        "某次错误判定"
+      ],
+      "sense_id": "detection.probability",
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "检出率"
+      ],
+      "zh_pref": "检出概率"
+    },
+    {
+      "context": "MacKenzie et al. (2002) 框架，分离物种真实占域概率 ψ 与调查检出率 p。",
+      "domain": "methods",
       "en_alt": [
         "occupancy model"
       ],
       "en_uk": "occupancy modelling",
       "en_us": "occupancy modeling",
-      "forbidden_zh": [
-        "入住率模型",
-        "占用率模型"
-      ],
       "sense_id": "methods.occupancy_modeling",
-      "sense_tag_en": "Sampling and modelling framework",
-      "sense_tag_zh": "抽样与建模框架",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/methods.occupancy_modeling",
+      "source_id": "ecology-core",
       "zh_alt": [
         "占据模型"
       ],
       "zh_pref": "占域模型"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "景观生态学尺度双要素：grain（粒度，最小观测单元）与 extent（幅度，总研究边界）。",
-      "decision_date": "2026-12-20",
+      "context": "仅用于同时报告基本单元大小和完整研究范围的成对表述，单列时分别用空间粒度或空间幅度。",
       "domain": "landscape",
-      "domain_en": "Landscape",
-      "domain_zh": "景观生态",
-      "en_alt": [
-        "spatial grain",
-        "spatial extent"
-      ],
+      "en_alt": [],
       "en_uk": "spatial grain and extent",
       "en_us": "spatial grain and extent",
-      "forbidden_zh": [
-        "空间颗粒度与程度",
-        "空间谷物"
-      ],
       "sense_id": "scale.grain_extent",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/scale.grain_extent",
+      "source_id": "ecology-core",
       "zh_alt": [
         "空间分辨率与研究范围"
       ],
       "zh_pref": "空间粒度与幅度"
     },
     {
-      "authority": "cnterm",
       "context": "多义词消歧：统计功效（1 − β）区别于幂律（power law）与生态学功率/能流。",
-      "decision_date": "2026-12-20",
       "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
-      "en_alt": [
-        "power analysis"
-      ],
+      "en_alt": [],
       "en_uk": "statistical power",
       "en_us": "statistical power",
-      "forbidden_zh": [
-        "统计力量",
-        "统计功率",
-        "统计权力"
-      ],
       "sense_id": "stats.power",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/stats.power",
+      "source_id": "ecology-core",
       "zh_alt": [
         "检验效能"
       ],
       "zh_pref": "统计功效"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "Hurlbert (1984) 经典实验设计陷阱，严禁直译假复制。",
-      "decision_date": "2026-12-20",
       "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
       "en_alt": [],
       "en_uk": "pseudoreplication",
       "en_us": "pseudoreplication",
-      "forbidden_zh": [
-        "假复制",
-        "虚假重复"
-      ],
       "sense_id": "stats.pseudoreplication",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/stats.pseudoreplication",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "伪重复"
     },
     {
-      "authority": "cnterm / 生物多样性",
       "context": "因果推断核心术语，同时影响暴露与结果的共同原因。",
-      "decision_date": "2026-12-20",
       "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
       "en_alt": [
         "confounder"
       ],
       "en_uk": "confounding variable",
       "en_us": "confounding variable",
-      "forbidden_zh": [
-        "困惑变量",
-        "令人困惑的变量"
-      ],
       "sense_id": "stats.confounding",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/stats.confounding",
+      "source_id": "ecology-core",
       "zh_alt": [
         "混杂因子"
       ],
       "zh_pref": "混杂变量"
     },
     {
-      "authority": "生物多样性",
-      "context": "统计生态学标准译法，不用社会学色彩的“等级模型”。",
-      "decision_date": "2026-12-20",
-      "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
-      "en_alt": [
-        "hierarchical model"
+      "applies_when": [
+        "分层先验",
+        "联合后验推断"
       ],
+      "context": "模型在不同层次指定条件分布和先验，并根据数据进行贝叶斯推断。",
+      "contrast_with": [
+        "statistics.hierarchical_model"
+      ],
+      "domain": "methods",
+      "en_alt": [],
       "en_uk": "hierarchical Bayesian model",
       "en_us": "hierarchical Bayesian model",
-      "forbidden_zh": [
-        "等级贝叶斯模型",
-        "阶级贝叶斯模型"
+      "examples": {
+        "contrast": [
+          "样方嵌套在林区内，研究者用最大似然法估计层级模型的参数。"
+        ],
+        "positive": [
+          "层次贝叶斯模型用共同的先验分布描述样地间的斜率差异。"
+        ]
+      },
+      "exclude_when": [
+        "仅知道数据嵌套",
+        "未说明推断方式"
       ],
       "sense_id": "stats.hierarchical_model",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/stats.hierarchical_model",
-      "zh_alt": [
-        "多层模型"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "层次贝叶斯模型"
     },
     {
-      "authority": "cnterm",
       "context": "地理与宏生态学建模必查假设。",
-      "decision_date": "2026-12-20",
       "domain": "methods",
-      "domain_en": "Methods",
-      "domain_zh": "研究方法",
       "en_alt": [],
       "en_uk": "spatial autocorrelation",
       "en_us": "spatial autocorrelation",
-      "forbidden_zh": [
-        "空间自动关联"
-      ],
       "sense_id": "stats.autocorrelation",
-      "severity": "error",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/stats.autocorrelation",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "空间自相关"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "物种在资源或环境梯度上可利用或耐受的范围宽度，区分广生态位与狭生态位。",
-      "decision_date": "2026-12-25",
+      "context": "资源利用的跨度描述单个物种的生态位宽度，比较两物种共享的部分时用重叠度。",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [],
       "en_uk": "niche breadth",
       "en_us": "niche breadth",
-      "forbidden_zh": [],
       "sense_id": "niche.niche_breadth",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.niche_breadth",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态位宽度"
     },
     {
-      "authority": "生物多样性 / cnterm",
-      "context": "不同物种或种群在演化或生态过程中向不同资源/环境空间分异的现象。",
-      "decision_date": "2026-12-25",
+      "context": "比较谱系在环境需求上逐渐分开的过程，单个种群随时间变化时用偏移。",
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [],
       "en_uk": "niche divergence",
       "en_us": "niche divergence",
-      "forbidden_zh": [],
       "sense_id": "niche.niche_divergence",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.niche_divergence",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态位分化"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "检验两个物种或类群在环境空间中的现实生态位是否完全等价（Warren et al. 2008）。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "混合记录后随机分组",
+        "检验两组能否互换"
+      ],
+      "context": "打乱两组记录的归属后重算重叠度，检验两组生态位能否视为相同。",
+      "contrast_with": [
+        "niche.niche_similarity_test"
+      ],
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [],
       "en_uk": "niche equivalency test",
       "en_us": "niche equivalency test",
-      "forbidden_zh": [
-        "生态位等同测试"
+      "examples": {
+        "contrast": [
+          "从可达区随机抽取背景点，进行生态位相似性检验。"
+        ],
+        "positive": [
+          "合并两种蝴蝶的记录并随机重分组进行生态位等价性检验。"
+        ]
+      },
+      "exclude_when": [
+        "从各自环境背景抽取随机样本"
       ],
       "sense_id": "niche.niche_equivalency_test",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.niche_equivalency_test",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态位等价性检验"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "在背景环境可及性约束下，检验两物种生态位相似程度是否显著高于随机预期（Warren et al. 2008）。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "给定可用环境背景",
+        "与随机重叠度比较"
+      ],
+      "context": "以可利用的环境背景构造随机参照，判断观测到的重叠是否超出随机预期。",
+      "contrast_with": [
+        "niche.niche_equivalency_test"
+      ],
       "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
       "en_alt": [],
       "en_uk": "niche similarity test",
       "en_us": "niche similarity test",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "合并两种蝴蝶的记录并随机重分组进行生态位等价性检验。"
+        ],
+        "positive": [
+          "从可达区随机抽取背景点，进行生态位相似性检验。"
+        ]
+      },
+      "exclude_when": [
+        "混合两组观测后重分配"
+      ],
       "sense_id": "niche.niche_similarity_test",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.niche_similarity_test",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态位相似性检验"
     },
     {
-      "authority": "生态学报 / 生物多样性",
-      "context": "竞争、捕食、互利等生物相互作用对局域群落物种组成的筛选过程。",
-      "decision_date": "2026-12-25",
-      "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
-      "en_alt": [],
-      "en_uk": "biotic filtering",
-      "en_us": "biotic filtering",
-      "forbidden_zh": [],
-      "sense_id": "niche.biotic_filtering",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.biotic_filtering",
-      "zh_alt": [],
-      "zh_pref": "生物过滤"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "稳定共存的竞争物种在关键生态位轴上所需保持的最小分化程度理论（MacArthur & Levins 1967）。",
-      "decision_date": "2026-12-25",
-      "domain": "niche",
-      "domain_en": "Niche",
-      "domain_zh": "生态位",
-      "en_alt": [],
-      "en_uk": "limiting similarity",
-      "en_us": "limiting similarity",
-      "forbidden_zh": [],
-      "sense_id": "niche.limiting_similarity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/niche.limiting_similarity",
-      "zh_alt": [],
-      "zh_pref": "限制相似性"
-    },
-    {
-      "authority": "cnterm / 生物多样性",
-      "context": "物种在地理空间中的出现格局及其边界范围，受气候、生境与扩散历史共同制约。",
-      "decision_date": "2026-12-25",
+      "context": "比较两个时期的分布边界，强调物种原先占有的区域向内退缩。",
       "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
-      "en_alt": [],
-      "en_uk": "species distribution",
-      "en_us": "species distribution",
-      "forbidden_zh": [],
-      "sense_id": "biogeography.species_distribution",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.species_distribution",
-      "zh_alt": [],
-      "zh_pref": "物种分布"
-    },
-    {
-      "authority": "IUCN / 生物多样性",
-      "context": "物种地理分布区所覆盖的面积或占据栅格范围，是濒危等级评估的核心指标之一。",
-      "decision_date": "2026-12-25",
-      "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
-      "en_alt": [],
-      "en_uk": "range size",
-      "en_us": "range size",
-      "forbidden_zh": [],
-      "sense_id": "biogeography.range_size",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.range_size",
-      "zh_alt": [],
-      "zh_pref": "分布区大小"
-    },
-    {
-      "authority": "生物多样性 / IUCN",
-      "context": "因气候变化、生境丧失或人为干扰导致物种历史分布区缩小的过程。",
-      "decision_date": "2026-12-25",
-      "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
       "en_alt": [],
       "en_uk": "range contraction",
       "en_us": "range contraction",
-      "forbidden_zh": [],
       "sense_id": "biogeography.range_contraction",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.range_contraction",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "分布区收缩"
     },
     {
-      "authority": "生物多样性 / 生态学报",
-      "context": "物种突破原有分布边界向新适宜生境扩展的地理动态过程。",
-      "decision_date": "2026-12-25",
+      "context": "物种进入原分布边界以外的区域，局部数量上升本身不算扩张。",
       "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
       "en_alt": [],
       "en_uk": "range expansion",
       "en_us": "range expansion",
-      "forbidden_zh": [],
       "sense_id": "biogeography.range_expansion",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.range_expansion",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "分布区扩张"
     },
     {
-      "authority": "生物多样性 / IPCC",
-      "context": "物种分布区随气候变暖等环境变化向高纬度或高海拔整体迁移的格局。",
-      "decision_date": "2026-12-25",
+      "context": "关注分布区在地理空间中向何处移动，面积可以保持不变。",
       "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
       "en_alt": [],
       "en_uk": "range shift",
       "en_us": "range shift",
-      "forbidden_zh": [],
       "sense_id": "biogeography.range_shift",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.range_shift",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "分布区偏移"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "同一分类单元分布于两个或多个被不适宜区阻隔的孤立地理区域的格局。",
-      "decision_date": "2026-12-25",
+      "context": "用物种在系统发育树上所代表的演化历史描述多样性，物种数相同也可能不同。",
       "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
-      "en_alt": [],
-      "en_uk": "disjunct distribution",
-      "en_us": "disjunct distribution",
-      "forbidden_zh": [],
-      "sense_id": "biogeography.disjunct_distribution",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.disjunct_distribution",
-      "zh_alt": [],
-      "zh_pref": "间断分布"
-    },
-    {
-      "authority": "生物多样性 / IUCN",
-      "context": "衡量物种在系统发育树上所代表的独特演化历史长度的保护优先度指标（ED）。",
-      "decision_date": "2026-12-25",
-      "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
-      "en_alt": [],
-      "en_uk": "evolutionary distinctiveness",
-      "en_us": "evolutionary distinctiveness",
-      "forbidden_zh": [],
-      "sense_id": "biogeography.evolutionary_distinctiveness",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.evolutionary_distinctiveness",
-      "zh_alt": [],
-      "zh_pref": "进化独特性"
-    },
-    {
-      "authority": "cnterm / 生物多样性",
-      "context": "群落或区域内所有物种在系统发育树上所占分支长度之和（Faith 1992，PD）。",
-      "decision_date": "2026-12-25",
-      "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
       "en_alt": [],
       "en_uk": "phylogenetic diversity",
       "en_us": "phylogenetic diversity",
-      "forbidden_zh": [],
       "sense_id": "biogeography.phylogenetic_diversity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.phylogenetic_diversity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "系统发育多样性"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "研究岛屿及生境斑块面积、隔离度与物种迁入/灭绝动态平衡的经典理论（MacArthur & Wilson 1967）。",
-      "decision_date": "2026-12-25",
-      "domain": "biogeography",
-      "domain_en": "Biogeography",
-      "domain_zh": "生物地理",
-      "en_alt": [],
-      "en_uk": "island biogeography",
-      "en_us": "island biogeography",
-      "forbidden_zh": [],
-      "sense_id": "biogeography.island_biogeography",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/biogeography.island_biogeography",
-      "zh_alt": [],
-      "zh_pref": "岛屿生物地理学"
-    },
-    {
-      "authority": "cnterm / 生物多样性",
-      "context": "以维护生物多样性、阻止物种灭绝和恢复生态系统功能为核心目标的交叉学科。",
-      "decision_date": "2026-12-25",
+      "context": "以部分物种代表更广泛的保护对象时使用，需注明它们替谁提供信息。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
-      "en_alt": [],
-      "en_uk": "conservation biology",
-      "en_us": "conservation biology",
-      "forbidden_zh": [],
-      "sense_id": "conservation.conservation_biology",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.conservation_biology",
-      "zh_alt": [],
-      "zh_pref": "保护生物学"
-    },
-    {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "用于代表更广泛生物群落、生态系统状态或保护目标的替代/代理物种（涵盖伞护种、关键种、旗舰种等）。",
-      "decision_date": "2026-12-25",
-      "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "surrogate species",
       "en_us": "surrogate species",
-      "forbidden_zh": [],
       "sense_id": "conservation.surrogate_species",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.surrogate_species",
+      "source_id": "ecology-core",
       "zh_alt": [
-        "代理种"
+        "替代物种"
       ],
-      "zh_pref": "替代物种"
+      "zh_pref": "代理种"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "其出现、丰度或健康状况能灵敏反映特定环境条件或生态系统变化特征的物种。",
-      "decision_date": "2026-12-25",
+      "context": "根据物种的出现或数量变化推断环境状况，重点在其指示作用。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "indicator species",
       "en_us": "indicator species",
-      "forbidden_zh": [],
       "sense_id": "conservation.indicator_species",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.indicator_species",
-      "zh_alt": [],
-      "zh_pref": "指示物种"
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "指示物种"
+      ],
+      "zh_pref": "指示种"
     },
     {
-      "authority": "IUCN / 生物多样性",
-      "context": "为实现自然生态系统、野生生物及文化价值长期保护而明确划界并依法管理的地理空间（IUCN）。",
-      "decision_date": "2026-12-25",
+      "context": "指为长期保护自然划定并管理的区域。上位概念与 GB/T 45071-2024、GB/T 45072-2024 的自然保护地口径及 IUCN 的 protected area 相衔接；自然保护区（nature reserve）是下位类型。引用特定法域时保留当地的法定分类。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "protected area",
       "en_us": "protected area",
-      "forbidden_zh": [],
       "sense_id": "conservation.protected_area",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.protected_area",
-      "zh_alt": [],
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "保护区"
+      ],
       "zh_pref": "保护地"
     },
     {
-      "authority": "IUCN / 生物多样性",
-      "context": "IUCN 保护地分类 Ia 类，实行最严格人为干扰管控、以保存自然生态过程与科研监测为主的保护地。",
-      "decision_date": "2026-12-25",
+      "context": "区分研究受损生态系统如何恢复的学科与具体实施的修复行动。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
-      "en_alt": [],
-      "en_uk": "strict nature reserve",
-      "en_us": "strict nature reserve",
-      "forbidden_zh": [],
-      "sense_id": "conservation.strict_nature_reserve",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.strict_nature_reserve",
-      "zh_alt": [],
-      "zh_pref": "严格自然保护地"
-    },
-    {
-      "authority": "生态环境部 / 生物多样性",
-      "context": "中国依法划定的具有重要生态功能、必须强制严格保护的国土空间底线区域。",
-      "decision_date": "2026-12-25",
-      "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
-      "en_alt": [],
-      "en_uk": "ecological redline",
-      "en_us": "ecological redline",
-      "forbidden_zh": [],
-      "sense_id": "conservation.ecological_redline",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.ecological_redline",
-      "zh_alt": [],
-      "zh_pref": "生态保护红线"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "研究退化、受损或被破坏生态系统恢复机制、途径与评估方法的生态学分支。",
-      "decision_date": "2026-12-25",
-      "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "restoration ecology",
       "en_us": "restoration ecology",
-      "forbidden_zh": [],
       "sense_id": "conservation.restoration_ecology",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.restoration_ecology",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "恢复生态学"
     },
     {
-      "authority": "IUCN 2013 / 生物多样性",
-      "context": "为应对快速气候变化，人为将物种迁移至其历史分布区外未来气候适宜区的保护干预措施。",
-      "decision_date": "2026-12-25",
+      "context": "人为帮助物种迁至预期更适宜的地区，以应对自然迁移跟不上环境变化的情形。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "assisted migration",
       "en_us": "assisted migration",
-      "forbidden_zh": [],
       "sense_id": "conservation.assisted_migration",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.assisted_migration",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "辅助迁移"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "在物种自然生境之外（如动物园、植物园、种质库）开展的濒危生物繁育与保藏措施。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "自然生境以外",
+        "种质库或保育繁育"
+      ],
+      "context": "在物种的自然生境之外保存种质或维持种群，须与就地保护相区别。",
+      "contrast_with": [
+        "conservation.in_situ_conservation"
+      ],
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "ex situ conservation",
       "en_us": "ex situ conservation",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "保护原生林中的野生兰花及其传粉者属于就地保护。"
+        ],
+        "positive": [
+          "种子库保存了濒危植物的种子，作为迁地保护的一部分。"
+        ]
+      },
+      "exclude_when": [
+        "在原生境保护野生种群"
+      ],
       "sense_id": "conservation.ex_situ_conservation",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.ex_situ_conservation",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "迁地保护"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "在物种原生生境和自然生态系统中维持其可存活种群的根本性保护方式。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "原生境",
+        "维持野生种群"
+      ],
+      "context": "在原有自然环境中保护种群及其生态联系，保护对象仍生活在当地。",
+      "contrast_with": [
+        "conservation.ex_situ_conservation"
+      ],
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "in situ conservation",
       "en_us": "in situ conservation",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "种子库保存了濒危植物的种子，作为迁地保护的一部分。"
+        ],
+        "positive": [
+          "保护原生林中的野生兰花及其传粉者属于就地保护。"
+        ]
+      },
+      "exclude_when": [
+        "移至植物园保存"
+      ],
       "sense_id": "conservation.in_situ_conservation",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.in_situ_conservation",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "就地保护"
     },
     {
-      "authority": "生物多样性 / cnterm",
-      "context": "通过引入外来遗传个体增加小种群遗传多样性、缓解近交衰退并提升种群适合度的措施。",
-      "decision_date": "2026-12-25",
+      "context": "引入外源基因后近交衰退减轻、适合度提高时使用，仅有个体迁入还不足以判断。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "genetic rescue",
       "en_us": "genetic rescue",
-      "forbidden_zh": [],
       "sense_id": "conservation.genetic_rescue",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.genetic_rescue",
+      "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "遗传救援"
+      "zh_pref": "遗传拯救"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "在给定时间尺度内能够以较高概率抵御随机波动而持续存活的最小种群规模（MVP）。",
-      "decision_date": "2026-12-25",
+      "context": "指在给定期限和可接受灭绝风险下维持种群所需的最低数量，须同时报告判据。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "minimum viable population",
       "en_us": "minimum viable population",
-      "forbidden_zh": [],
       "sense_id": "conservation.minimum_viable_population",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.minimum_viable_population",
-      "zh_alt": [],
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "最小存活种群"
+      ],
       "zh_pref": "最小可存活种群"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "与实际种群具有相同遗传漂变速率或近交增率的理想种群规模（Ne）。",
-      "decision_date": "2026-12-25",
+      "context": "用与真实种群有相同遗传漂变或近交速率的理想种群规模衡量，不能以清点数直接替代。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
       "en_alt": [],
       "en_uk": "effective population size",
       "en_us": "effective population size",
-      "forbidden_zh": [],
       "sense_id": "conservation.effective_population_size",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.effective_population_size",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "有效种群大小"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "整合种群统计参数与环境随机性、定量预测物种灭绝风险与评估管理方案的建模方法（PVA）。",
-      "decision_date": "2026-12-25",
+      "context": "在给定情景和时间范围内评估种群持续存在的可能性，可比较不同管理方案。",
       "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
-      "en_alt": [],
+      "en_alt": [
+        "PVA"
+      ],
       "en_uk": "population viability analysis",
       "en_us": "population viability analysis",
-      "forbidden_zh": [],
       "sense_id": "conservation.population_viability_analysis",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.population_viability_analysis",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "种群生存力分析"
     },
     {
-      "authority": "IUCN 2013 / 生物多样性",
-      "context": "出于保护目的将生物个体人为迁移并释放至目标区域，涵盖重引入、强化补充与辅助迁移（IUCN 2013）。",
-      "decision_date": "2026-12-25",
-      "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
-      "en_alt": [],
-      "en_uk": "conservation translocation",
-      "en_us": "conservation translocation",
-      "forbidden_zh": [
-        "保护搬迁"
-      ],
-      "sense_id": "conservation.conservation_translocation",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.conservation_translocation",
-      "zh_alt": [
-        "保护易地"
-      ],
-      "zh_pref": "保护性易地"
-    },
-    {
-      "authority": "生物多样性 / IUCN",
-      "context": "人类与野生动物在同一景观中实现可持续、低冲突且社会可接受的长期共处状态。",
-      "decision_date": "2026-12-25",
-      "domain": "conservation",
-      "domain_en": "Conservation",
-      "domain_zh": "保护生物",
-      "en_alt": [],
-      "en_uk": "human-wildlife coexistence",
-      "en_us": "human-wildlife coexistence",
-      "forbidden_zh": [],
-      "sense_id": "conservation.human_wildlife_coexistence",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/conservation.human_wildlife_coexistence",
-      "zh_alt": [],
-      "zh_pref": "人兽共存"
-    },
-    {
-      "authority": "CBD KMGBF / 生态环境部",
-      "context": "《生物多样性公约》第十五次缔约方大会（COP15）通过的 2030 年全球生物多样性行动框架（KMGBF）。",
-      "decision_date": "2026-12-25",
+      "context": "引用《生物多样性公约》下的这项全球框架时使用，具体行动目标另标编号。",
       "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
-      "en_alt": [],
+      "en_alt": [
+        "KMGBF"
+      ],
       "en_uk": "Kunming-Montreal Global Biodiversity Framework",
       "en_us": "Kunming-Montreal Global Biodiversity Framework",
-      "forbidden_zh": [],
       "sense_id": "policy.kunming_montreal_global_biodiversity_framework",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.kunming_montreal_global_biodiversity_framework",
+      "source_id": "ecology-core",
       "zh_alt": [
         "昆蒙框架"
       ],
       "zh_pref": "昆明-蒙特利尔全球生物多样性框架"
     },
     {
-      "authority": "CBD KMGBF / IPBES",
-      "context": "国家或国际保护政策中设定的可量化生物多样性保护与恢复行动指标（如 30×30 目标）。",
-      "decision_date": "2026-12-25",
+      "context": "评价生态系统组成、结构和过程保持的程度，单看保护地面积无法判断。",
       "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
-      "en_alt": [],
-      "en_uk": "biodiversity target",
-      "en_us": "biodiversity target",
-      "forbidden_zh": [],
-      "sense_id": "policy.biodiversity_target",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.biodiversity_target",
-      "zh_alt": [],
-      "zh_pref": "生物多样性目标"
-    },
-    {
-      "authority": "CBD KMGBF / IUCN",
-      "context": "通过划定保护地及 OECMs 等明确地理边界实施的长期就地保护措施。",
-      "decision_date": "2026-12-25",
-      "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
-      "en_alt": [],
-      "en_uk": "area-based conservation",
-      "en_us": "area-based conservation",
-      "forbidden_zh": [],
-      "sense_id": "policy.area_based_conservation",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.area_based_conservation",
-      "zh_alt": [
-        "就地空间保护"
-      ],
-      "zh_pref": "基于区域的保护"
-    },
-    {
-      "authority": "CBD KMGBF / juan-canonical",
-      "context": "指遏制并扭转生物多样性丧失、实现自然生态系统净增益的全球政策愿景。",
-      "decision_date": "2026-12-25",
-      "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
-      "en_alt": [],
-      "en_uk": "nature-positive",
-      "en_us": "nature-positive",
-      "forbidden_zh": [
-        "自然阳性",
-        "自然正面"
-      ],
-      "sense_id": "policy.nature_positive",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.nature_positive",
-      "zh_alt": [],
-      "zh_pref": "自然向好"
-    },
-    {
-      "authority": "IPBES / cnterm",
-      "context": "衡量生态系统结构、组成与生态过程保持自然演替与自维持能力的综合指标。",
-      "decision_date": "2026-12-25",
-      "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
       "en_alt": [],
       "en_uk": "ecosystem integrity",
       "en_us": "ecosystem integrity",
-      "forbidden_zh": [
-        "生态系统诚信"
-      ],
       "sense_id": "policy.ecosystem_integrity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.ecosystem_integrity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态系统完整性"
     },
     {
-      "authority": "cnterm / IPBES",
-      "context": "人类直接或间接从生态系统获得的供给、调节、支持与文化惠益（MA 2005）。",
-      "decision_date": "2026-12-25",
+      "context": "从人类受益的角度描述生态系统提供的服务，区分服务与支撑服务的生态过程。",
       "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
       "en_alt": [],
       "en_uk": "ecosystem services",
       "en_us": "ecosystem services",
-      "forbidden_zh": [],
       "sense_id": "policy.ecosystem_services",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.ecosystem_services",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态系统服务"
     },
     {
-      "authority": "IPBES",
-      "context": "IPBES 提出的广义概念框架（NCP），涵盖自然对人类生活质量的正向与负向贡献及多元文化价值。",
-      "decision_date": "2026-12-25",
+      "context": "在强调自然与不同群体生活质量关系的语境中使用，涵盖有益和不利影响。",
       "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
       "en_alt": [
-        "NCP",
-        "nature contribution to people"
+        "NCP"
       ],
       "en_uk": "Nature's Contributions to People",
       "en_us": "Nature's Contributions to People",
-      "forbidden_zh": [],
       "sense_id": "policy.nature_contribution_to_people",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.nature_contribution_to_people",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "自然对人类的贡献"
     },
     {
-      "authority": "cnterm / 生态环境部",
-      "context": "在建设项目立项实施前对其可能造成的生态环境影响进行预测、评估与减缓设计的法定程序（EIA）。",
-      "decision_date": "2026-12-25",
+      "context": "针对拟议建设项目等活动评估潜在环境影响，须说明评价对象和范围。",
       "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
       "en_alt": [],
       "en_uk": "environmental impact assessment",
       "en_us": "environmental impact assessment",
-      "forbidden_zh": [
-        "环境冲击评估"
-      ],
       "sense_id": "policy.environmental_impact_assessment",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.environmental_impact_assessment",
-      "zh_alt": [
-        "环评"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "环境影响评价"
     },
     {
-      "authority": "cnterm / 生态环境部",
-      "context": "在政策、规划与计划宏观决策阶段开展的系统性环境与生态影响评价（SEA）。",
-      "decision_date": "2026-12-25",
+      "context": "从政策、规划或计划层面比较不同方案的环境后果，关注早期决策。",
       "domain": "policy",
-      "domain_en": "Policy",
-      "domain_zh": "保护政策",
       "en_alt": [],
       "en_uk": "strategic environmental assessment",
       "en_us": "strategic environmental assessment",
-      "forbidden_zh": [],
       "sense_id": "policy.strategic_environmental_assessment",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/policy.strategic_environmental_assessment",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "战略环境评价"
     },
     {
-      "authority": "生物多样性 / 生态学报",
-      "context": "利用物种出现记录与环境变量拟合生境适宜度并预测空间分布格局的统计/机器学习模型（SDM）。",
-      "decision_date": "2026-12-25",
+      "context": "统称估计物种潜在或实际分布的模型，明确建模依据后再区分相关性与机制性模型。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
-      "en_alt": [],
+      "en_alt": [
+        "SDM"
+      ],
       "en_uk": "species distribution model",
       "en_us": "species distribution model",
-      "forbidden_zh": [],
       "sense_id": "statistics.species_distribution_model",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.species_distribution_model",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "物种分布模型"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "显式分离生态占据过程与不完全观测探测过程的层级统计模型（MacKenzie et al. 2002）。",
-      "decision_date": "2026-12-25",
+      "context": "已有物种仍可能漏检的观测过程可导致假缺失，但不能据此断言某次记录有误。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
-      "en_alt": [],
-      "en_uk": "occupancy model",
-      "en_us": "occupancy model",
-      "forbidden_zh": [],
-      "sense_id": "statistics.occupancy_model",
-      "sense_tag_en": "Hierarchical statistical model",
-      "sense_tag_zh": "分层统计模型",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.occupancy_model",
-      "zh_alt": [],
-      "zh_pref": "占域模型"
-    },
-    {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "在物种实际占据某位点的条件下，单次调查成功探测到该物种的条件概率。",
-      "decision_date": "2026-12-25",
-      "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
-      "en_alt": [],
-      "en_uk": "detection probability",
-      "en_us": "detection probability",
-      "forbidden_zh": [],
-      "sense_id": "statistics.detection_probability",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.detection_probability",
-      "zh_alt": [],
-      "zh_pref": "探测概率"
-    },
-    {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "野外调查中因物种隐蔽性、观测条件或努力量不足导致漏检（假阴性）的普遍现象。",
-      "decision_date": "2026-12-25",
-      "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "imperfect detection",
       "en_us": "imperfect detection",
-      "forbidden_zh": [],
       "sense_id": "statistics.imperfect_detection",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.imperfect_detection",
+      "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "不完全探测"
+      "zh_pref": "不完全检出"
     },
     {
-      "authority": "生态学报 / juan-canonical",
-      "context": "将潜在生态状态过程与观测误差过程分层耦合建模的概率统计框架。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "多层数据结构",
+        "组内相关"
+      ],
+      "context": "层次结构可表示样地嵌套或多个过程层次，采用这种结构并不限定推断方法。",
+      "contrast_with": [
+        "stats.hierarchical_model"
+      ],
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "hierarchical model",
       "en_us": "hierarchical model",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "层次贝叶斯模型用共同的先验分布描述样地间的斜率差异。"
+        ],
+        "positive": [
+          "样方嵌套在林区内，研究者用最大似然法估计层级模型的参数。"
+        ]
+      },
+      "exclude_when": [
+        "只描述分类地位",
+        "无层次的回归"
+      ],
       "sense_id": "statistics.hierarchical_model",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.hierarchical_model",
-      "zh_alt": [],
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "多层模型"
+      ],
       "zh_pref": "层级模型"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "通过连接函数将指数族响应变量期望与线性预测子关联的统计模型（GLM）。",
-      "decision_date": "2026-12-25",
+      "context": "通过连接函数将响应的条件均值与线性预测子相连，响应可以是计数或二元数据。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
-      "en_alt": [],
-      "en_uk": "generalized linear model",
+      "en_alt": [
+        "GLM"
+      ],
+      "en_uk": "generalised linear model",
       "en_us": "generalized linear model",
-      "forbidden_zh": [],
       "sense_id": "statistics.generalized_linear_model",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.generalized_linear_model",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "广义线性模型"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "利用平滑函数刻画响应变量与协变量之间非线性关系的广义线性扩展模型（GAM）。",
-      "decision_date": "2026-12-25",
+      "context": "利用平滑函数表示预测变量的非线性效应，各项仍在预测子中相加。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
-      "en_alt": [],
-      "en_uk": "generalized additive model",
+      "en_alt": [
+        "GAM"
+      ],
+      "en_uk": "generalised additive model",
       "en_us": "generalized additive model",
-      "forbidden_zh": [],
       "sense_id": "statistics.generalized_additive_model",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.generalized_additive_model",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "广义加性模型"
     },
     {
-      "authority": "生态学报 / juan-canonical",
-      "context": "将过多零值分解为结构性零与计数过程采样零两部分的混合分布模型（ZIP/ZINB）。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "额外零值",
+        "计数部分允许零"
+      ],
+      "context": "将额外产生零的过程与本身也能产生零的计数分布混合，零值有两种来源。",
+      "contrast_with": [
+        "statistics.hurdle_model"
+      ],
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "zero-inflated model",
       "en_us": "zero-inflated model",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "障碍模型先估计是否有幼苗，再对非零株数建模。"
+        ],
+        "positive": [
+          "零膨胀模型允许适宜样地的计数过程也产生零值。"
+        ]
+      },
+      "exclude_when": [
+        "所有零只来自第一阶段"
+      ],
       "sense_id": "statistics.zero_inflated_model",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.zero_inflated_model",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "零膨胀模型"
     },
     {
-      "authority": "生态学报 / juan-canonical",
-      "context": "分两阶段分别建模出现/未出现（二项过程）及正值丰度（截断计数过程）的统计模型。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "零与正值分开",
+        "正计数截断分布"
+      ],
+      "context": "先区分零值与正值，再用截断分布拟合正值部分，所有零值来自第一步。",
+      "contrast_with": [
+        "statistics.zero_inflated_model"
+      ],
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "hurdle model",
       "en_us": "hurdle model",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "零膨胀模型允许适宜样地的计数过程也产生零值。"
+        ],
+        "positive": [
+          "障碍模型先估计是否有幼苗，再对非零株数建模。"
+        ]
+      },
+      "exclude_when": [
+        "计数分布仍可生成零"
+      ],
       "sense_id": "statistics.hurdle_model",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.hurdle_model",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "障碍模型"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "时间序列生态观测值在不同时间滞后步长之间存在非独立相关的统计特征。",
-      "decision_date": "2026-12-25",
+      "context": "同一序列不同时间点的观测或残差随时间间隔呈现相关性。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "temporal autocorrelation",
       "en_us": "temporal autocorrelation",
-      "forbidden_zh": [],
       "sense_id": "statistics.temporal_autocorrelation",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.temporal_autocorrelation",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "时间自相关"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "度量空间数据全局或局部空间自相关程度与聚集格局的经典统计量。",
-      "decision_date": "2026-12-25",
+      "context": "用空间权重衡量邻近单元取值的相关程度，报告时注明权重与全局或局部形式。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "Moran's I",
       "en_us": "Moran's I",
-      "forbidden_zh": [],
       "sense_id": "statistics.moran_s_i",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.moran_s_i",
-      "zh_alt": [
-        "Moran's I 空间自相关指数"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "莫兰指数"
     },
     {
-      "authority": "cnterm / juan-canonical",
-      "context": "用于刻画面状或栅格空间邻接依赖结构的贝叶斯与空间统计先验模型（CAR）。",
-      "decision_date": "2026-12-25",
+      "context": "联立描述多个变量之间的路径关系，拟合良好本身无法确立因果方向。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
-      "en_alt": [],
-      "en_uk": "conditional autoregressive model",
-      "en_us": "conditional autoregressive model",
-      "forbidden_zh": [],
-      "sense_id": "statistics.conditional_autoregressive_model",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.conditional_autoregressive_model",
-      "zh_alt": [
-        "CAR 模型"
-      ],
-      "zh_pref": "条件自回归模型"
-    },
-    {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "分析群落物种组成相异性随环境梯度与地理距离非线性变化关系的非线性矩阵回归模型（Ferrier et al. 2007）。",
-      "decision_date": "2026-12-25",
-      "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
-      "en_alt": [],
-      "en_uk": "generalized dissimilarity modelling",
-      "en_us": "generalized dissimilarity modeling",
-      "forbidden_zh": [],
-      "sense_id": "statistics.generalized_dissimilarity_modelling",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.generalized_dissimilarity_modelling",
-      "zh_alt": [
-        "GDM"
-      ],
-      "zh_pref": "广义相异性模型"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "整合路径分析与潜变量测量模型、用于检验多变量生态因果网络假设的统计框架。",
-      "decision_date": "2026-12-25",
-      "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "structural equation model",
       "en_us": "structural equation model",
-      "forbidden_zh": [],
       "sense_id": "statistics.structural_equation_model",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.structural_equation_model",
-      "zh_alt": [
-        "SEM"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "结构方程模型"
     },
     {
-      "authority": "生态学报 / juan-canonical",
-      "context": "在观测或准实验数据中识别混杂偏倚并估计干预对生态结果真实因果效应的方法体系。",
-      "decision_date": "2026-12-25",
+      "context": "在明确干预、对照和识别假设后估计改变暴露会对结果产生什么影响。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "causal inference",
       "en_us": "causal inference",
-      "forbidden_zh": [],
       "sense_id": "statistics.causal_inference",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.causal_inference",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "因果推断"
     },
     {
-      "authority": "juan-canonical / 生态学报",
-      "context": "以有向无环节点与边显式表达变量间因果假设、用于识别混杂与碰撞因子的图模型（DAG）。",
-      "decision_date": "2026-12-25",
+      "context": "用有向边表示假设的关系，沿箭头前进不能回到起点。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
-      "en_alt": [],
+      "en_alt": [
+        "DAG"
+      ],
       "en_uk": "directed acyclic graph",
       "en_us": "directed acyclic graph",
-      "forbidden_zh": [],
       "sense_id": "statistics.directed_acyclic_graph",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.directed_acyclic_graph",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "有向无环图"
     },
     {
-      "authority": "juan-canonical / 生物多样性",
-      "context": "在未施加特定保护干预或扰动的假设情景下，研究对象本应出现的潜在对照结果。",
-      "decision_date": "2026-12-25",
+      "context": "针对同一对象设想其在另一种干预条件下会出现的结果。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "counterfactual",
       "en_us": "counterfactual",
-      "forbidden_zh": [],
       "sense_id": "statistics.counterfactual",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.counterfactual",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "反事实"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "混合效应模型中用于刻画群组、样地或个体间随机变异与非独立结构的参数分量。",
-      "decision_date": "2026-12-25",
+      "context": "用分布描述组间效应的变异，例如让各样地的截距有所不同。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "random effect",
       "en_us": "random effect",
-      "forbidden_zh": [],
       "sense_id": "statistics.random_effect",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.random_effect",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "随机效应"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "无法直接观测、需通过多个可观测指标或层级结构间接推断的潜在生态状态变量。",
-      "decision_date": "2026-12-25",
+      "context": "由观测指标间接推断未直接测得的量，例如样点真实的占域状态。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "latent variable",
       "en_us": "latent variable",
-      "forbidden_zh": [],
       "sense_id": "statistics.latent_variable",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.latent_variable",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "潜变量"
     },
     {
-      "authority": "juan-canonical / 生态学报",
-      "context": "通过对比贝叶斯模型后验预测分布生成的数据与真实观测数据来诊断模型拟合优度的方法。",
-      "decision_date": "2026-12-25",
+      "context": "从后验预测分布生成重复数据，与实测数据比较以检查模型能否再现关键特征。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "posterior predictive check",
       "en_us": "posterior predictive check",
-      "forbidden_zh": [],
       "sense_id": "statistics.posterior_predictive_check",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.posterior_predictive_check",
-      "zh_alt": [
-        "PPC"
-      ],
+      "source_id": "ecology-core",
+      "zh_alt": [],
       "zh_pref": "后验预测检验"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "贝叶斯推断中基于后验分布给出参数以特定概率落入的区间估计（区分于频率学派置信区间）。",
-      "decision_date": "2026-12-25",
+      "context": "在给定数据、先验和模型的条件下，区间包含指定的后验概率质量。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "credible interval",
       "en_us": "credible interval",
-      "forbidden_zh": [],
       "sense_id": "statistics.credible_interval",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.credible_interval",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "可信区间"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "贝叶斯统计中在结合新观测数据之前对模型参数不确定性的概率先验表达。",
-      "decision_date": "2026-12-25",
+      "context": "描述纳入本次观测数据之前对未知参数取值的判断。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "prior distribution",
       "en_us": "prior distribution",
-      "forbidden_zh": [],
       "sense_id": "statistics.prior_distribution",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.prior_distribution",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "先验分布"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "给定观测数据时，将概率模型视为参数函数的似然度度量，是最大似然与贝叶斯推断的核心。",
-      "decision_date": "2026-12-25",
+      "context": "似然表示观测数据对不同参数值的相对支持程度，无须对参数积分为一。",
       "domain": "statistics",
-      "domain_en": "Statistics",
-      "domain_zh": "生态统计",
       "en_alt": [],
       "en_uk": "likelihood",
       "en_us": "likelihood",
-      "forbidden_zh": [],
       "sense_id": "statistics.likelihood",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/statistics.likelihood",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "似然"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "研究异质性景观空间格局与生态过程相互作用及尺度效应的生态学分支。",
-      "decision_date": "2026-12-25",
+      "context": "概括景观对个体或物质跨斑块移动的影响，须交代评估对象与尺度。",
       "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "landscape ecology",
-      "en_us": "landscape ecology",
-      "forbidden_zh": [],
-      "sense_id": "spatial.landscape_ecology",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.landscape_ecology",
-      "zh_alt": [],
-      "zh_pref": "景观生态学"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "景观格局促进或阻碍物种在资源斑块间移动与基因交流的综合程度。",
-      "decision_date": "2026-12-25",
-      "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
       "en_alt": [],
       "en_uk": "landscape connectivity",
       "en_us": "landscape connectivity",
-      "forbidden_zh": [],
       "sense_id": "spatial.landscape_connectivity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.landscape_connectivity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "景观连通性"
     },
     {
-      "authority": "生态学报 / 生物多样性",
-      "context": "结合特定物种扩散能力与行为响应所度量的景观实际连通水平。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "目标物种的移动能力",
+        "跨斑块迁移证据"
+      ],
+      "context": "依据目标物种穿越景观的能力或实际移动评价斑块之间的联系。",
+      "contrast_with": [
+        "spatial.structural_connectivity"
+      ],
       "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
       "en_alt": [],
       "en_uk": "functional connectivity",
       "en_us": "functional connectivity",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "研究人员只用林冠相接的程度衡量结构连通性。"
+        ],
+        "positive": [
+          "追踪结果表明水獭可以穿过涵洞，两片湿地仍有功能连通性。"
+        ]
+      },
+      "exclude_when": [
+        "只有地图上的相邻关系"
+      ],
       "sense_id": "spatial.functional_connectivity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.functional_connectivity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "功能连通性"
     },
     {
-      "authority": "生态学报 / 生物多样性",
-      "context": "仅依据生境斑块空间几何邻接与物理连续性而不考虑物种行为的连通度度量。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "斑块几何关系",
+        "相邻或连续"
+      ],
+      "context": "依据斑块的位置、间距和相接关系评价连通程度，无须假定物种已通过。",
+      "contrast_with": [
+        "spatial.functional_connectivity"
+      ],
       "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
       "en_alt": [],
       "en_uk": "structural connectivity",
       "en_us": "structural connectivity",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "追踪结果表明水獭可以穿过涵洞，两片湿地仍有功能连通性。"
+        ],
+        "positive": [
+          "研究人员只用林冠相接的程度衡量结构连通性。"
+        ]
+      },
+      "exclude_when": [
+        "根据个体穿越行为推断"
+      ],
       "sense_id": "spatial.structural_connectivity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.structural_connectivity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "结构连通性"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "连接被基质分隔的孤立生境斑块、供野生动物迁徙与扩散的线状或带状适宜生境。",
-      "decision_date": "2026-12-25",
+      "context": "连接分离生境的带状通道可为移动提供条件，其实际作用取决于目标物种。",
       "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
       "en_alt": [],
       "en_uk": "habitat corridor",
       "en_us": "habitat corridor",
-      "forbidden_zh": [],
       "sense_id": "spatial.habitat_corridor",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.habitat_corridor",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生境廊道"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "散布在基质中、虽不连续但可为扩散个体提供中转停歇的小型生境斑块。",
-      "decision_date": "2026-12-25",
+      "context": "生境边界附近的环境或种群特征相对内部发生变化，效应可正可负。",
       "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "stepping stone",
-      "en_us": "stepping stone",
-      "forbidden_zh": [],
-      "sense_id": "spatial.stepping_stone",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.stepping_stone",
-      "zh_alt": [],
-      "zh_pref": "生态踏脚石"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "生境斑块内部远离边缘干扰、维持典型微气候与敏感物种繁殖的关键核心区。",
-      "decision_date": "2026-12-25",
-      "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "core habitat",
-      "en_us": "core habitat",
-      "forbidden_zh": [],
-      "sense_id": "spatial.core_habitat",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.core_habitat",
-      "zh_alt": [],
-      "zh_pref": "核心生境"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "生境斑块与相邻基质交界处因微气候、捕食与干扰改变所引发的生态特征梯度变化。",
-      "decision_date": "2026-12-25",
-      "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
       "en_alt": [],
       "en_uk": "edge effect",
       "en_us": "edge effect",
-      "forbidden_zh": [],
       "sense_id": "spatial.edge_effect",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.edge_effect",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "边缘效应"
     },
     {
-      "authority": "生态学报 / cnterm",
-      "context": "生境面积缩减或斑块隔离超过某一临界比例后，种群存活率或连通性发生非线性骤降的拐点。",
-      "decision_date": "2026-12-25",
+      "context": "在给定阻力面上累计移动成本最低的路线未必是几何距离最短的路线。",
       "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "fragmentation threshold",
-      "en_us": "fragmentation threshold",
-      "forbidden_zh": [],
-      "sense_id": "spatial.fragmentation_threshold",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.fragmentation_threshold",
-      "zh_alt": [],
-      "zh_pref": "破碎化阈值"
-    },
-    {
-      "authority": "生态学报 / 生物多样性",
-      "context": "基于景观阻力面计算连接源地与目标斑块累积移动成本最低的潜在扩散路径（LCP）。",
-      "decision_date": "2026-12-25",
-      "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
       "en_alt": [],
       "en_uk": "least-cost path",
       "en_us": "least-cost path",
-      "forbidden_zh": [],
       "sense_id": "spatial.least_cost_path",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.least_cost_path",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "最小成本路径"
     },
     {
-      "authority": "生态学报 / 生物多样性",
-      "context": "借用随机游走与电流网络类比，量化景观多路径连通性与扩散瓶颈的建模方法（McRae et al. 2008）。",
-      "decision_date": "2026-12-25",
+      "context": "用栅格值表示穿越各位置的相对困难程度，值越大通常表示移动越困难。",
       "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "circuit theory",
-      "en_us": "circuit theory",
-      "forbidden_zh": [],
-      "sense_id": "spatial.circuit_theory",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.circuit_theory",
-      "zh_alt": [],
-      "zh_pref": "电路理论"
-    },
-    {
-      "authority": "生态学报 / 生物多样性",
-      "context": "以栅格像元赋值表征景观特征对特定物种移动阻碍强度的空间代价图层。",
-      "decision_date": "2026-12-25",
-      "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
       "en_alt": [],
       "en_uk": "resistance surface",
       "en_us": "resistance surface",
-      "forbidden_zh": [],
       "sense_id": "spatial.resistance_surface",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.resistance_surface",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "阻力面"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "利用卫星、航空或无人机传感器在不直接接触地表条件下获取生态与环境时空信息的技术。",
-      "decision_date": "2026-12-25",
+      "context": "由近红外与红光反射率计算相对差值表征植被绿度，不能直接当作生物量。",
       "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "remote sensing",
-      "en_us": "remote sensing",
-      "forbidden_zh": [],
-      "sense_id": "spatial.remote_sensing",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.remote_sensing",
-      "zh_alt": [],
-      "zh_pref": "遥感"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "依据遥感光谱、纹理与物候特征将地表划分为森林、草地、湿地等覆被类型的解译过程。",
-      "decision_date": "2026-12-25",
-      "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "land-cover classification",
-      "en_us": "land-cover classification",
-      "forbidden_zh": [],
-      "sense_id": "spatial.land_cover_classification",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.land_cover_classification",
-      "zh_alt": [],
-      "zh_pref": "土地覆盖分类"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "由近红外与红光波段反射率归一化差值构建的植被绿度与生长活力指标（NDVI）。",
-      "decision_date": "2026-12-25",
-      "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "normalized difference vegetation index",
+      "en_alt": [
+        "NDVI"
+      ],
+      "en_uk": "normalised difference vegetation index",
       "en_us": "normalized difference vegetation index",
-      "forbidden_zh": [],
       "sense_id": "spatial.normalized_difference_vegetation_index",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.normalized_difference_vegetation_index",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "归一化植被指数"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "描述物种丰富度随取样或岛屿面积增大而单调递增的经典生物地理学规律（常呈幂函数形式）。",
-      "decision_date": "2026-12-25",
-      "domain": "spatial",
-      "domain_en": "Spatial",
-      "domain_zh": "空间生态",
-      "en_alt": [],
-      "en_uk": "species-area relationship",
-      "en_us": "species-area relationship",
-      "forbidden_zh": [],
-      "sense_id": "spatial.species_area_relationship",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/spatial.species_area_relationship",
-      "zh_alt": [
-        "SAR"
+      "applies_when": [
+        "不同物种的数量",
+        "物种名录长度"
       ],
-      "zh_pref": "种-面积关系"
-    },
-    {
-      "authority": "cnterm / 生物多样性",
-      "context": "特定群落、样方或地理区域内所包含的物种总数，是最基础的 α 多样性度量。",
-      "decision_date": "2026-12-25",
+      "context": "在给定调查范围内计数不同物种，每个物种只计一次。",
+      "contrast_with": [
+        "community.species_evenness"
+      ],
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "species richness",
       "en_us": "species richness",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "其中一处样地的树木集中在两个优势种，物种均匀度较低。"
+        ],
+        "positive": [
+          "两个样地各记录到十种乔木，物种丰富度相同。"
+        ]
+      },
+      "exclude_when": [
+        "各物种个体比例",
+        "单一物种个体数"
+      ],
       "sense_id": "community.species_richness",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.species_richness",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "物种丰富度"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "群落中各物种个体多度或生物量分布的相对均匀程度。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "相对多度分布",
+        "优势种所占比例"
+      ],
+      "context": "比较个体在各物种之间分配得是否均衡，即使物种数相同也可能不同。",
+      "contrast_with": [
+        "community.species_richness"
+      ],
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "species evenness",
       "en_us": "species evenness",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "两个样地各记录到十种乔木，物种丰富度相同。"
+        ],
+        "positive": [
+          "其中一处样地的树木集中在两个优势种，物种均匀度较低。"
+        ]
+      },
+      "exclude_when": [
+        "物种清单长度"
+      ],
       "sense_id": "community.species_evenness",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.species_evenness",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "物种均匀度"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "物种组成沿空间梯度或时间序列发生替换更迭的动态分量（区分于嵌套组分）。",
-      "decision_date": "2026-12-25",
+      "context": "比较地点或时期之间哪些物种被其他物种替代，单向丧失需另行说明。",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "species turnover",
       "en_us": "species turnover",
-      "forbidden_zh": [],
       "sense_id": "community.species_turnover",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.species_turnover",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "物种周转"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "不同生境、群落或时空样点之间物种组成的相异性或更替程度。",
-      "decision_date": "2026-12-25",
+      "context": "衡量样地之间的群落组成差异，差异可来自物种替换或嵌套等成分。",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "beta diversity",
       "en_us": "beta diversity",
-      "forbidden_zh": [],
       "sense_id": "community.beta_diversity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.beta_diversity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "β多样性"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "单个群落或局域生境内部的物种多样性水平（涵盖丰富度与均匀度）。",
-      "decision_date": "2026-12-25",
+      "context": "描述单个样地或局地群落内部的多样性，须交代采样单元。",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "alpha diversity",
       "en_us": "alpha diversity",
-      "forbidden_zh": [],
       "sense_id": "community.alpha_diversity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.alpha_diversity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "α多样性"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "较大地理区域或整个景观尺度上所有生境汇集的总物种多样性。",
-      "decision_date": "2026-12-25",
+      "context": "描述合并多个局地样本后整个区域的多样性，共有物种不能重复计数。",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "gamma diversity",
       "en_us": "gamma diversity",
-      "forbidden_zh": [],
       "sense_id": "community.gamma_diversity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.gamma_diversity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "γ多样性"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "群落内物种功能性状的数值范围、分布与变异程度，直接关联生态系统过程。",
-      "decision_date": "2026-12-25",
+      "context": "依据物种的功能性状差异衡量群落多样性，物种数量相同也可能表现不同。",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "functional diversity",
       "en_us": "functional diversity",
-      "forbidden_zh": [],
       "sense_id": "community.functional_diversity",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.functional_diversity",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "功能多样性"
     },
     {
-      "authority": "生物多样性 / 生态学报",
-      "context": "群落中所有物种在多维功能性状空间内所占据的凸包体积或范围大小（FRic）。",
-      "decision_date": "2026-12-25",
+      "context": "描述近缘物种的性状值在多大程度上相似，关注性状与亲缘关系的对应。",
       "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "functional richness",
-      "en_us": "functional richness",
-      "forbidden_zh": [],
-      "sense_id": "community.functional_richness",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.functional_richness",
-      "zh_alt": [],
-      "zh_pref": "功能丰富度"
-    },
-    {
-      "authority": "生物多样性 / 生态学报",
-      "context": "物种多度在多维功能性状空间最小生成树上的分布均匀程度（FEve）。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "functional evenness",
-      "en_us": "functional evenness",
-      "forbidden_zh": [],
-      "sense_id": "community.functional_evenness",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.functional_evenness",
-      "zh_alt": [],
-      "zh_pref": "功能均匀度"
-    },
-    {
-      "authority": "生物多样性 / 生态学报",
-      "context": "以多度加权的各物种到群落性状空间质心的平均距离（FDis）。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "functional dispersion",
-      "en_us": "functional dispersion",
-      "forbidden_zh": [],
-      "sense_id": "community.functional_dispersion",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.functional_dispersion",
-      "zh_alt": [],
-      "zh_pref": "功能离散度"
-    },
-    {
-      "authority": "生物多样性 / 生态学报",
-      "context": "由多个连续或分类功能性状轴共同张成的多维几何空间，用于量化群落功能结构。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "trait space",
-      "en_us": "trait space",
-      "forbidden_zh": [],
-      "sense_id": "community.trait_space",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.trait_space",
-      "zh_alt": [],
-      "zh_pref": "性状空间"
-    },
-    {
-      "authority": "生物多样性 / 生态学报",
-      "context": "亲缘关系较近的物种在特定性状或生态位特征上比随机预期更相似的统计趋势。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
       "en_alt": [],
       "en_uk": "phylogenetic signal",
       "en_us": "phylogenetic signal",
-      "forbidden_zh": [],
       "sense_id": "community.phylogenetic_signal",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.phylogenetic_signal",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "系统发育信号"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "刻画群落内生产者、消费者与分解者之间错综复杂营养级取食关系的网络结构。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "food web",
-      "en_us": "food web",
-      "forbidden_zh": [],
-      "sense_id": "community.food_web",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.food_web",
-      "zh_alt": [],
-      "zh_pref": "食物网"
-    },
-    {
-      "authority": "cnterm / 生物多样性",
-      "context": "外来物种引入新分布区后摆脱原产地专性天敌制约、从而获得竞争与扩张优势的假说。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "enemy release",
-      "en_us": "enemy release",
-      "forbidden_zh": [],
-      "sense_id": "community.enemy_release",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.enemy_release",
-      "zh_alt": [],
-      "zh_pref": "天敌释放"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "不同物种个体因共同利用有限资源（食物、空间、光照等）而产生的负向相互作用。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "interspecific competition",
-      "en_us": "interspecific competition",
-      "forbidden_zh": [],
-      "sense_id": "community.interspecific_competition",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.interspecific_competition",
-      "zh_alt": [],
-      "zh_pref": "种间竞争"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "相互作用的两个物种均能从共生或协同关系中获得适合度净收益的生态互作。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "mutualism",
-      "en_us": "mutualism",
-      "forbidden_zh": [],
-      "sense_id": "community.mutualism",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.mutualism",
-      "zh_alt": [],
-      "zh_pref": "互利共生"
-    },
-    {
-      "authority": "生物多样性 / 生态学报",
-      "context": "以植物与传粉动物为两类节点、以访花传粉关系为连边构成的二分互惠生态网络。",
-      "decision_date": "2026-12-25",
-      "domain": "community",
-      "domain_en": "Community",
-      "domain_zh": "群落生态",
-      "en_alt": [],
-      "en_uk": "pollination network",
-      "en_us": "pollination network",
-      "forbidden_zh": [],
-      "sense_id": "community.pollination_network",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/community.pollination_network",
-      "zh_alt": [],
-      "zh_pref": "传粉网络"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "研究生物群落与非生物环境之间能量流动、物质循环及功能动态的生态学核心分支。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "特定时点",
+        "库中已有的碳量"
+      ],
+      "context": "记录指定时点某个碳库中已有的碳量，报告时注明库的范围。",
+      "contrast_with": [
+        "ecosystem.carbon_sequestration"
+      ],
       "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "ecosystem ecology",
-      "en_us": "ecosystem ecology",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.ecosystem_ecology",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.ecosystem_ecology",
-      "zh_alt": [],
-      "zh_pref": "生态系统生态学"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "自养生物通过光合或化能合成作用固定太阳能并合成有机物的生态过程与速率。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "primary production",
-      "en_us": "primary production",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.primary_production",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.primary_production",
-      "zh_alt": [],
-      "zh_pref": "初级生产力"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "总初级生产力扣除植物自身自养呼吸消耗后，可供生长与高营养级利用的净有机碳量（NPP）。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "net primary production",
-      "en_us": "net primary production",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.net_primary_production",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.net_primary_production",
-      "zh_alt": [],
-      "zh_pref": "净初级生产力"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "生态系统自养生物在单位时间单位面积内通过光合作用固定的总碳量（GPP）。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "gross primary production",
-      "en_us": "gross primary production",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.gross_primary_production",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.gross_primary_production",
-      "zh_alt": [],
-      "zh_pref": "总初级生产力"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "生态系统内植物自养呼吸与土壤及动物异养呼吸释放二氧化碳的总和（ER/Reco）。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "ecosystem respiration",
-      "en_us": "ecosystem respiration",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.ecosystem_respiration",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.ecosystem_respiration",
-      "zh_alt": [],
-      "zh_pref": "生态系统呼吸"
-    },
-    {
-      "authority": "cnterm / IPCC",
-      "context": "特定时间点生态系统植被、枯落物与土壤等碳库中储存的有机碳总量。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
       "en_alt": [],
       "en_uk": "carbon stock",
       "en_us": "carbon stock",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "研究连续监测十年，以估计造林带来的碳固存量。"
+        ],
+        "positive": [
+          "清查显示这片林地年末的碳储量为每公顷八十吨碳。"
+        ]
+      },
+      "exclude_when": [
+        "一段时间新增的储存量"
+      ],
       "sense_id": "ecosystem.carbon_stock",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.carbon_stock",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "碳储量"
     },
     {
-      "authority": "cnterm / IPCC",
-      "context": "生态系统通过生物与地球化学过程从大气中持续吸收并长期封存碳的能力与通量。",
-      "decision_date": "2026-12-25",
+      "applies_when": [
+        "随时间吸收并储存",
+        "给定核算期"
+      ],
+      "context": "指碳被吸收并储存的过程，量化时须给出时间跨度和储存边界。",
+      "contrast_with": [
+        "ecosystem.carbon_stock"
+      ],
       "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
       "en_alt": [],
       "en_uk": "carbon sequestration",
       "en_us": "carbon sequestration",
-      "forbidden_zh": [],
+      "examples": {
+        "contrast": [
+          "清查显示这片林地年末的碳储量为每公顷八十吨碳。"
+        ],
+        "positive": [
+          "研究连续监测十年，以估计造林带来的碳固存量。"
+        ]
+      },
+      "exclude_when": [
+        "快照中的总储量"
+      ],
       "sense_id": "ecosystem.carbon_sequestration",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.carbon_sequestration",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "碳固存"
     },
     {
-      "authority": "cnterm / 生态学报",
-      "context": "氮、磷、钾等关键生命元素在生物群落、土壤与大气之间的吸收、归还与转化循环。",
-      "decision_date": "2026-12-25",
+      "context": "通过具体干预帮助受损生态系统恢复，在项目语境中说明目标与措施。",
       "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "nutrient cycling",
-      "en_us": "nutrient cycling",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.nutrient_cycling",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.nutrient_cycling",
-      "zh_alt": [],
-      "zh_pref": "养分循环"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "研究生态系统中碳、氮、磷等多元素比例平衡及其对生物生长和物质循环调控机制的学科。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "ecological stoichiometry",
-      "en_us": "ecological stoichiometry",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.ecological_stoichiometry",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.ecological_stoichiometry",
-      "zh_alt": [],
-      "zh_pref": "生态化学计量学"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "区域内火烧、放牧、洪涝等自然或人为干扰的频率、强度、季节性与空间尺度综合特征。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "disturbance regime",
-      "en_us": "disturbance regime",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.disturbance_regime",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.disturbance_regime",
-      "zh_alt": [],
-      "zh_pref": "干扰制度"
-    },
-    {
-      "authority": "cnterm / IPBES",
-      "context": "Holling 生态韧性指系统跨越稳态阈值前吸收扰动并维持关键结构与功能的能力，区别于扰动后恢复至原平衡态的速率或时间（工程恢复力）。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "resilience",
-      "en_us": "resilience",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.resilience",
-      "sense_tag_en": "Holling ecological resilience vs engineering recovery",
-      "sense_tag_zh": "Holling 生态韧性 vs 工程恢复速率",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.resilience",
-      "zh_alt": [],
-      "zh_pref": "韧性"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "生态系统在面对外界扰动时保持原有状态不发生显著改变的抗干扰能力。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "resistance",
-      "en_us": "resistance",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.resistance",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.resistance",
-      "zh_alt": [],
-      "zh_pref": "抵抗力"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "在相同外部环境条件下，生态系统因历史路径或扰动幅度不同而可稳定维持的多种截然不同状态。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "alternative stable state",
-      "en_us": "alternative stable state",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.alternative_stable_state",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.alternative_stable_state",
-      "zh_alt": [],
-      "zh_pref": "替代稳定态"
-    },
-    {
-      "authority": "IPCC / 生态学报",
-      "context": "系统受微小持续胁迫跨越临界阈值后，触发非线性加速跃迁且难以逆转的突变点。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "tipping point",
-      "en_us": "tipping point",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.tipping_point",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.tipping_point",
-      "zh_alt": [],
-      "zh_pref": "临界转折点"
-    },
-    {
-      "authority": "cnterm / 生态学报",
-      "context": "生态系统结构、主导物种与关键反馈机制在较短时间内发生大规模、持久性突变的稳态转换。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "regime shift",
-      "en_us": "regime shift",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.regime_shift",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.regime_shift",
-      "zh_alt": [],
-      "zh_pref": "状态转变"
-    },
-    {
-      "authority": "cnterm / IPBES",
-      "context": "通过人工辅助或自然恢复手段，协助受损或退化生态系统恢复健康、完整性与可持续性的实践。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
       "en_alt": [],
       "en_uk": "ecological restoration",
       "en_us": "ecological restoration",
-      "forbidden_zh": [],
       "sense_id": "ecosystem.ecological_restoration",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.ecological_restoration",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生态修复"
     },
     {
-      "authority": "cnterm / IPBES",
-      "context": "经人为或自然途径引入非原生分布区、迅速定殖扩散并对当地生物多样性或生态功能造成危害的物种（IAS）。",
-      "decision_date": "2026-12-25",
+      "context": "指在引入地扩散并造成危害的外来物种，外来身份本身不足以判定入侵。",
       "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
       "en_alt": [],
       "en_uk": "invasive alien species",
       "en_us": "invasive alien species",
-      "forbidden_zh": [],
       "sense_id": "ecosystem.invasive_alien_species",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.invasive_alien_species",
-      "zh_alt": [],
-      "zh_pref": "外来入侵种"
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "外来入侵种"
+      ],
+      "zh_pref": "外来入侵物种"
     },
     {
-      "authority": "cnterm / 生物多样性",
-      "context": "外来物种跨越地理阻隔进入新区域并完成引入、定殖、扩散及产生生态影响的全过程。",
-      "decision_date": "2026-12-25",
+      "context": "描述物种进入新地区、建立种群并扩散的过程，关注阶段和机制。",
       "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
       "en_alt": [],
       "en_uk": "biological invasion",
       "en_us": "biological invasion",
-      "forbidden_zh": [],
       "sense_id": "ecosystem.biological_invasion",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.biological_invasion",
+      "source_id": "ecology-core",
       "zh_alt": [],
       "zh_pref": "生物入侵"
     },
     {
-      "authority": "生态学报 / 生物多样性",
-      "context": "生态系统同时维持初级生产、碳固存、养分循环等多项生态功能与服务的综合能力（EMF）。",
-      "decision_date": "2026-12-25",
-      "domain": "ecosystem",
-      "domain_en": "Ecosystem",
-      "domain_zh": "生态系统",
-      "en_alt": [],
-      "en_uk": "ecosystem multifunctionality",
-      "en_us": "ecosystem multifunctionality",
-      "forbidden_zh": [],
-      "sense_id": "ecosystem.ecosystem_multifunctionality",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/ecosystem.ecosystem_multifunctionality",
-      "zh_alt": [],
-      "zh_pref": "生态系统多功能性"
-    },
-    {
-      "authority": "生物多样性 / IUCN",
-      "context": "野生动物活动与人类生计、财产或安全产生负向交互并引发保护管理矛盾的现象（HWC）。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
-      "en_alt": [],
-      "en_uk": "human-wildlife conflict",
-      "en_us": "human-wildlife conflict",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.human_wildlife_conflict",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.human_wildlife_conflict",
-      "zh_alt": [
-        "人与野生动物冲突"
+      "applies_when": [
+        "可用面积减少",
+        "土地转为非生境"
       ],
-      "zh_pref": "人兽冲突"
-    },
-    {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "涵括冲突、中立共处与正向共存等全谱系的人类与野生动物空间及行为交互关系。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
-      "en_alt": [],
-      "en_uk": "human-wildlife interaction",
-      "en_us": "human-wildlife interaction",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.human_wildlife_interaction",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.human_wildlife_interaction",
-      "zh_alt": [
-        "人兽互作"
+      "context": "原有生境转为目标物种无法使用的区域时，关注可用生境总量的减少。",
+      "contrast_with": [
+        "landscape.fragmentation"
       ],
-      "zh_pref": "人与野生动物互作"
+      "domain": "landscape",
+      "en_alt": [],
+      "en_uk": "habitat loss",
+      "en_us": "habitat loss",
+      "examples": {
+        "contrast": [
+          "总面积相同的两处林地中，被道路切成小块的一处生境破碎化更严重。"
+        ],
+        "positive": [
+          "湿地边缘转作农田，造成十公顷生境丧失，剩余湿地仍连成一片。"
+        ]
+      },
+      "exclude_when": [
+        "总面积相同而斑块增多",
+        "质量下降但仍可利用"
+      ],
+      "sense_id": "landscape.habitat_loss",
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "栖息地丧失"
+      ],
+      "zh_pref": "生境丧失"
     },
     {
-      "authority": "IPBES / 生物多样性",
-      "context": "关注环境风险、保护成本与自然惠益在不同社会群体间公平分配及参与决策权的议题。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
-      "en_alt": [],
-      "en_uk": "environmental justice",
-      "en_us": "environmental justice",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.environmental_justice",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.environmental_justice",
+      "applies_when": [
+        "同种个体",
+        "局地繁殖和死亡"
+      ],
+      "context": "在规定的时间与空间范围内讨论同种个体的集合，统计抽样中的总体另译。",
+      "contrast_with": [
+        "community.community"
+      ],
+      "domain": "population",
+      "en_alt": [
+        "biological population"
+      ],
+      "en_uk": "population",
+      "en_us": "population",
+      "examples": {
+        "contrast": [
+          "湖中所有鱼类种群共同构成鱼类群落。"
+        ],
+        "positive": [
+          "湖中这一种鱼的繁殖个体构成研究种群。"
+        ]
+      },
+      "exclude_when": [
+        "统计总体",
+        "人类人口",
+        "多物种集合"
+      ],
+      "sense_id": "population.population",
+      "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "环境正义"
+      "zh_pref": "种群"
     },
     {
-      "authority": "IPBES / 生物多样性",
-      "context": "当地社区在长期生产生活与资源利用实践中积累的关于物种、生境与气候变化的经验性知识（LEK）。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
-      "en_alt": [],
-      "en_uk": "local ecological knowledge",
-      "en_us": "local ecological knowledge",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.local_ecological_knowledge",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.local_ecological_knowledge",
+      "applies_when": [
+        "多物种共存",
+        "物种组成与相互作用"
+      ],
+      "context": "研究同一区域内共同生活的多个物种的种群，涉及当地居民时用社区。",
+      "contrast_with": [
+        "population.population"
+      ],
+      "domain": "community",
+      "en_alt": [
+        "ecological community"
+      ],
+      "en_uk": "community",
+      "en_us": "community",
+      "examples": {
+        "contrast": [
+          "湖中这一种鱼的繁殖个体构成研究种群。"
+        ],
+        "positive": [
+          "湖中所有鱼类种群共同构成鱼类群落。"
+        ]
+      },
+      "exclude_when": [
+        "居民社区",
+        "同一物种的个体集合"
+      ],
+      "sense_id": "community.community",
+      "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "地方生态知识"
+      "zh_pref": "群落"
     },
     {
-      "authority": "IPBES / 生物多样性",
-      "context": "原住民及地方社区代际传承、与文化信仰和生计紧密耦合的生态系统认知与管理知识体系（TEK）。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
-      "en_alt": [],
-      "en_uk": "traditional ecological knowledge",
-      "en_us": "traditional ecological knowledge",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.traditional_ecological_knowledge",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.traditional_ecological_knowledge",
+      "applies_when": [
+        "空间层次",
+        "观测结果随尺度变化"
+      ],
+      "context": "描述空间观测或过程所处的层次，解释结果时需说明粒度和幅度。",
+      "contrast_with": [
+        "scale.grain",
+        "scale.extent"
+      ],
+      "domain": "landscape",
+      "en_alt": [
+        "scale"
+      ],
+      "en_uk": "spatial scale",
+      "en_us": "spatial scale",
+      "examples": {
+        "contrast": [
+          "研究区边界固定，把像元从十米合并至百米改变了空间粒度。",
+          "保持像元大小不变，将空间幅度从一个流域扩大到三个流域。"
+        ],
+        "positive": [
+          "研究把同一生态过程放在局地和区域两个空间尺度上比较。"
+        ]
+      },
+      "exclude_when": [
+        "量表",
+        "鱼鳞",
+        "地图比例尺"
+      ],
+      "sense_id": "scale.spatial",
+      "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "传统生态知识"
+      "zh_pref": "空间尺度"
     },
     {
-      "authority": "生物多样性 / juan-canonical",
-      "context": "公众志愿者参与物种观测记录、生态监测与数据采集的协同科学研究范式。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
+      "applies_when": [
+        "基本采样单元",
+        "像元边长"
+      ],
+      "context": "描述栅格或样方等基本空间单元的大小，改变粒度会改变可分辨的细节。",
+      "contrast_with": [
+        "scale.spatial",
+        "scale.extent"
+      ],
+      "domain": "landscape",
       "en_alt": [],
-      "en_uk": "citizen science",
-      "en_us": "citizen science",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.citizen_science",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.citizen_science",
+      "en_uk": "spatial grain",
+      "en_us": "spatial grain",
+      "examples": {
+        "contrast": [
+          "研究把同一生态过程放在局地和区域两个空间尺度上比较。",
+          "保持像元大小不变，将空间幅度从一个流域扩大到三个流域。"
+        ],
+        "positive": [
+          "研究区边界固定，把像元从十米合并至百米改变了空间粒度。"
+        ]
+      },
+      "exclude_when": [
+        "研究区总范围",
+        "种子颗粒"
+      ],
+      "sense_id": "scale.grain",
+      "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "公民科学"
+      "zh_pref": "空间粒度"
     },
     {
-      "authority": "IPBES / 生态学报",
-      "context": "人类社会制度、经济文化与自然生态系统紧密耦合、双向反馈演化的复杂适应系统（SES）。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
+      "applies_when": [
+        "研究区外边界",
+        "观测覆盖的总范围"
+      ],
+      "context": "描述整个研究覆盖的空间范围，单个像元大小属于粒度。",
+      "contrast_with": [
+        "scale.spatial",
+        "scale.grain"
+      ],
+      "domain": "landscape",
       "en_alt": [],
-      "en_uk": "social-ecological system",
-      "en_us": "social-ecological system",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.social_ecological_system",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.social_ecological_system",
+      "en_uk": "spatial extent",
+      "en_us": "spatial extent",
+      "examples": {
+        "contrast": [
+          "研究把同一生态过程放在局地和区域两个空间尺度上比较。",
+          "研究区边界固定，把像元从十米合并至百米改变了空间粒度。"
+        ],
+        "positive": [
+          "保持像元大小不变，将空间幅度从一个流域扩大到三个流域。"
+        ]
+      },
+      "exclude_when": [
+        "单个像元大小",
+        "时间跨度"
+      ],
+      "sense_id": "scale.extent",
+      "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "社会—生态系统"
+      "zh_pref": "空间幅度"
     },
     {
-      "authority": "IPBES / 生物多样性",
-      "context": "生态系统过程或野生生物给人类带来的负向影响，如农作物损毁、人畜共患病传播等。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
+      "applies_when": [
+        "样点是否有该物种",
+        "占据样点比例"
+      ],
+      "context": "针对明确的时间窗口和样点单元，描述物种是否占据样点或其占据比例。",
+      "contrast_with": [
+        "population.abundance"
+      ],
+      "domain": "methods",
       "en_alt": [],
-      "en_uk": "ecosystem disservices",
-      "en_us": "ecosystem disservices",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.ecosystem_disservices",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.ecosystem_disservices",
+      "en_uk": "occupancy",
+      "en_us": "occupancy",
+      "examples": {
+        "contrast": [
+          "样地内该鸟的多度从十二只上升到二十只。"
+        ],
+        "positive": [
+          "校正漏检后，该鸟在十个样地中的占域比例估计为六成。"
+        ]
+      },
+      "exclude_when": [
+        "个体数量",
+        "房间入住率",
+        "单次检出"
+      ],
+      "sense_id": "methods.occupancy",
+      "source_id": "ecology-core",
       "zh_alt": [],
-      "zh_pref": "生态系统负效应"
+      "zh_pref": "占域"
     },
     {
-      "authority": "IUCN / 生物多样性",
-      "context": "涵盖合法监管与非法盗猎走私的野生动植物及其制品的国内与跨境交易活动。",
-      "decision_date": "2026-12-25",
-      "domain": "culturomics",
-      "domain_en": "Culturomics",
-      "domain_zh": "保护文化组学",
+      "applies_when": [
+        "个体数",
+        "相对数量"
+      ],
+      "context": "描述一定范围内目标生物的个体数量，须说明是绝对数量还是相对多度。宏生态学首选多度，以区别于物种丰富度（richness）；丰度可在相应专业语境中使用。",
+      "contrast_with": [
+        "methods.occupancy"
+      ],
+      "domain": "population",
       "en_alt": [],
-      "en_uk": "wildlife trade",
-      "en_us": "wildlife trade",
-      "forbidden_zh": [],
-      "sense_id": "culturomics.wildlife_trade",
-      "severity": "warn",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/sense/culturomics.wildlife_trade",
-      "zh_alt": [],
-      "zh_pref": "野生动物贸易"
+      "en_uk": "abundance",
+      "en_us": "abundance",
+      "examples": {
+        "contrast": [
+          "校正漏检后，该鸟在十个样地中的占域比例估计为六成。"
+        ],
+        "positive": [
+          "样地内该鸟的多度从十二只上升到二十只。"
+        ]
+      },
+      "exclude_when": [
+        "物种数",
+        "阳性样点比例"
+      ],
+      "sense_id": "population.abundance",
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "丰度"
+      ],
+      "zh_pref": "多度"
+    },
+    {
+      "applies_when": [
+        "可选择的生境",
+        "相对于可利用量的使用倾向"
+      ],
+      "context": "讨论个体在可选生境之间的相对选择倾向，需说明有哪些选择机会。",
+      "contrast_with": [
+        "landscape.habitat_quality"
+      ],
+      "domain": "landscape",
+      "en_alt": [],
+      "en_uk": "habitat preference",
+      "en_us": "habitat preference",
+      "examples": {
+        "contrast": [
+          "尽管巢数较多，较低的雏鸟成活率提示这里的生境质量可能较差。"
+        ],
+        "positive": [
+          "在两类草地面积相同的条件下，个体持续选择短草地，显示出生境偏好。"
+        ]
+      },
+      "exclude_when": [
+        "只报告存活率",
+        "只有原始出现频次"
+      ],
+      "sense_id": "landscape.habitat_preference",
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "栖息地偏好"
+      ],
+      "zh_pref": "生境偏好"
+    },
+    {
+      "applies_when": [
+        "存活率和繁殖表现",
+        "生境支持种群的能力"
+      ],
+      "context": "用生境对目标物种存活和繁殖等表现的支持程度评价其质量。",
+      "contrast_with": [
+        "landscape.habitat_preference"
+      ],
+      "domain": "landscape",
+      "en_alt": [],
+      "en_uk": "habitat quality",
+      "en_us": "habitat quality",
+      "examples": {
+        "contrast": [
+          "在两类草地面积相同的条件下，个体持续选择短草地，显示出生境偏好。"
+        ],
+        "positive": [
+          "尽管巢数较多，较低的雏鸟成活率提示这里的生境质量可能较差。"
+        ]
+      },
+      "exclude_when": [
+        "仅凭偏好推断",
+        "单次观察到访"
+      ],
+      "sense_id": "landscape.habitat_quality",
+      "source_id": "ecology-core",
+      "zh_alt": [
+        "栖息地质量"
+      ],
+      "zh_pref": "生境质量"
     }
   ],
-  "owner_decision": "B",
-  "ref_domains": [
-    {
-      "count": 626,
-      "id": "wildlife"
-    },
-    {
-      "count": 294,
-      "id": "landscape_climate"
-    },
-    {
-      "count": 125,
-      "id": "ecology"
-    },
-    {
-      "count": 84,
-      "id": "conservation"
-    }
-  ],
-  "reference_sample": [
-    {
-      "domain": "wildlife",
-      "en": "Abergelle goat",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_5ee62e7d",
-      "zh": "阿伯格尔山羊"
-    },
-    {
-      "domain": "wildlife",
-      "en": "Acestrorhynchus falcatus",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_39812",
-      "zh": "镰状狼牙脂鲤"
-    },
-    {
-      "domain": "wildlife",
-      "en": "acidification",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_90",
-      "zh": "酸化"
-    },
-    {
-      "domain": "wildlife",
-      "en": "Acıpayam sheep",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_8705a106",
-      "zh": "阿西帕亚姆羊"
-    },
-    {
-      "domain": "wildlife",
-      "en": "adjudication",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_ee93bbbe",
-      "zh": "裁定"
-    },
-    {
-      "domain": "wildlife",
-      "en": "adult education",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_8629",
-      "zh": "成人教育"
-    },
-    {
-      "domain": "wildlife",
-      "en": "aerial application",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_155",
-      "zh": "空中喷药"
-    },
-    {
-      "domain": "landscape_climate",
-      "en": "afforestation",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_162",
-      "zh": "荒地造林"
-    },
-    {
-      "domain": "ecology",
-      "en": "ageostrophic flow",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_630a27ac",
-      "zh": "非地转流"
-    },
-    {
-      "domain": "wildlife",
-      "en": "agricultural education",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_25432",
-      "zh": "农业教育"
-    },
-    {
-      "domain": "landscape_climate",
-      "en": "agricultural landscape",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_37277",
-      "zh": "农业景观"
-    },
-    {
-      "domain": "conservation",
-      "en": "agrobiodiversity",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_37977",
-      "zh": "农业生物多样性"
-    },
-    {
-      "domain": "conservation",
-      "en": "agrocorridors",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_e2976351",
-      "zh": "农业走廊"
-    },
-    {
-      "domain": "ecology",
-      "en": "agroecological transition",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_90216566",
-      "zh": "农业生态转型"
-    },
-    {
-      "domain": "ecology",
-      "en": "agroecological zones",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_3e1607bb",
-      "zh": "农业生态区"
-    },
-    {
-      "domain": "ecology",
-      "en": "agroecology",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_92381",
-      "zh": "农业生态学"
-    },
-    {
-      "domain": "ecology",
-      "en": "agroecosystems",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_36669",
-      "zh": "农业生态系统"
-    },
-    {
-      "domain": "landscape_climate",
-      "en": "agroforestry",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_207",
-      "zh": "农林业"
-    },
-    {
-      "domain": "landscape_climate",
-      "en": "agroforestry systems",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_330982",
-      "zh": "农林复合系统"
-    },
-    {
-      "domain": "landscape_climate",
-      "en": "agropastoral systems",
-      "license": "CC-BY-4.0",
-      "retrieved_at": "2026-12-25",
-      "script_converted": false,
-      "source": "FAO-AGROVOC",
-      "uri": "http://aims.fao.org/aos/agrovoc/c_16112",
-      "zh": "农牧系统"
-    }
-  ],
-  "release_id": "v2027.1.2-candidate",
-  "schema_version": "ecology-glossary/v1.1-candidate",
-  "site_commit": "812c8b85f516c6059ea64140bb24531a144a10dd",
-  "source_commit": "dcedce3",
-  "source_path": "juanli.me site snapshot data/eco_glossary.json",
+  "schema_version": "ecoterm/glossary/v1",
   "sources": [
     {
-      "license_expression": "unknown",
-      "notes": "Owner-approved choice B promotes the 185-entry site snapshot into a candidate canonical glossary. Publication remains pending acceptance.",
-      "rights_checked_at": "2027-01-01",
-      "site_commit": "812c8b85f516c6059ea64140bb24531a144a10dd",
-      "source_commit": "dcedce3",
-      "source_type": "site_snapshot",
-      "source_url": "https://juanli.me/resources/glossary/"
+      "asset_type": "senses",
+      "attribution": "Ecology Bilingual Termbase contributors. Original terminology decisions, examples and sense annotations.",
+      "languages": [
+        "en-US",
+        "en-GB",
+        "zh-Hans"
+      ],
+      "license_expression": "CC-BY-4.0",
+      "redistribution": "approved",
+      "release": "2026-12-30",
+      "rights_checked_at": "2026-12-30",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_id": "ecology-core",
+      "source_url": "https://github.com/sahmoli/ecology-conservation-resources/tree/main/data/glossary"
     }
-  ],
-  "taxa": [
-    {
-      "authority": "IOC World Bird List / 郑光美《世界鸟类分类与分布名录》",
-      "binomial": "Toxostoma redivivum",
-      "decision_date": "2026-12-20",
-      "en_common": "California Thrasher",
-      "forbidden_zh": [
-        "加州嘲鸫",
-        "加州画眉"
-      ],
-      "id": "taxa-toxostoma-redivivum",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Toxostoma%20redivivum",
-      "zh_pref": "加州弯嘴嘲鸫"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Panthera uncia",
-      "decision_date": "2026-12-20",
-      "en_common": "Snow Leopard",
-      "forbidden_zh": [],
-      "id": "taxa-panthera-uncia",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Panthera%20uncia",
-      "zh_pref": "雪豹"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Pseudois nayaur",
-      "decision_date": "2026-12-20",
-      "en_common": "Bharal / Blue Sheep",
-      "forbidden_zh": [
-        "蓝羊"
-      ],
-      "id": "taxa-pseudois-nayaur",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Pseudois%20nayaur",
-      "zh_pref": "岩羊"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Ochotona curzoniae",
-      "decision_date": "2026-12-20",
-      "en_common": "Plateau Pika",
-      "forbidden_zh": [
-        "青藏鼠兔"
-      ],
-      "id": "taxa-ochotona-curzoniae",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Ochotona%20curzoniae",
-      "zh_pref": "高原鼠兔"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Vulpes ferrilata",
-      "decision_date": "2026-12-20",
-      "en_common": "Tibetan Sand Fox",
-      "forbidden_zh": [
-        "西藏沙狐"
-      ],
-      "id": "taxa-vulpes-ferrilata",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Vulpes%20ferrilata",
-      "zh_pref": "藏狐"
-    },
-    {
-      "authority": "中国动物志 / Seeing Ecology",
-      "binomial": "Pisaster ochraceus",
-      "decision_date": "2026-12-20",
-      "en_common": "Ochre Sea Star",
-      "forbidden_zh": [
-        "紫色海星"
-      ],
-      "id": "taxa-pisaster-ochraceus",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Pisaster%20ochraceus",
-      "zh_pref": "赭色海星"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Enhydra lutris",
-      "decision_date": "2026-12-20",
-      "en_common": "Sea Otter",
-      "forbidden_zh": [],
-      "id": "taxa-enhydra-lutris",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Enhydra%20lutris",
-      "zh_pref": "海獭"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Canis lupus",
-      "decision_date": "2026-12-20",
-      "en_common": "Gray Wolf",
-      "forbidden_zh": [],
-      "id": "taxa-canis-lupus",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Canis%20lupus",
-      "zh_pref": "灰狼"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Ailuropoda melanoleuca",
-      "decision_date": "2026-12-20",
-      "en_common": "Giant Panda",
-      "forbidden_zh": [],
-      "id": "taxa-ailuropoda-melanoleuca",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Ailuropoda%20melanoleuca",
-      "zh_pref": "大熊猫"
-    },
-    {
-      "authority": "郑光美 / sp2000.org.cn",
-      "binomial": "Parus major",
-      "decision_date": "2026-12-20",
-      "en_common": "Great Tit",
-      "forbidden_zh": [],
-      "id": "taxa-parus-major",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Parus%20major",
-      "zh_pref": "大山雀"
-    },
-    {
-      "authority": "生态学经典案例（Connell 1961）",
-      "binomial": "Chthamalus stellatus",
-      "decision_date": "2026-12-20",
-      "en_common": "Star Barnacle",
-      "forbidden_zh": [],
-      "id": "taxa-chthamalus-stellatus",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Chthamalus%20stellatus",
-      "zh_pref": "星藤壶"
-    },
-    {
-      "authority": "生态学经典案例（Connell 1961，旧名 Balanus balanoides）",
-      "binomial": "Semibalanus balanoides",
-      "decision_date": "2026-12-20",
-      "en_common": "Acorn Barnacle",
-      "forbidden_zh": [],
-      "id": "taxa-semibalanus-balanoides",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Semibalanus%20balanoides",
-      "zh_pref": "北藤壶"
-    },
-    {
-      "authority": "生态学经典案例（Gause 1934）",
-      "binomial": "Paramecium caudatum",
-      "decision_date": "2026-12-20",
-      "en_common": "Paramecium",
-      "forbidden_zh": [],
-      "id": "taxa-paramecium-caudatum",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Paramecium%20caudatum",
-      "zh_pref": "尾草履虫"
-    },
-    {
-      "authority": "生态学经典案例（Gause 1934）",
-      "binomial": "Paramecium aurelia",
-      "decision_date": "2026-12-20",
-      "en_common": "Paramecium aurelia",
-      "forbidden_zh": [],
-      "id": "taxa-paramecium-aurelia",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Paramecium%20aurelia",
-      "zh_pref": "双小核草履虫"
-    },
-    {
-      "authority": "生态学经典案例（Tilman 1977）",
-      "binomial": "Asterionella formosa",
-      "decision_date": "2026-12-20",
-      "en_common": "Asterionella formosa",
-      "forbidden_zh": [],
-      "id": "taxa-asterionella-formosa",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Asterionella%20formosa",
-      "zh_pref": "美丽星杆藻"
-    },
-    {
-      "authority": "生态学经典案例（Tilman 1977）",
-      "binomial": "Synedra ulna",
-      "decision_date": "2026-12-20",
-      "en_common": "Synedra ulna",
-      "forbidden_zh": [],
-      "id": "taxa-synedra-ulna",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Synedra%20ulna",
-      "zh_pref": "肘状针杆藻"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Lynx canadensis",
-      "decision_date": "2026-12-20",
-      "en_common": "Canada Lynx",
-      "forbidden_zh": [],
-      "id": "taxa-lynx-canadensis",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Lynx%20canadensis",
-      "zh_pref": "加拿大猞猁"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Procapra przewalskii",
-      "decision_date": "2026-12-21",
-      "en_common": "Przewalski's Gazelle",
-      "forbidden_zh": [
-        "青海原羚"
-      ],
-      "id": "taxa-procapra-przewalskii",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Procapra%20przewalskii",
-      "zh_pref": "普氏原羚"
-    },
-    {
-      "authority": "sp2000.org.cn / IUCN",
-      "binomial": "Procapra picticaudata",
-      "decision_date": "2026-12-21",
-      "en_common": "Tibetan Gazelle",
-      "forbidden_zh": [],
-      "id": "taxa-procapra-picticaudata",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Procapra%20picticaudata",
-      "zh_pref": "藏原羚"
-    },
-    {
-      "authority": "IUCN / 郑光美哺乳动物参考",
-      "binomial": "Procapra gutturosa",
-      "decision_date": "2026-12-20",
-      "en_common": "Mongolian Gazelle",
-      "forbidden_zh": [],
-      "id": "taxa-procapra-gutturosa",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Procapra%20gutturosa",
-      "zh_pref": "蒙原羚"
-    },
-    {
-      "authority": "IUCN",
-      "binomial": "Lepus americanus",
-      "decision_date": "2026-12-20",
-      "en_common": "Snowshoe Hare",
-      "forbidden_zh": [],
-      "id": "taxa-lepus-americanus",
-      "status": "active",
-      "uri": "https://w3id.org/ecology-bilingual-termbase/taxa/Lepus%20americanus",
-      "zh_pref": "美洲雪兔"
-    }
-  ],
-  "updated": "2026-12-25"
+  ]
 }

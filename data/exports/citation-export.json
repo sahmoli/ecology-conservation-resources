@@ -839,21 +839,6 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:biogeography.disjunct_distribution",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:biogeography.evolutionary_distinctiveness",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:biogeography.island_biogeography",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:biogeography.phylogenetic_diversity",
       "reason": "missing explicit citation identifier or title"
     },
@@ -874,16 +859,6 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:biogeography.range_size",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:biogeography.species_distribution",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:community.alpha_diversity",
       "reason": "missing explicit citation identifier or title"
     },
@@ -895,6 +870,11 @@
     {
       "citation": "unknown",
       "id": "glossary_sense:community.beta_diversity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:community.community",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -914,11 +894,6 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:community.enemy_release",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:community.facilitation",
       "reason": "missing explicit citation identifier or title"
     },
@@ -934,27 +909,7 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:community.food_web",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:community.functional_dispersion",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:community.functional_diversity",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:community.functional_evenness",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:community.functional_richness",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -969,11 +924,6 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:community.interspecific_competition",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:community.keystone_species",
       "reason": "missing explicit citation identifier or title"
     },
@@ -984,17 +934,7 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:community.mutualism",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:community.phylogenetic_signal",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:community.pollination_network",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1010,11 +950,6 @@
     {
       "citation": "unknown",
       "id": "glossary_sense:community.species_turnover",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:community.trait_space",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1039,27 +974,12 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:conservation.conservation_biology",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:conservation.conservation_translocation",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:conservation.culturomics",
       "reason": "missing explicit citation identifier or title"
     },
     {
       "citation": "unknown",
       "id": "glossary_sense:conservation.defaunation",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:conservation.ecological_redline",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1075,11 +995,6 @@
     {
       "citation": "unknown",
       "id": "glossary_sense:conservation.genetic_rescue",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:conservation.human_wildlife_coexistence",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1119,6 +1034,11 @@
     },
     {
       "citation": "unknown",
+      "id": "glossary_sense:conservation.refugee_species",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
       "id": "glossary_sense:conservation.restoration_ecology",
       "reason": "missing explicit citation identifier or title"
     },
@@ -1134,57 +1054,7 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:conservation.strict_nature_reserve",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:conservation.surrogate_species",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.citizen_science",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.ecosystem_disservices",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.environmental_justice",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.human_wildlife_conflict",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.human_wildlife_interaction",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.local_ecological_knowledge",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.social_ecological_system",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.traditional_ecological_knowledge",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:culturomics.wildlife_trade",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1199,7 +1069,7 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:ecosystem.alternative_stable_state",
+      "id": "glossary_sense:detection.probability",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1219,37 +1089,7 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:ecosystem.disturbance_regime",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:ecosystem.ecological_restoration",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.ecological_stoichiometry",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.ecosystem_ecology",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.ecosystem_multifunctionality",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.ecosystem_respiration",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.gross_primary_production",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1259,47 +1099,37 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:ecosystem.net_primary_production",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.nutrient_cycling",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.primary_production",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.regime_shift",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.resilience",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.resistance",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:ecosystem.tipping_point",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:evolution.drift",
       "reason": "missing explicit citation identifier or title"
     },
     {
       "citation": "unknown",
+      "id": "glossary_sense:evolution.genetic_drift",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
       "id": "glossary_sense:landscape.fragmentation",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:landscape.habitat_loss",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:landscape.habitat_preference",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:landscape.habitat_quality",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:methods.occupancy",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1319,17 +1149,17 @@
     },
     {
       "citation": "unknown",
+      "id": "glossary_sense:metric.schoener_d",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
       "id": "glossary_sense:model.sdm_correlative",
       "reason": "missing explicit citation identifier or title"
     },
     {
       "citation": "unknown",
       "id": "glossary_sense:model.sdm_mechanistic",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:niche.biotic_filtering",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1365,11 +1195,6 @@
     {
       "citation": "unknown",
       "id": "glossary_sense:niche.impact",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:niche.limiting_similarity",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1424,16 +1249,6 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:policy.area_based_conservation",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:policy.biodiversity_target",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:policy.ecosystem_integrity",
       "reason": "missing explicit citation identifier or title"
     },
@@ -1459,12 +1274,12 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:policy.nature_positive",
+      "id": "glossary_sense:policy.strategic_environmental_assessment",
       "reason": "missing explicit citation identifier or title"
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:policy.strategic_environmental_assessment",
+      "id": "glossary_sense:population.abundance",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1475,6 +1290,11 @@
     {
       "citation": "unknown",
       "id": "glossary_sense:population.carrying_capacity",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:population.evolutionary_rescue",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1499,6 +1319,11 @@
     },
     {
       "citation": "unknown",
+      "id": "glossary_sense:population.population",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
       "id": "glossary_sense:population.pseudosink",
       "reason": "missing explicit citation identifier or title"
     },
@@ -1519,27 +1344,32 @@
     },
     {
       "citation": "unknown",
+      "id": "glossary_sense:range.size",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:scale.extent",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "glossary_sense:scale.grain",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
       "id": "glossary_sense:scale.grain_extent",
       "reason": "missing explicit citation identifier or title"
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:spatial.circuit_theory",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:spatial.core_habitat",
+      "id": "glossary_sense:scale.spatial",
       "reason": "missing explicit citation identifier or title"
     },
     {
       "citation": "unknown",
       "id": "glossary_sense:spatial.edge_effect",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:spatial.fragmentation_threshold",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1554,17 +1384,7 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:spatial.land_cover_classification",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:spatial.landscape_connectivity",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:spatial.landscape_ecology",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1579,22 +1399,7 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:spatial.remote_sensing",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:spatial.resistance_surface",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:spatial.species_area_relationship",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:spatial.stepping_stone",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1609,11 +1414,6 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:statistics.conditional_autoregressive_model",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:statistics.counterfactual",
       "reason": "missing explicit citation identifier or title"
     },
@@ -1624,22 +1424,12 @@
     },
     {
       "citation": "unknown",
-      "id": "glossary_sense:statistics.detection_probability",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
       "id": "glossary_sense:statistics.directed_acyclic_graph",
       "reason": "missing explicit citation identifier or title"
     },
     {
       "citation": "unknown",
       "id": "glossary_sense:statistics.generalized_additive_model",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:statistics.generalized_dissimilarity_modelling",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -1675,11 +1465,6 @@
     {
       "citation": "unknown",
       "id": "glossary_sense:statistics.moran_s_i",
-      "reason": "missing explicit citation identifier or title"
-    },
-    {
-      "citation": "unknown",
-      "id": "glossary_sense:statistics.occupancy_model",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -2333,8 +2118,8 @@
       "reason": "missing explicit citation identifier or title"
     }
   ],
-  "omitted_count": 329,
-  "release_id": "v2027.1.2-candidate",
+  "omitted_count": 286,
+  "release_id": "v2027.1.2",
   "schema_version": "eco-citation-export/v1",
   "source": "data/canonical_records.json",
   "unknown_policy": "Records lacking explicit citation identifiers are omitted and listed here."

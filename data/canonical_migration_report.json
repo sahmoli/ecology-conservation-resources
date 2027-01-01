@@ -1,7 +1,7 @@
 {
   "counts": {
     "conference": 28,
-    "glossary_sense": 185,
+    "glossary_sense": 142,
     "grant": 66,
     "journal": 70,
     "journal_cfp": 15,
@@ -10,10 +10,10 @@
     "standard": 55
   },
   "generated_at_utc": "2027-01-01T00:00:00Z",
-  "record_count": 443,
-  "release_id": "v2027.1.2-candidate",
+  "record_count": 400,
+  "release_id": "v2027.1.2",
   "schema_version": "eco-resources-canonical-migration/v1",
-  "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e",
+  "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c",
   "sources": [
     {
       "canonical_count": 66,
@@ -23,15 +23,15 @@
         "content_hash": "SHA-256(source_path + raw_record)",
         "id": "id or sense_id or uid",
         "official_url": "official_url/homepage/guidelines_url",
-        "provenance": "source record plus deterministic migration processing",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
-        "rights": "record license/source_license or dataset license, otherwise unknown",
+        "rights": "explicit record/dataset license mapped to known/restricted/unknown; unknown never promoted to known",
         "slug": "deterministic slug from resource_type and id",
         "source_url": "source_url/rules_source/fees_source or official_url",
         "title_en": "name_en/title_en/en_us/en_uk/title",
         "title_zh": "name_zh/title_zh/zh_pref",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at"
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "grant",
@@ -64,15 +64,15 @@
         "content_hash": "SHA-256(source_path + raw_record)",
         "id": "id or sense_id or uid",
         "official_url": "official_url/homepage/guidelines_url",
-        "provenance": "source record plus deterministic migration processing",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
-        "rights": "record license/source_license or dataset license, otherwise unknown",
+        "rights": "explicit record/dataset license mapped to known/restricted/unknown; unknown never promoted to known",
         "slug": "deterministic slug from resource_type and id",
         "source_url": "source_url/rules_source/fees_source or official_url",
         "title_en": "name_en/title_en/en_us/en_uk/title",
         "title_zh": "name_zh/title_zh/zh_pref",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at"
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "journal",
@@ -94,7 +94,7 @@
         "source_url": 0,
         "title_en": 0,
         "title_zh": 0,
-        "verified_at": 0
+        "verified_at": 14
       }
     },
     {
@@ -105,15 +105,15 @@
         "content_hash": "SHA-256(source_path + raw_record)",
         "id": "id or sense_id or uid",
         "official_url": "official_url/homepage/guidelines_url",
-        "provenance": "source record plus deterministic migration processing",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
-        "rights": "record license/source_license or dataset license, otherwise unknown",
+        "rights": "explicit record/dataset license mapped to known/restricted/unknown; unknown never promoted to known",
         "slug": "deterministic slug from resource_type and id",
         "source_url": "source_url/rules_source/fees_source or official_url",
         "title_en": "name_en/title_en/en_us/en_uk/title",
         "title_zh": "name_zh/title_zh/zh_pref",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at"
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "conference",
@@ -146,15 +146,15 @@
         "content_hash": "SHA-256(source_path + raw_record)",
         "id": "journal_en + topic_en + deadline",
         "official_url": "official_url",
-        "provenance": "source record plus deterministic migration processing",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
-        "rights": "record license/source_license or dataset license, otherwise unknown",
+        "rights": "explicit record/dataset license mapped to known/restricted/unknown; unknown never promoted to known",
         "slug": "deterministic slug from resource_type and id",
         "source_url": "source_url/rules_source/fees_source or official_url",
         "title_en": "topic_en",
         "title_zh": "topic_zh",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at"
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "journal_cfp",
@@ -187,7 +187,7 @@
         "content_hash": "SHA-256(source_path + raw_record)",
         "id": "id or sense_id or uid",
         "official_url": "official_url",
-        "provenance": "source record plus deterministic migration processing",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
         "rights": "source_license when it is an explicit SPDX-like expression",
@@ -195,7 +195,7 @@
         "source_url": "source_url/rules_source/fees_source or official_url",
         "title_en": "title_en",
         "title_zh": "title_zh",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at"
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "standard",
@@ -228,15 +228,15 @@
         "content_hash": "SHA-256(source_path + raw_record)",
         "id": "id or sense_id or uid",
         "official_url": "official_url/homepage/guidelines_url",
-        "provenance": "source record plus deterministic migration processing",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
-        "rights": "record license/source_license or dataset license, otherwise unknown",
+        "rights": "explicit record/dataset license mapped to known/restricted/unknown; unknown never promoted to known",
         "slug": "deterministic slug from resource_type and id",
         "source_url": "source_url/rules_source/fees_source or official_url",
         "title_en": "name_en/title_en/en_us/en_uk/title",
         "title_zh": "name_zh/title_zh/zh_pref",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at"
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "seminar_series",
@@ -270,15 +270,15 @@
         "deadline": "not applicable -> unknown",
         "id": "uid",
         "official_url": "official_url",
-        "provenance": "source record plus deterministic migration processing",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
-        "rights": "record license/source_license or dataset license, otherwise unknown",
+        "rights": "explicit record/dataset license mapped to known/restricted/unknown; unknown never promoted to known",
         "slug": "deterministic slug from resource_type and id",
         "source_url": "source_url/rules_source/fees_source or official_url",
         "title_en": "title",
         "title_zh": "series_zh + title (no inferred translation)",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at"
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "seminar_talk",
@@ -304,14 +304,14 @@
       }
     },
     {
-      "canonical_count": 185,
+      "canonical_count": 142,
       "canonical_id_prefix": "glossary_sense:",
       "field_mapping": {
         "accessed_at": "unavailable in native record -> unknown",
         "content_hash": "SHA-256(source_path + raw_record)",
         "id": "sense_id",
         "official_url": "official_url/homepage/guidelines_url",
-        "provenance": "source record plus deterministic migration processing",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "release_id": "data/release.json.release_id",
         "review_state": "automated_checked after deterministic validation",
         "rights": "glossary.sources[].license_expression",
@@ -319,18 +319,18 @@
         "source_url": "glossary.sources[].source_url",
         "title_en": "en_us/en_uk",
         "title_zh": "zh_pref",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at"
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)"
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "glossary_sense",
-      "source_count": 185,
+      "source_count": 142,
       "source_id_field": "sense_id",
       "source_path": "data/glossary/glossary.json#entries",
       "unknown_counts": {
-        "accessed_at": 185,
+        "accessed_at": 142,
         "content_hash": 0,
         "id": 0,
-        "official_url": 185,
+        "official_url": 142,
         "provenance": 0,
         "release_id": 0,
         "resource_type": 0,

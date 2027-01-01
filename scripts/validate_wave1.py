@@ -17,11 +17,13 @@ from typing import Any
 
 UNKNOWN = "unknown"
 VALID_RIGHTS = {"known", "unknown", "restricted", "unavailable"}
-VALID_DEADLINE_KINDS = {"unknown", "official", "closed"}
+VALID_DEADLINE_KINDS = {"unknown", "official", "closed", "rolling", "estimated"}
+EXPECTED_GLOSSARY_SENSES = 142
 HEX40 = re.compile(r"^[0-9a-f]{40}$")
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SIDECARS = ("data/metadata/schemaorg.jsonld", "data/metadata/dcat.jsonld", "data/metadata/prov.jsonld")
+GLOSSARY_COUNT_DOCS = ("README.md", "README.zh-CN.md", "CITATION.cff", "NOTICE", "assets/hero-v7.svg")
 
 
 def read_json(root: Path, rel: str) -> Any:
@@ -97,8 +99,13 @@ def canonical_semantics(root: Path) -> dict[str, Any]:
             raise ValueError(f"invalid rights state for {row.get('id')}")
         expression = rights.get("expression")
         url = rights.get("url")
-        if rights["status"] == "known" and (not expression or not isinstance(url, str) or not url.startswith(("http://", "https://"))):
-            raise ValueError(f"known rights lack expression or URL for {row.get('id')}")
+        if rights["status"] == "known" and (
+            not expression
+            or str(expression).strip().lower() == UNKNOWN
+            or not isinstance(url, str)
+            or not url.startswith(("http://", "https://"))
+        ):
+            raise ValueError(f"known rights lack valid expression or URL for {row.get('id')}")
         if rights["status"] != "known" and expression not in (None, "", UNKNOWN) and url not in (None, "", UNKNOWN) and not str(url).startswith(("http://", "https://")):
             raise ValueError(f"non-known rights URL is malformed for {row.get('id')}")
         deadline = row.get("deadline")
@@ -114,6 +121,11 @@ def canonical_semantics(root: Path) -> dict[str, Any]:
 
 def glossary_cleanliness(root: Path) -> dict[str, Any]:
     entries = read_json(root, "data/glossary/glossary.json").get("entries", [])
+    termbase_entries = read_json(root, "data/glossary/termbase.json").get("entries", [])
+    if len(entries) != EXPECTED_GLOSSARY_SENSES or len(termbase_entries) != EXPECTED_GLOSSARY_SENSES:
+        raise ValueError(
+            f"glossary/termbase sense count mismatch: glossary={len(entries)}, termbase={len(termbase_entries)}, expected={EXPECTED_GLOSSARY_SENSES}"
+        )
     for row in entries:
         for field in ("sense_id", "en_us", "zh_pref"):
             value = row.get(field)
@@ -124,7 +136,23 @@ def glossary_cleanliness(root: Path) -> dict[str, Any]:
         forbidden = row.get("forbidden_zh") or []
         if row["zh_pref"] in forbidden:
             raise ValueError(f"glossary preferred translation is forbidden: {row.get('sense_id')}")
-    return {"entries": len(entries), "ok": True}
+    tsv_lines = (root / "data/glossary/glossary-translate.tsv").read_text(encoding="utf-8-sig").splitlines()
+    if len(tsv_lines) - 1 != EXPECTED_GLOSSARY_SENSES:
+        raise ValueError(f"glossary-translate.tsv row count mismatch: expected {EXPECTED_GLOSSARY_SENSES}, got {len(tsv_lines) - 1}")
+    for idx, line in enumerate(tsv_lines[1:], start=2):
+        cells = line.split("\t")
+        if any(cell.strip().lower() == UNKNOWN for cell in cells):
+            raise ValueError(f"glossary-translate.tsv contains literal unknown cell at line {idx}")
+    expected_str = str(EXPECTED_GLOSSARY_SENSES)
+    for rel in GLOSSARY_COUNT_DOCS:
+        doc_text = (root / rel).read_text(encoding="utf-8-sig")
+        if expected_str not in doc_text:
+            raise ValueError(f"{rel} does not agree on {EXPECTED_GLOSSARY_SENSES} glossary senses")
+    return {"entries": len(entries), "termbase_entries": len(termbase_entries), "tsv_unknown_cells": 0, "docs_aligned": list(GLOSSARY_COUNT_DOCS), "ok": True}
+
+
+def _is_derived_artifact(name: str) -> bool:
+    return name in {"data/canonical_records.json", "data/canonical_migration_report.json"} or name.startswith("data/exports/")
 
 
 def sidecars(root: Path) -> dict[str, Any]:
@@ -140,7 +168,7 @@ def sidecars(root: Path) -> dict[str, Any]:
         name = item["name"]
         if item.get("sha256") != digests[name]:
             raise ValueError(f"Schema.org sidecar hash mismatch: {name}")
-        expected_url = "unknown" if name in {"data/canonical_records.json", "data/canonical_migration_report.json"} else m["repository"].replace("https://github.com/", "https://raw.githubusercontent.com/") + f"/{m['source_commit']}/{name}"
+        expected_url = "unknown" if _is_derived_artifact(name) else m["repository"].replace("https://github.com/", "https://raw.githubusercontent.com/") + f"/{m['source_commit']}/{name}"
         if item.get("contentUrl") != expected_url:
             raise ValueError(f"Schema.org sidecar URL mismatch: {name}")
     dcat_dist = dcat.get("dcat:distribution", [])
@@ -152,8 +180,13 @@ def sidecars(root: Path) -> dict[str, Any]:
             raise ValueError(f"DCAT sidecar hash mismatch: {name}")
     graph = prov.get("@graph", [])
     entities = {x.get("@id"): x for x in graph if x.get("@type") == "prov:Entity"}
-    if base not in entities or not any(x.get("@type") == "prov:Activity" for x in graph):
+    activities = [x for x in graph if x.get("@type") == "prov:Activity"]
+    if base not in entities or not activities:
         raise ValueError("PROV sidecar lacks release entity/activity")
+    for used in activities[0].get("prov:used", []):
+        used_id = str(used.get("@id", ""))
+        if "/data/canonical_" in used_id or "/data/exports/" in used_id:
+            raise ValueError(f"PROV activity lists derived artifact as source input: {used_id}")
     for name in expected:
         entity = entities.get(f"{base}/distribution/{name}")
         if not entity or entity.get("spdx:checksumValue") != digests[name]:
@@ -178,7 +211,7 @@ def main() -> int:
         receipt, code = {"status": "failed", "error": str(exc)}, 1
     payload = json.dumps(receipt, ensure_ascii=False, sort_keys=True, indent=2) + "\n"
     if args.receipt:
-        args.receipt.write_text(payload, encoding="utf-8")
+        args.receipt.write_text(payload, encoding="utf-8", newline="\n")
     print(payload if args.json else ("Wave 1 validation passed" if code == 0 else f"Wave 1 validation failed: {receipt['error']}"), end="")
     return code
 

@@ -105,11 +105,11 @@ def main() -> int:
     except Exception as exc:  # noqa: BLE001 - deterministic CLI receipt
         receipt = {"status": "failed", "error": str(exc)}
         if args.receipt:
-            args.receipt.write_text(json.dumps(receipt, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+            args.receipt.write_text(json.dumps(receipt, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8", newline="\n")
         print(json.dumps(receipt, ensure_ascii=False, sort_keys=True) if args.as_json else f"metadata validation failed: {exc}", file=sys.stderr)
         return 1
     if args.receipt:
-        args.receipt.write_text(json.dumps(receipt, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+        args.receipt.write_text(json.dumps(receipt, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(receipt, ensure_ascii=False, sort_keys=True) if args.as_json else "Validated Schema.org, DCAT 3 and PROV metadata")
     return 0
 

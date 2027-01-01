@@ -1,30 +1,30 @@
 {
   "checks": {
     "dcat3_metadata": {
-      "distributions": 25,
+      "distributions": 28,
       "ok": true
     },
     "dcat_json_syntax": {
       "ok": true,
-      "sha256": "b8b4d294ee36f1d4df9621a13c7a8c3f663fa253fc8c27e6630f30810799612a"
+      "sha256": "870cf20e5ecefe843c1de8886b48964e0cd0490ff4c6813e7d1f11039e8a03af"
     },
     "prov_json_syntax": {
       "ok": true,
-      "sha256": "1b378ce8aced49d3c8799b4c52b260fd5e96ce4c87db5f19341dc99dec6ac103"
+      "sha256": "741229e1fd5f21cc40a359625acb6cab24dc23797804318ff840af0e9127702e"
     },
     "prov_metadata": {
       "activities": 1,
-      "entities": 26,
+      "entities": 29,
       "ok": true
     },
     "schemaorg_dataset": {
-      "canonical_records": 443,
-      "distributions": 25,
+      "canonical_records": 400,
+      "distributions": 28,
       "ok": true
     },
     "schemaorg_json_syntax": {
       "ok": true,
-      "sha256": "2e56aea816a60ce138811d094005b3368c6efea9d5a0eff49784add0d1745095"
+      "sha256": "fc043731ea91d490180c85c8aef16872fe50d758f06fa75a19ef8bc8be0f1c52"
     }
   },
   "metadata_files": [
@@ -32,7 +32,7 @@
     "data/metadata/dcat.jsonld",
     "data/metadata/prov.jsonld"
   ],
-  "release_id": "v2027.1.2-candidate",
-  "source_commit": "d0c703e1953636c9ea5ed1713d33e246705e908e",
+  "release_id": "v2027.1.2",
+  "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c",
   "status": "passed"
 }

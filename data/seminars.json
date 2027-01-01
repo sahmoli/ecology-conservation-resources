@@ -2,6 +2,7 @@
   "schema_version": "eco-seminars-public/v1.0",
   "checked_at": "2026-12-04",
   "synced_date_bjt": "2026-12-25",
+  "license": "CC-BY-4.0",
   "series": [
     {
       "id": "sem-ifast-ou-csu",

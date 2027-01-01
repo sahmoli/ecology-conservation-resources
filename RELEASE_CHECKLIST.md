@@ -1,48 +1,49 @@
 ﻿# Release Checklist
 
-Run from the repository root for every candidate release.
+Run from the repository root for every release.
 
-## Candidate `v2027.1.2-candidate` data and version gates
+## Release `v2027.1.2` convergence gates
 
-- [x] Owner-approved glossary policy B promoted the site snapshot to 185 candidate senses.
-- [x] Prior `v2027.1.1` 185-sense glossary is retained for rollback and citation.
-- [x] Candidate status, source commits, unknown rights, and pending publication are explicit.
+- [x] Restored clean 142-sense `ecoterm v1.0` glossary (`glossary.json`, `glossary.csv`, `glossary-translate.tsv`, `README.md`, `termbase.json`, `pdf2zh-core.csv`) and removed `data/glossary/archive/`.
+- [x] Kept all 15 `journal-cfps.csv` rows for historical lookup, marked the 3 expired `2026-12-31` CFPs as `closed` in `canonical_records.json`, and removed them from upcoming `calendars/deadlines-all.ics` (39 events).
+- [x] Fixed calendar text defects (`deadlines-grants.ics` typo and `HORIZON-NATURE-2027-02-04` Horizon Europe consortium wording), added `license` to `data/seminars.json`, fixed `NOTICE` link in `data/journals-policy.json`, and updated `idea-wild-equipment` validity/notes.
+- [x] Fixed rights mapping (no `"unknown"` promoted to `known`), deadline/status semantics, honest AI-assisted provenance wording, LaTeX-safe BibTeX / comment-free RIS exports, and cross-platform MIME / `source_bound()` sidecars.
 
 ## P0 data and version gates
 
-- [x] `data/release.json` has a release ID, source commit, canonical schema version, file list, checksums, counts, changelog, and validation summary.
+- [x] `data/release.json` has `release_id: "v2027.1.2"`, `source_commit`, `canonical_schema_version`, `file_list`, checksums, counts (`142` glossary senses, `400` canonical records), changelog, and validation summary.
 - [x] `python scripts/verify_release.py . --json` passes.
 - [x] `python scripts/validate_resources.py . --json --receipt resource-validation.json` passes.
-- [x] JSON/CSV IDs, glossary senses, and ICS event counts match the manifest.
-- [x] No source record is silently overwritten. Any canonical migration has a field-level diff.
-- [x] Each migrated canonical record has source URL/type, verified or accessed date, rights state, release ID, provenance, and review state.
-- [x] `python scripts/validate_canonical.py . --json --receipt canonical-validation.json` passes and its source-ID parity is complete.
-- [x] `data/canonical_migration_report.json` records all native sources and unknown-value decisions without overwriting originals.
-- [ ] Website and downloads expose the same release ID and counts as the manifest.
-- [ ] P0 privacy, security, license, and version-parity issues are zero.
+- [x] JSON/CSV IDs, glossary senses (`142`), and ICS event counts (`39` / `19` / `4`) match the manifest.
+- [x] No source record is silently overwritten. Canonical migration retains full `raw_record` snapshots and a field-level migration report.
+- [x] Each canonical record has source URL/type, verified date (or literal `unknown`), rights state, release ID, provenance, and `review_state`.
+- [x] `python scripts/validate_canonical.py . --json --receipt canonical-validation.json` passes with complete 400-record source-ID parity.
+- [x] `python scripts/validate_wave1.py . --json` and `python -m unittest discover -s tests -v` pass.
+- [ ] Website and downloads expose the same `v2027.1.2` release ID and counts as the manifest (external site repository gate).
+- [ ] P0 privacy, security, license, and version-parity issues are zero across site deployment.
 
 ## P1 search and information architecture
 
-- [ ] Cross-module search indexes stable IDs and both language labels.
-- [ ] Filters and query state are shareable and recoverable from URLs.
-- [ ] Empty, stale, unverified, and unavailable states are explicit.
-- [ ] CSV/JSON/ICS/BibTeX/RIS exports are generated from the candidate release where applicable.
+- [x] CSV/JSON/ICS/BibTeX/RIS exports are generated deterministically from the release (`data/exports/`).
+- [ ] Cross-module search indexes stable IDs and both language labels (site repository).
+- [ ] Filters and query state are shareable and recoverable from URLs (site repository).
+- [ ] Empty, stale, unverified, and unavailable states are explicit on rendered pages (site repository).
 
 ## P2 interface quality
 
-- [ ] EN and ZH navigation, headings, counts, and field labels are parity-tested.
-- [ ] Keyboard, focus, reduced motion, reflow, labels, error messages, contrast, and touch targets pass automated and manual checks.
-- [ ] Representative pages meet the agreed LCP, INP, and CLS thresholds.
+- [ ] EN and ZH navigation, headings, counts, and field labels are parity-tested (site repository).
+- [ ] Keyboard, focus, reduced motion, reflow, labels, error messages, contrast, and touch targets pass automated and manual checks (site repository).
+- [ ] Representative pages meet agreed LCP, INP, and CLS thresholds (site repository).
 
 ## P3 machine access
 
-- [x] Run `python scripts/build_metadata.py .` to generate deterministic JSON-LD sidecars.
-- [x] Run `python scripts/validate_metadata.py . --json --receipt metadata-validation.json` and retain the receipt with the candidate release.
-- [x] Schema.org Dataset, DCAT 3, and PROV metadata bind the release ID, source commit, distribution SHA-256 values, and canonical record count.
+- [x] `python scripts/build_metadata.py .` generates byte-identical JSON-LD sidecars across Windows and Linux.
+- [x] `python scripts/validate_metadata.py . --json --receipt metadata-validation.json` passes and is retained.
+- [x] Schema.org Dataset, DCAT 3, and PROV metadata bind `release_id`, `source_commit`, distribution SHA-256 values, and canonical record count (`400`).
 - [x] Unknown license or provenance facts remain explicit as `unknown` or `unavailable`; metadata generation does not infer permissions.
-- [ ] Sitemap, robots, `llms.txt` and the agent catalog point to the same release.
-- [ ] Machine-readable indexes and API responses expose evidence and uncertainty without leaking sensitive locations.
+- [ ] Sitemap, robots, `llms.txt`, and the agent catalog point to `v2027.1.2` (site repository).
+- [ ] Machine-readable indexes and API responses expose evidence and uncertainty without leaking sensitive locations (site repository).
 
 ## Rollback
 
-Keep the preceding release tag and assets. If a gate fails after publication, restore the previous tag and manifest, mark the bad release deprecated, and publish a corrective changelog. Never delete the historical asset used by a citation.
+Keep the preceding release tags (`v2027.1.1`, `v2027.1.0`) and assets. If a gate fails after publication, restore the previous tag and manifest, mark the bad release deprecated, and publish a corrective changelog. Never delete a historical asset used by a citation.

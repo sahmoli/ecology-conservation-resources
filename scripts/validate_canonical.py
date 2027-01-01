@@ -12,7 +12,7 @@ from typing import Any
 
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 VALID_RIGHTS = {"known", "unknown", "restricted", "unavailable"}
-VALID_PROVENANCE = {"source", "meeting", "ai-draft", "juan-confirmed"}
+VALID_PROVENANCE = {"source", "meeting", "ai-draft", "ai-assisted", "primary_verified", "pi_reviewed", "juan-confirmed"}
 VALID_REVIEW = {"unreviewed", "automated_checked", "human_reviewed", "approved", "deprecated", "blocked"}
 
 
@@ -148,7 +148,7 @@ def main() -> int:
         code = 1
     payload = json.dumps(receipt, ensure_ascii=False, sort_keys=True, indent=2) + "\n"
     if args.receipt:
-        args.receipt.write_text(payload, encoding="utf-8")
+        args.receipt.write_text(payload, encoding="utf-8", newline="\n")
     if args.json:
         print(payload, end="")
     elif code:

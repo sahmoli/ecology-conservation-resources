@@ -7,51 +7,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:Verified upcoming Grants/EOI, Conferences & Special Issue CFPs
   (updated 2026-12-28)
 BEGIN:VEVENT
-UID:dl-2650223b7593eefb@juanli.me
-DTSTAMP:20261227T160000Z
-LAST-MODIFIED:20261227T160000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-STATUS:CONFIRMED
-SUMMARY:[CFP] Nature 跨刊专题: 全球气候变化下的物种分布迁
- 移
-DESCRIPTION:Special Issue CFP: Nature 跨刊专题\nTopic: 全球气候变
- 化下的物种分布迁移 (Species Redistributions Under Global Climate
-  Change)\nSubmission Deadline: 2026-12-31\nOfficial URL: https://www.natur
- e.com/collections/cafjaahgaf
-URL:https://www.nature.com/collections/cafjaahgaf
-END:VEVENT
-BEGIN:VEVENT
-UID:dl-81739cdf5ec45935@juanli.me
-DTSTAMP:20261227T160000Z
-LAST-MODIFIED:20261227T160000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-STATUS:CONFIRMED
-SUMMARY:[CFP] 《生态学报》: “大宗固废生态化利用”专题
-DESCRIPTION:Special Issue CFP: 《生态学报》\nTopic: “大宗固废
- 生态化利用”专题 (Ecological Utilization of Bulk Solid Waste)\nSub
- mission Deadline: 2026-12-31\nOfficial URL: https://www.ecologica.cn/stxb/
- ch/reader/view_news.aspx?id=20260629112700001
-URL:https://www.ecologica.cn/stxb/ch/reader/view_news.aspx?id=2026062911270
- 0001
-END:VEVENT
-BEGIN:VEVENT
-UID:dl-cb4378dac4f2d375@juanli.me
-DTSTAMP:20261227T160000Z
-LAST-MODIFIED:20261227T160000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-STATUS:CONFIRMED
-SUMMARY:[CFP] 《生物多样性》: 自然杂交与生物多样性演化
- 专题
-DESCRIPTION:Special Issue CFP: 《生物多样性》\nTopic: 自然杂交
- 与生物多样性演化专题 (Natural Hybridization and Biodiversity Evo
- lution)\nSubmission Deadline: 2026-12-31\nOfficial URL: https://www.biodiv
- ersity-science.net/CN/column/item1283.shtml
-URL:https://www.biodiversity-science.net/CN/column/item1283.shtml
-END:VEVENT
-BEGIN:VEVENT
 UID:dl-fb247daa19549ad0@juanli.me
 DTSTAMP:20261227T160000Z
 LAST-MODIFIED:20261227T160000Z
@@ -97,9 +52,10 @@ DESCRIPTION:Grant: Horizon 2027 · 打击野生动物走私与外来入侵
  种 (Horizon 2027: Wildlife Trafficking & Invasive Species)\nStage: EU 正
  式申请截止 | Cutoff: 2027-01-14T17:00:00+01:00 (Europe/Brussels)\nChi
  na Eligibility: conditional — 需欧洲牵头联盟（中国内地机构
- 可按 EU LIFE 联合体规则以第三方伙伴自筹/配套参与）。\
- nOfficial URL: https://ec.europa.eu/info/funding-tenders/opportunities/por
- tal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-04
+ 可按欧盟 Horizon Europe 联合体规则以第三方伙伴自筹/配套
+ 参与）。\nOfficial URL: https://ec.europa.eu/info/funding-tenders/oppo
+ rtunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02
+ -04
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/HORIZON-NATURE-2027-02-04
 END:VEVENT

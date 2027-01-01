@@ -18,7 +18,26 @@ from typing import Any, Iterable
 
 
 UNKNOWN = "unknown"
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+DEFAULT_REFERENCE_DATE = "2027-01-01"
 REPO_LICENSE_URL = "https://github.com/sahmoli/ecology-conservation-resources/blob/main/LICENSE-DATA"
+
+LICENSE_MAP: dict[str, tuple[str, str, str]] = {
+    "CC-BY-4.0": ("known", "CC-BY-4.0", "https://creativecommons.org/licenses/by/4.0/"),
+    "CC_BY_4_0": ("known", "CC-BY-4.0", "https://creativecommons.org/licenses/by/4.0/"),
+    "CC0-1.0": ("known", "CC0-1.0", "https://creativecommons.org/publicdomain/zero/1.0/"),
+    "CC0_OR_CC_BY": ("known", "CC0-1.0 OR CC-BY-4.0", "https://creativecommons.org/licenses/by/4.0/"),
+    "MIT": ("known", "MIT", "https://opensource.org/licenses/MIT"),
+    "APACHE-2.0": ("known", "Apache-2.0", "https://www.apache.org/licenses/LICENSE-2.0"),
+    "MIT_OR_APACHE_2": ("known", "MIT OR Apache-2.0", "https://opensource.org/licenses/MIT"),
+    "CC-BY-SA-4.0": ("known", "CC-BY-SA-4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
+    "CC_BY_SA": ("known", "CC-BY-SA-4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
+    "OPEN_COMMUNITY_TERMS": ("known", "OPEN_COMMUNITY_TERMS", ""),
+    "CC_BY_NC": ("restricted", "CC-BY-NC", "https://creativecommons.org/licenses/by-nc/4.0/"),
+    "CC-BY-NC": ("restricted", "CC-BY-NC", "https://creativecommons.org/licenses/by-nc/4.0/"),
+    "PUBLISHER_TERMS_LINK_ONLY": ("restricted", "PUBLISHER_TERMS_LINK_ONLY", UNKNOWN),
+    "PROPRIETARY_STANDARD_LINK_ONLY": ("restricted", "PROPRIETARY_STANDARD_LINK_ONLY", UNKNOWN),
+}
 
 
 def load_json(root: Path, rel: str) -> Any:
@@ -78,26 +97,54 @@ def source_type(official_url: str, source_url: str, fallback: str = UNKNOWN) -> 
 def rights_state(record: dict[str, Any], dataset_license: str | None, source_path: str) -> tuple[dict[str, Any], str]:
     explicit = first(record, "license_expression", "license", "source_license", default=None)
     expression = text(explicit, default="")
-    known = expression.upper() in {"CC-BY-4.0", "CC0-1.0", "MIT", "APACHE-2.0"}
+    if expression.lower() == UNKNOWN:
+        expression = ""
     if not expression and dataset_license:
-        expression = dataset_license
-        known = True
-    if known:
-        return {"status": "known", "expression": expression, "url": REPO_LICENSE_URL}, "known"
-    if expression:
-        return {"status": "unknown", "expression": expression, "url": UNKNOWN}, "unknown"
-    return {"status": "unknown", "expression": UNKNOWN, "url": UNKNOWN}, "unknown"
+        candidate = text(dataset_license, default="")
+        if candidate.lower() != UNKNOWN:
+            expression = candidate
+    if not expression:
+        return {"status": "unknown", "expression": UNKNOWN, "url": UNKNOWN}, "unknown"
+    key = expression.strip().upper()
+    if key in LICENSE_MAP:
+        status, norm_expr, mapped_url = LICENSE_MAP[key]
+        if not mapped_url:
+            official = text(first(record, "official_url", "homepage", "guidelines_url", default=UNKNOWN))
+            if official.startswith(("http://", "https://")):
+                mapped_url = official
+            else:
+                status = "restricted"
+                mapped_url = UNKNOWN
+        elif mapped_url == UNKNOWN and status == "restricted":
+            official = text(first(record, "official_url", "homepage", "guidelines_url", default=UNKNOWN))
+            if official.startswith(("http://", "https://")):
+                mapped_url = official
+        return {"status": status, "expression": norm_expr, "url": mapped_url}, status
+    return {"status": "unknown", "expression": expression, "url": UNKNOWN}, "unknown"
 
 
-def deadline_value(record: dict[str, Any], resource_type: str) -> Any:
+def deadline_value(record: dict[str, Any], resource_type: str, reference_date: str = DEFAULT_REFERENCE_DATE) -> Any:
     if resource_type == "seminar_talk":
         return UNKNOWN
     value = first(record, "cutoff_date", "deadline", "abstract_deadline", default=None)
-    if value in (None, ""):
-        return {"kind": "unknown", "value": UNKNOWN}
-    status = text(first(record, "intake_status", "program_status", default=UNKNOWN)).lower()
-    kind = "closed" if "closed" in status else "official"
-    return {"kind": kind, "value": text(value)}
+    intake = text(record.get("intake_status"), default="").lower()
+    prog = text(record.get("program_status"), default="").lower()
+    if value not in (None, "", UNKNOWN):
+        val = text(value)
+        if "closed" in intake or "closed" in prog or (DATE_RE.fullmatch(val) and val < reference_date):
+            kind = "closed"
+        elif "estimated" in intake or "expected" in intake:
+            kind = "estimated"
+        else:
+            kind = "official"
+        return {"kind": kind, "value": val}
+    if intake == "rolling":
+        return {"kind": "rolling", "value": UNKNOWN}
+    if "closed" in intake or "hiatus" in intake or "closed" in prog or "hiatus" in prog:
+        return {"kind": "closed", "value": UNKNOWN}
+    if intake in {"expected_cycle", "annual_cycle"}:
+        return {"kind": "estimated", "value": UNKNOWN}
+    return {"kind": "unknown", "value": UNKNOWN}
 
 
 def citation_value(record: dict[str, Any], resource_type: str) -> Any:
@@ -109,10 +156,18 @@ def citation_value(record: dict[str, Any], resource_type: str) -> Any:
     return UNKNOWN
 
 
-def verified_at(record: dict[str, Any], dataset_checked_at: Any) -> str:
-    # Keep source semantics. For journals, rules_verified is the policy check,
-    # while fees_verified_at is a separate evidence date retained in extensions.
-    return iso_date(first(record, "last_verified", "rules_verified", "fees_verified_at", default=dataset_checked_at))
+def verified_at(record: dict[str, Any], dataset_checked_at: Any, resource_type: str = "") -> str:
+    # Keep source semantics. For journals, if both policy rules and fees are
+    # explicitly unverified, preserve literal unknown rather than stamping the
+    # dataset file date.
+    if (
+        resource_type == "journal"
+        and record.get("rules_verified") in (None, "")
+        and text(record.get("fees_status"), default="").lower() == "unverified"
+        and record.get("fees_verified_at") in (None, "")
+    ):
+        return UNKNOWN
+    return iso_date(first(record, "last_verified", "decision_date", "rules_verified", "fees_verified_at", default=dataset_checked_at))
 
 
 def field_mapping(resource_type: str) -> dict[str, str]:
@@ -123,12 +178,12 @@ def field_mapping(resource_type: str) -> dict[str, str]:
         "title_zh": "name_zh/title_zh/zh_pref",
         "official_url": "official_url/homepage/guidelines_url",
         "source_url": "source_url/rules_source/fees_source or official_url",
-        "verified_at": "last_verified/rules_verified/fees_verified_at or dataset checked_at",
+        "verified_at": "last_verified/decision_date/rules_verified/fees_verified_at or dataset checked_at (unknown for unverified journals)",
         "accessed_at": "unavailable in native record -> unknown",
         "release_id": "data/release.json.release_id",
         "content_hash": "SHA-256(source_path + raw_record)",
-        "rights": "record license/source_license or dataset license, otherwise unknown",
-        "provenance": "source record plus deterministic migration processing",
+        "rights": "explicit record/dataset license mapped to known/restricted/unknown; unknown never promoted to known",
+        "provenance": "ai-assisted curation from official sources (preserving explicit per-row provenance in standards.json)",
         "review_state": "automated_checked after deterministic validation",
     }
     overrides = {
@@ -149,6 +204,7 @@ def canonical_record(
     dataset_checked_at: Any,
     source_url_override: str | None = None,
     parent_id: str | None = None,
+    reference_date: str = DEFAULT_REFERENCE_DATE,
 ) -> dict[str, Any]:
     raw_id = text(first(record, "id", "sense_id", "uid", default=UNKNOWN))
     if resource_type == "journal_cfp" and raw_id == UNKNOWN:
@@ -169,7 +225,8 @@ def canonical_record(
     official_url = text(first(record, "official_url", "homepage", "guidelines_url", default=UNKNOWN))
     source_url = text(source_url_override or first(record, "source_url", "rules_source", "fees_source", default=official_url))
     rights, rights_status = rights_state(record, dataset_license, source_path)
-    verification = verified_at(record, dataset_checked_at)
+    verification = verified_at(record, dataset_checked_at, resource_type=resource_type)
+    deadline = deadline_value(record, resource_type, reference_date=reference_date)
     stable_id = f"{resource_type}:{raw_id}"
     raw_snapshot = {"source_path": source_path, "record": record}
     digest = hashlib.sha256(
@@ -178,7 +235,17 @@ def canonical_record(
     publisher = first(record, "provider_en", "publisher_en", "host_en", "society_en", default=UNKNOWN)
     domain = first(record, "track", "category", "sublane", "topic", "domain", default=UNKNOWN)
     thematic = first(record, "topic_en", "topic", "sublane", default=UNKNOWN)
-    status = first(record, "program_status", "intake_status", "status", "fees_status", default=UNKNOWN)
+    intake = text(record.get("intake_status"), default="").lower()
+    if isinstance(deadline, dict) and deadline.get("value") not in (None, "", UNKNOWN) and DATE_RE.fullmatch(str(deadline["value"])) and str(deadline["value"]) < reference_date:
+        status = "closed"
+    elif intake in {"closed", "rolling", "hiatus"}:
+        status = intake
+    elif resource_type == "journal":
+        status = text(first(record, "status", default="active"))
+    else:
+        status = text(first(record, "program_status", "intake_status", "status", default=UNKNOWN))
+    native_prov = record.get("provenance")
+    prov_source = native_prov.strip() if isinstance(native_prov, str) and native_prov.strip() else "ai-assisted"
     record_out: dict[str, Any] = {
         "id": stable_id,
         "slug": slugify(stable_id),
@@ -199,7 +266,7 @@ def canonical_record(
         "status": text(status),
         "date_published": UNKNOWN,
         "date_updated": verification,
-        "deadline": deadline_value(record, resource_type),
+        "deadline": deadline,
         "verified_at": verification,
         "accessed_at": UNKNOWN,
         "version": UNKNOWN,
@@ -209,9 +276,14 @@ def canonical_record(
         "rights": rights,
         "citation": citation_value(record, resource_type),
         "provenance": {
-            "source": "source",
+            "source": prov_source,
             "source_record": raw_id,
-            "processing": ["lossless canonical migration from native module", "deterministic field mapping", "no source record rewrite"],
+            "processing": [
+                "lossless canonical migration from native module",
+                "ai-assisted curation from official sources; verify against official_url",
+                "deterministic field mapping",
+                "no source record rewrite",
+            ],
         },
         "evidence_type": "official_source" if official_url.startswith(("http://", "https://")) else UNKNOWN,
         "evidence_grade": UNKNOWN,
@@ -236,7 +308,7 @@ def canonical_record(
 def source_bundle(root: Path) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     release = load_json(root, "data/release.json")
     release_id = text(release.get("release_id"))
-    generated_at = text(release.get("generated_at_utc"))
+    reference_date = text(release.get("checked_date_bjt"), default=DEFAULT_REFERENCE_DATE)
     records: list[dict[str, Any]] = []
     reports: list[dict[str, Any]] = []
 
@@ -254,6 +326,7 @@ def source_bundle(root: Path) -> tuple[list[dict[str, Any]], list[dict[str, Any]
                     dataset_checked_at=checked_at,
                     source_url_override=source_override,
                     parent_id=parent_id,
+                    reference_date=reference_date,
                 )
             )
         for row in mapped:
@@ -342,8 +415,8 @@ def main() -> int:
     parser.add_argument("root", nargs="?", type=Path, default=Path("."))
     args = parser.parse_args()
     output, report = build(args.root)
-    (args.root / "data/canonical_records.json").write_text(json.dumps(output, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
-    (args.root / "data/canonical_migration_report.json").write_text(json.dumps(report, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+    (args.root / "data/canonical_records.json").write_text(json.dumps(output, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8", newline="\n")
+    (args.root / "data/canonical_migration_report.json").write_text(json.dumps(report, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"Built {output['record_count']} canonical records across {len(output['counts'])} resource types")
     return 0
 

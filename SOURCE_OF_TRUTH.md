@@ -1,6 +1,6 @@
 ﻿# Source of Truth
 
-This repository is the public, versioned data source for the Ecology & Conservation Open Resources package. The website is a derived presentation and query surface.
+This repository is the public, versioned data source for the Ecology & Conservation Open Resources package. The website is a derived presentation and query surface. Directory records are compiled via AI-assisted curation and automated extraction from official sources; they have not been exhaustively human-audited line by line and always require user verification against the linked official URLs.
 
 ## Precedence
 
@@ -13,6 +13,7 @@ This repository is the public, versioned data source for the Ecology & Conservat
 
 ## Processing states
 
+- `ai-assisted`: AI-assisted curation from official sources or open registries; requires user verification against the linked `official_url`.
 - `source`: primary source or official registry evidence.
 - `ai-draft`: machine-assisted extraction that still needs review.
 - `juan-confirmed`: explicit owner confirmation. This value must not be inferred from an automated pass.
@@ -21,16 +22,18 @@ This repository is the public, versioned data source for the Ecology & Conservat
 
 ## Canonical migration
 
-`data/resource.schema.json` defines the target record contract. The current `v2027.1.2-candidate` has completed a lossless migration of 443 records into `data/canonical_records.json`, with stable IDs, source and rights states, provenance, release identity, content hashes, and a field-level migration report. Existing module files remain in their native shapes and are retained as the original inputs. The 185-sense site glossary snapshot is the owner-approved choice B candidate input. The prior 142-sense `v2027.1.1` glossary is preserved under `data/glossary/archive/v2027.1.1/` and its immutable Git tag. No native record was overwritten. Website parity and browser-level page/download checks remain external gates.
+`data/resource.schema.json` defines the target record contract. Release `v2027.1.2` provides a lossless canonical layer of 400 records (`258` non-glossary resource records plus `142` `ecoterm v1.0` core glossary senses) in `data/canonical_records.json`, with stable IDs, explicit source and rights states, honest provenance (`ai-assisted` for directory modules, preserving explicit per-row provenance in `data/standards/standards.json`), release identity, content hashes, and a field-level migration report. Existing module files remain in their native shapes and are retained as the original inputs. Historical `v2027.1.1` remains available via its immutable Git tag. Website parity and browser-level page/download checks remain external gates.
 
 ## Release workflow
 
 1. Update source files without overwriting originals.
-2. Generate normalized outputs and a candidate `data/release.json`.
-3. Run `python scripts/verify_release.py . --json`.
-4. Run `python scripts/validate_resources.py . --json --receipt resource-validation.json`.
-5. Run `python scripts/validate_canonical.py . --json --receipt canonical-validation.json`.
-6. Run `python scripts/build_metadata.py .` and `python scripts/validate_metadata.py . --json --receipt metadata-validation.json`.
-7. Build the website from the same candidate release and run its page/download parity checks.
-8. Review the receipts, field-level migration report, diff, changelog, and license/rights states.
-9. Tag and publish only after all P0 gates pass. Keep the preceding tag available for rollback.
+2. Run `python scripts/build_canonical_records.py .` and `python scripts/export_citations.py .`.
+3. Update `data/release.json` with `release_id`, `source_commit`, counts, `file_list`, and SHA-256 digests.
+4. Run `python scripts/build_metadata.py .` and refresh the `data/metadata/*.jsonld` SHA-256 entries in `data/release.json`.
+5. Run `python scripts/verify_release.py . --json`.
+6. Run `python scripts/validate_resources.py . --json --receipt resource-validation.json`.
+7. Run `python scripts/validate_canonical.py . --json --receipt canonical-validation.json`.
+8. Run `python scripts/validate_metadata.py . --json --receipt metadata-validation.json`.
+9. Run `python scripts/validate_wave1.py . --json` and `python -m unittest discover -s tests -v`.
+10. Build the website from the same release manifest and run its page/download parity checks.
+11. Tag and publish only after all P0 gates pass. Keep the preceding tag available for rollback.
