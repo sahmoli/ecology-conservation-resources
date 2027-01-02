@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Juan Li//Governance Milestones//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:2027 Global Biodiversity Governance Milestones
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:governance-bbnj-cop1-2027@juanli.me
+DTSTAMP:20270102T000000Z
+LAST-MODIFIED:20270102T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270122
+STATUS:CONFIRMED
+SUMMARY:First COP of the BBNJ Agreement
+DESCRIPTION:BBNJ Agreement 首次缔约方大会\\nOperationalizes the BBNJ Agreement for marine biodiversity beyond national jurisdiction.
+URL:https://www.un.org/bbnj/
+END:VEVENT
+BEGIN:VEVENT
+UID:governance-cites-ac35-pc29-2027@juanli.me
+DTSTAMP:20270102T000000Z
+LAST-MODIFIED:20270102T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270708
+STATUS:CONFIRMED
+SUMMARY:35th Animals Committee and 29th Plants Committee
+DESCRIPTION:CITES 第35届动物委员会与第29届植物委员会\\nReviews scientific and implementation matters for CITES-listed species.
+URL:https://cites.org/eng/com/ac/35
+END:VEVENT
+BEGIN:VEVENT
+UID:governance-iucn-wpcac-2027@juanli.me
+DTSTAMP:20270102T000000Z
+LAST-MODIFIED:20270102T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270910
+STATUS:CONFIRMED
+SUMMARY:IUCN World Protected and Conserved Areas Congress
+DESCRIPTION:IUCN 世界保护地与保育地大会\\nConnects protected-area science\, governments and communities around area-based conservation.
+URL:https://iucn.org/events/large-event/iucn-world-protected-and-conserved-areas-congress-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:governance-ipbes13-2027@juanli.me
+DTSTAMP:20270102T000000Z
+LAST-MODIFIED:20270102T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271108
+STATUS:CONFIRMED
+SUMMARY:13th Session of the IPBES Plenary
+DESCRIPTION:IPBES 第13届全会\\nDecision forum for biodiversity and ecosystem-services assessments.
+URL:https://www.ipbes.net/events/ipbes-13
+END:VEVENT
+BEGIN:VEVENT
+UID:governance-unfccc-cop32-2027@juanli.me
+DTSTAMP:20270102T000000Z
+LAST-MODIFIED:20270102T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271119
+STATUS:CONFIRMED
+SUMMARY:32nd UN Climate Change Conference
+DESCRIPTION:联合国气候变化大会第32届缔约方会议\\nAnnual forum for implementing the climate convention and Paris Agreement.
+URL:https://unfccc.int/process-and-meetings/conferences/future-sessions
+END:VEVENT
+BEGIN:VEVENT
+UID:governance-unea8-2027@juanli.me
+DTSTAMP:20270102T000000Z
+LAST-MODIFIED:20270102T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+STATUS:CONFIRMED
+SUMMARY:8th UN Environment Assembly
+DESCRIPTION:第8届联合国环境大会\\nThe UN highest-level global environmental decision-making forum.
+URL:https://www.unep.org/environmentassembly/unea-8
+END:VEVENT
+END:VCALENDAR

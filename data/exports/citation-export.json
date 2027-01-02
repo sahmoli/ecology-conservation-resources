@@ -794,7 +794,27 @@
     },
     {
       "citation": "unknown",
+      "id": "conference:conf-igc-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
       "id": "conference:conf-imc14-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-impac6-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-isec-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-iucn-wpcac-2027",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -825,6 +845,11 @@
     {
       "citation": "unknown",
       "id": "conference:conf-tws-2027",
+      "reason": "missing explicit citation identifier or title"
+    },
+    {
+      "citation": "unknown",
+      "id": "conference:conf-westpac-imsc12-2027",
       "reason": "missing explicit citation identifier or title"
     },
     {
@@ -2168,8 +2193,8 @@
       "reason": "missing explicit citation identifier or title"
     }
   ],
-  "omitted_count": 296,
-  "release_id": "v2027.1.2",
+  "omitted_count": 301,
+  "release_id": "v2027.1.3",
   "schema_version": "eco-citation-export/v1",
   "source": "data/canonical_records.json",
   "unknown_policy": "Records lacking explicit citation identifiers are omitted and listed here."

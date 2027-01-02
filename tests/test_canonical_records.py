@@ -1,4 +1,4 @@
-import json
+﻿import json
 import sys
 import unittest
 from pathlib import Path
@@ -17,13 +17,13 @@ class CanonicalRecordsTests(unittest.TestCase):
 
     def test_expected_counts_and_unique_ids(self):
         records = self.doc["records"]
-        self.assertEqual(self.doc["record_count"], 410)
+        self.assertEqual(self.doc["record_count"], 415)
         self.assertEqual(len({row["id"] for row in records}), len(records))
         self.assertEqual(self.doc["counts"]["grant"], 66)
         self.assertEqual(self.doc["counts"]["journal"], 70)
         self.assertEqual(self.doc["counts"]["journal_cfp"], 15)
         self.assertEqual(self.doc["counts"]["standard"], 55)
-        self.assertEqual(self.doc["counts"]["conference"], 28)
+        self.assertEqual(self.doc["counts"]["conference"], 33)
         self.assertEqual(self.doc["counts"]["seminar_series"], 20)
         self.assertEqual(self.doc["counts"]["seminar_talk"], 4)
         self.assertEqual(self.doc["counts"]["glossary_sense"], 152)
@@ -81,9 +81,12 @@ class CanonicalRecordsTests(unittest.TestCase):
     def test_validator_receipt_passes(self):
         receipt = validate_canonical.audit(ROOT)
         self.assertEqual(receipt["status"], "passed")
-        self.assertEqual(receipt["record_count"], 410)
+        self.assertEqual(receipt["record_count"], 415)
         self.assertTrue(all(item["ok"] for item in receipt["source_id_parity"].values()))
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+

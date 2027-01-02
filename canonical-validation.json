@@ -17,7 +17,7 @@
     }
   },
   "counts": {
-    "conference": 28,
+    "conference": 33,
     "glossary_sense": 152,
     "grant": 66,
     "journal": 70,
@@ -26,14 +26,14 @@
     "seminar_talk": 4,
     "standard": 55
   },
-  "record_count": 410,
-  "release_id": "v2027.1.2",
+  "record_count": 415,
+  "release_id": "v2027.1.3",
   "source_id_parity": {
     "data/conferences.json": {
-      "expected": 28,
+      "expected": 33,
       "extra": [],
       "missing": [],
-      "observed": 28,
+      "observed": 33,
       "ok": true
     },
     "data/glossary/glossary.json#entries": {

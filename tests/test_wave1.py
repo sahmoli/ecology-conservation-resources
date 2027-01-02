@@ -48,7 +48,7 @@ class Wave1HardeningTests(unittest.TestCase):
         receipt = validate_wave1.validate(ROOT)
         self.assertEqual(receipt["status"], "passed")
         metadata = json.loads((ROOT / "data/exports/citation-export.json").read_text(encoding="utf-8"))
-        self.assertEqual(metadata["included_count"] + metadata["omitted_count"], 410)
+        self.assertEqual(metadata["included_count"] + metadata["omitted_count"], 415)
         glossary = json.loads((ROOT / "data/glossary/glossary.json").read_text(encoding="utf-8"))["entries"]
         by_id = {e["sense_id"]: e for e in glossary}
         for sid, variant in (
@@ -76,3 +76,4 @@ class Wave1HardeningTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

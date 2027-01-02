@@ -1,6 +1,6 @@
 {
   "counts": {
-    "conference": 28,
+    "conference": 33,
     "glossary_sense": 152,
     "grant": 66,
     "journal": 70,
@@ -9,9 +9,9 @@
     "seminar_talk": 4,
     "standard": 55
   },
-  "generated_at_utc": "2027-01-01T00:00:00Z",
-  "record_count": 410,
-  "release_id": "v2027.1.2",
+  "generated_at_utc": "2027-01-02T00:00:00Z",
+  "record_count": 415,
+  "release_id": "v2027.1.3",
   "schema_version": "eco-resources-canonical-migration/v1",
   "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c",
   "sources": [
@@ -98,7 +98,7 @@
       }
     },
     {
-      "canonical_count": 28,
+      "canonical_count": 33,
       "canonical_id_prefix": "conference:",
       "field_mapping": {
         "accessed_at": "unavailable in native record -> unknown",
@@ -117,11 +117,11 @@
       },
       "missing_field_policy": "literal unknown or empty list, never inferred",
       "resource_type": "conference",
-      "source_count": 28,
+      "source_count": 33,
       "source_id_field": "id",
       "source_path": "data/conferences.json",
       "unknown_counts": {
-        "accessed_at": 28,
+        "accessed_at": 33,
         "content_hash": 0,
         "id": 0,
         "official_url": 0,

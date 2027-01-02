@@ -1,3 +1,9 @@
+﻿## [Unreleased]
+
+### Changed
+- Updated the conference exports and academic-only deadlines-all.ics to **33** conferences.
+- Added six bilingual 2027 governance milestones in data/governance-milestones.json and calendars/governance-milestones.ics.
+
 # Changelog
 
 All notable changes to `ecology-conservation-resources` will be documented in this file.
@@ -35,3 +41,4 @@ All notable changes to `ecology-conservation-resources` will be documented in th
 
 ### Added
 - Initial public release of allowlist-filtered datasets (`grants`, `journals`, `conferences`, `seminars`), RFC 5545 calendars, and read-only agent skill. (Legacy glossary artifacts superseded by `ecoterm v1.0` on 2026-12-30.)
+

@@ -7,127 +7,136 @@
   },
   "@graph": [
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3",
       "@type": "prov:Entity",
-      "dct:identifier": "v2027.1.2",
+      "dct:identifier": "v2027.1.3",
       "prov:hadMember": [
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/calendars/deadlines-all.ics"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/calendars/deadlines-all.ics"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/calendars/deadlines-grants.ics"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/calendars/deadlines-grants.ics"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/calendars/seminars.ics"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/calendars/governance-milestones.ics"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/canonical_migration_report.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/calendars/seminars.ics"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/canonical_records.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/canonical_migration_report.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/conferences.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/canonical_records.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/conferences.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/conferences.csv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/exports/citation-export.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/conferences.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/exports/citations.bib"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/exports/citation-export.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/exports/citations.ris"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/exports/citations.bib"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/README.md"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/exports/citations.ris"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/ecology-core.skos.jsonld"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/README.md"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/ecology-core.tbx"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/ecology-core.skos.jsonld"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary-translate.tsv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/ecology-core.tbx"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/glossary-translate.tsv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/glossary.csv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/pdf2zh-core.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/glossary.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/termbase.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/pdf2zh-core.csv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/grants.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/termbase.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/grants.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/governance-milestones.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journal-cfps.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/grants.csv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journals-policy.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/grants.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journals-policy.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journal-cfps.csv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journals.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journals-policy.csv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journals.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journals-policy.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/seminars.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journals.csv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/standards/repositories.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journals.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/standards/standards.csv"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/seminars.json"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/standards/standards.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/standards/repositories.csv"
         },
         {
-          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/standards/standards.schema.json"
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/standards/standards.csv"
+        },
+        {
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/standards/standards.json"
+        },
+        {
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/standards/standards.schema.json"
         }
       ],
       "prov:value": {
-        "release_id": "v2027.1.2",
+        "release_id": "v2027.1.3",
         "source_commit": "ef1b925a0e16570de03366f143f90af98927a12c"
       },
       "prov:wasAttributedTo": {
         "@id": "https://github.com/sahmoli/ecology-conservation-resources#agent"
       },
       "prov:wasGeneratedBy": {
-        "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/activity/canonical-migration"
+        "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/activity/canonical-migration"
       }
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/activity/canonical-migration",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/activity/canonical-migration",
       "@type": "prov:Activity",
-      "prov:endedAtTime": "2027-01-01T00:00:00Z",
+      "prov:endedAtTime": "2027-01-02T00:00:00Z",
       "prov:generated": {
-        "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2"
+        "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3"
       },
       "prov:label": "AI-assisted curation from official sources, deterministic release validation, and canonical migration (verify against official URLs)",
-      "prov:startedAtTime": "2027-01-01T00:00:00Z",
+      "prov:startedAtTime": "2027-01-02T00:00:00Z",
       "prov:used": [
         {
           "@id": "https://github.com/sahmoli/ecology-conservation-resources/blob/ef1b925a0e16570de03366f143f90af98927a12c/calendars/deadlines-all.ics"
         },
         {
           "@id": "https://github.com/sahmoli/ecology-conservation-resources/blob/ef1b925a0e16570de03366f143f90af98927a12c/calendars/deadlines-grants.ics"
+        },
+        {
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/blob/ef1b925a0e16570de03366f143f90af98927a12c/calendars/governance-milestones.ics"
         },
         {
           "@id": "https://github.com/sahmoli/ecology-conservation-resources/blob/ef1b925a0e16570de03366f143f90af98927a12c/calendars/seminars.ics"
@@ -155,6 +164,9 @@
         },
         {
           "@id": "https://github.com/sahmoli/ecology-conservation-resources/blob/ef1b925a0e16570de03366f143f90af98927a12c/data/glossary/termbase.json"
+        },
+        {
+          "@id": "https://github.com/sahmoli/ecology-conservation-resources/blob/ef1b925a0e16570de03366f143f90af98927a12c/data/governance-milestones.json"
         },
         {
           "@id": "https://github.com/sahmoli/ecology-conservation-resources/blob/ef1b925a0e16570de03366f143f90af98927a12c/data/grants.csv"
@@ -203,181 +215,193 @@
       "prov:label": "sahmoli/ecology-conservation-resources release pipeline"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/calendars/deadlines-all.ics",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/calendars/deadlines-all.ics",
       "@type": "prov:Entity",
       "dct:identifier": "calendars/deadlines-all.ics",
-      "spdx:checksumValue": "fb5d8cad5dc4ed835da884fa2b711941a505d039d123450500114f787776e815"
+      "spdx:checksumValue": "63bf4369089a88680e00b415c8e8574c8d3df8c44e99997d398e084804946482"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/calendars/deadlines-grants.ics",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/calendars/deadlines-grants.ics",
       "@type": "prov:Entity",
       "dct:identifier": "calendars/deadlines-grants.ics",
       "spdx:checksumValue": "fae51c13288d386a0749b0a455a3e1a865c8f0989f279efe036f9c02ad535f3c"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/calendars/seminars.ics",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/calendars/governance-milestones.ics",
+      "@type": "prov:Entity",
+      "dct:identifier": "calendars/governance-milestones.ics",
+      "spdx:checksumValue": "f6560575c237a80443b0e35d9d32691b03915c1470e40220cc224111c4b49169"
+    },
+    {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/calendars/seminars.ics",
       "@type": "prov:Entity",
       "dct:identifier": "calendars/seminars.ics",
       "spdx:checksumValue": "2b59fe06a467b237884f4ebf82f6052a3dc33c0c9208ba139228f920c3ba916d"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/canonical_migration_report.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/canonical_migration_report.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/canonical_migration_report.json",
-      "spdx:checksumValue": "1ecb65a15f4243ac006d2d306c46be7c15fc871a2c6e63102c20187767f7521b"
+      "spdx:checksumValue": "78303162d756cf16aa770d25411a43446dd3e1c9b489120b905a1b04b9e63e2b"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/canonical_records.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/canonical_records.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/canonical_records.json",
-      "spdx:checksumValue": "16a59c7a73c2918d439c4aa7eee82a9e1c57eaeccb17349884bc871e0af7e987"
+      "spdx:checksumValue": "667406dddda060aa72851c589f3a5499d565170d243f7b0974340dc49fa7008a"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/conferences.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/conferences.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/conferences.csv",
-      "spdx:checksumValue": "86c95171a0da06f79050283455a9909333ec00c8ac07bbfc99a7b4e85372e7a0"
+      "spdx:checksumValue": "67c380db9fee1773c23ece48e923629d8b5b0c419615657c9fe7ef06c221f5e8"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/conferences.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/conferences.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/conferences.json",
-      "spdx:checksumValue": "0da8976db37f628c604e323c5a8fc589d995daf286a1e1f156537369abc22dfa"
+      "spdx:checksumValue": "7c847199f418c222b33f1b15c65f1534478361695b35578bb2fa62b9dd8a4c6a"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/exports/citation-export.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/exports/citation-export.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/exports/citation-export.json",
-      "spdx:checksumValue": "925735c78e284cc47c242f6c2526511402914ca7dfc1dc8141ebd1eed5f039f0"
+      "spdx:checksumValue": "129921c83876ae09bd45b69d4a1d30ed3ed73cae11c44a5d1a428b6127ae9268"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/exports/citations.bib",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/exports/citations.bib",
       "@type": "prov:Entity",
       "dct:identifier": "data/exports/citations.bib",
-      "spdx:checksumValue": "899a57561e2992ce025e0200d0fd6bda7bc91f466c80d4da20cd759c76851257"
+      "spdx:checksumValue": "fbad1b549a16e3564e36875232cf23f50fdd55dc2d74742dd87d1b4563df8529"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/exports/citations.ris",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/exports/citations.ris",
       "@type": "prov:Entity",
       "dct:identifier": "data/exports/citations.ris",
       "spdx:checksumValue": "ad4cf3932554833b8583cf85822e6ea4cf5ea744a5085c8d1b205b9148cb3da4"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/README.md",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/README.md",
       "@type": "prov:Entity",
       "dct:identifier": "data/glossary/README.md",
       "spdx:checksumValue": "3c77a7703fa72af638f3b7b1350fac7ca044dbf2c14f2fbd2f5590e567a3ab1a"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/ecology-core.skos.jsonld",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/ecology-core.skos.jsonld",
       "@type": "prov:Entity",
       "dct:identifier": "data/glossary/ecology-core.skos.jsonld",
       "spdx:checksumValue": "e0e86777e8d2f22ca213027122a603e5931fafa0c781eed78a061faff082a179"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/ecology-core.tbx",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/ecology-core.tbx",
       "@type": "prov:Entity",
       "dct:identifier": "data/glossary/ecology-core.tbx",
       "spdx:checksumValue": "7f53f1cfde5fa74ca90ed6e941ddd5509f6b21dfc05b76a9ff280cd8f31086b1"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary-translate.tsv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/glossary-translate.tsv",
       "@type": "prov:Entity",
       "dct:identifier": "data/glossary/glossary-translate.tsv",
       "spdx:checksumValue": "732ecf90469485780af87c641c20b48a521555c50645afe030ca17a8e4bec400"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/glossary.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/glossary/glossary.csv",
       "spdx:checksumValue": "03caa6ace0f67206e926cf15c2e09e334efaf4d8421c90b1224788bf83f71a03"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/glossary.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/glossary.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/glossary/glossary.json",
       "spdx:checksumValue": "2d7436734c6897aec6d6ff53ec5a4098f0ccd093f34f8e0aaa1dcf1c159aef17"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/pdf2zh-core.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/pdf2zh-core.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/glossary/pdf2zh-core.csv",
       "spdx:checksumValue": "73ffb850e93bf4082236ce22bad78d27e4dc5e43d54c2739abe72ade62df4948"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/glossary/termbase.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/glossary/termbase.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/glossary/termbase.json",
       "spdx:checksumValue": "c9dda250c286d49d7e3426d3619e19084ec46579e8bb5c89abed136de2a824a6"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/grants.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/governance-milestones.json",
+      "@type": "prov:Entity",
+      "dct:identifier": "data/governance-milestones.json",
+      "spdx:checksumValue": "e8ba5d84ed817914c8ed8a223f3481215f754c47864646c4407c74ed84c41512"
+    },
+    {
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/grants.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/grants.csv",
       "spdx:checksumValue": "2f04e3acf0dd8d5517ff93133676f4351cd0f31e805cba08ef0b258d98b5b4a7"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/grants.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/grants.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/grants.json",
       "spdx:checksumValue": "21b0af435f4d344303b87e66812346321856e7d1f95bc75b4fd6b3c55e1f0906"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journal-cfps.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journal-cfps.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/journal-cfps.csv",
       "spdx:checksumValue": "5e279d1fc7fc729c41a3e7f24fa3922525de85e65fc8a56acbf109f9feb185f1"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journals-policy.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journals-policy.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/journals-policy.csv",
       "spdx:checksumValue": "205422e3ad0c6db3b8179902c82ce59a2c1b4844c3a67e54e38779f54d24fa93"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journals-policy.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journals-policy.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/journals-policy.json",
       "spdx:checksumValue": "fdc6591788b8bcd95119d9c074363e70464d1fc1bbdedc4adeb7843cd86ba5b3"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journals.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journals.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/journals.csv",
       "spdx:checksumValue": "e7e38d229ddf2d5a669dfa0e6492bedccfcfc1ba7b9b7c2f32989f74ec500338"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/journals.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/journals.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/journals.json",
       "spdx:checksumValue": "900069a898873c522078a559778667e101a399620127ae297169215a5cb0150a"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/seminars.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/seminars.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/seminars.json",
       "spdx:checksumValue": "726d42d4d02c9b185a0921adb0885e6f6a3298348d8fc1a131da0fb0a9721504"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/standards/repositories.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/standards/repositories.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/standards/repositories.csv",
       "spdx:checksumValue": "8c2bf6cc353f6fb91703c63c3a9b230297f0ffb0a3fb8ebd080240027aa3b754"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/standards/standards.csv",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/standards/standards.csv",
       "@type": "prov:Entity",
       "dct:identifier": "data/standards/standards.csv",
       "spdx:checksumValue": "71914d4bbf649fb2ec6380b0c4e8d21f7c516077c67bd9605efb713d9944b537"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/standards/standards.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/standards/standards.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/standards/standards.json",
       "spdx:checksumValue": "c6e03252464234e270524b2e8fd59b6914653305b53d439a6d614375b1a05b7a"
     },
     {
-      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.2/distribution/data/standards/standards.schema.json",
+      "@id": "https://github.com/sahmoli/ecology-conservation-resources/releases/v2027.1.3/distribution/data/standards/standards.schema.json",
       "@type": "prov:Entity",
       "dct:identifier": "data/standards/standards.schema.json",
       "spdx:checksumValue": "c492a27ab21bcf46610ec1a151521fa70c17bee1684db587fb4c20f2e8c817d9"
