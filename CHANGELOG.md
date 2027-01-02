@@ -1,12 +1,12 @@
-﻿## [Unreleased]
-
-### Changed
-- Updated the conference exports and academic-only deadlines-all.ics to **33** conferences.
-- Added six bilingual 2027 governance milestones in data/governance-milestones.json and calendars/governance-milestones.ics.
-
 # Changelog
 
 All notable changes to `ecology-conservation-resources` will be documented in this file.
+
+## [v2027.1.3] - 2027-01-02
+
+### Changed
+- Updated academic conference exports (`data/conferences.json`, `data/conferences.csv`) and academic-only `calendars/deadlines-all.ics` from **28** to **33** verified conferences (adding ISEC 2027, IMPAC6, 12th WESTPAC IMSC, IGC 2027, and IUCN WPCAC 2027) and rebuilt `data/canonical_records.json` at **415** records.
+- Added **6** bilingual 2027 global biodiversity governance milestones separately in `data/governance-milestones.json` and `calendars/governance-milestones.ics` (excluded from `deadlines-all.ics`).
 
 ## [v2027.1.2] - 2027-01-01
 
@@ -41,4 +41,3 @@ All notable changes to `ecology-conservation-resources` will be documented in th
 
 ### Added
 - Initial public release of allowlist-filtered datasets (`grants`, `journals`, `conferences`, `seminars`), RFC 5545 calendars, and read-only agent skill. (Legacy glossary artifacts superseded by `ecoterm v1.0` on 2026-12-30.)
-
